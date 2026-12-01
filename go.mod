@@ -1,6 +1,6 @@
 module github.com/444112029012/short-url
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/go-chi/chi/v5 v5.4.0
