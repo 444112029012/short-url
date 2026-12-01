@@ -1,0 +1,174 @@
+Go: go1.27.3
+Scanner: govulncheck@v1.8.0
+DB: https://vuln.go.dev
+DB updated: 2026-11-11 02:51:11 +0000 UTC
+
+Fetching vulnerabilities from the database...
+
+Checking the code against the vulnerabilities...
+
+The package pattern matched the following 11 root packages:
+  github.com/444112029012/short-url/internal/domain
+  github.com/444112029012/short-url/internal/ports
+  github.com/444112029012/short-url/internal/application
+  github.com/444112029012/short-url/internal/config
+  github.com/444112029012/short-url/internal/health
+  github.com/444112029012/short-url/internal/ratelimit
+  github.com/444112029012/short-url/internal/httpapi
+  github.com/444112029012/short-url/internal/infra/sqlite
+  github.com/444112029012/short-url/internal/observability
+  github.com/444112029012/short-url/cmd/shorturl
+  github.com/444112029012/short-url/internal/integration
+Govulncheck scanned the following 11 modules and the go1.27.3 standard library:
+  github.com/444112029012/short-url
+  github.com/dustin/go-humanize@v1.0.1
+  github.com/go-chi/chi/v5@v5.4.0
+  github.com/google/uuid@v1.6.0
+  github.com/remyoudompheng/bigfft@v0.0.0-20230129092748-24d4a6f8daec
+  golang.org/x/exp@v0.0.0-20250620022241-b7579e27df2b
+  golang.org/x/sys@v0.44.0
+  modernc.org/libc@v1.66.10
+  modernc.org/mathutil@v1.7.1
+  modernc.org/memory@v1.11.0
+  modernc.org/sqlite@v1.39.1
+
+=== Symbol Results ===
+
+Vulnerability #1: GO-2026-6859
+    HTTP/1 server crash due to MaxBytesReader header race in net/http
+  More info: https://pkg.go.dev/vuln/GO-2026-6859
+  Standard library
+    Found in: net/http@go1.27.3
+    Fixed in: net/http@go1.27.4
+    Example traces found:
+      #1: for function net/http.CanonicalHeaderKey
+        cacheControlWriter.Write @ github.com/444112029012/short-url/internal/httpapi/security_headers.go:64:31
+        responseWriter.Write @ stdlib/src/net/http/internal/http2/server.go:2914:16
+        responseWriter.write @ stdlib/src/net/http/internal/http2/server.go:2940:22
+        Writer.Write @ stdlib/src/bufio/bufio.go:682:25
+        chunkWriter.Write @ stdlib/src/net/http/internal/http2/server.go:2519:28
+        responseWriterState.writeChunk @ stdlib/src/net/http/internal/http2/server.go:2602:24
+        foreachHeaderElement @ stdlib/
+        splitSeq @ stdlib/src/strings/iter.go:41:14
+        foreachHeaderElement @ stdlib/src/net/http/server.go:1601:6
+        response.declareTrailer @ stdlib/src/net/http/server.go:556:24
+        CanonicalHeaderKey @ stdlib/src/net/http/header.go:234:6
+      #2: for function net/http.Header.Del
+        HTTPAPIAdapter.HandleRedirect @ github.com/444112029012/short-url/internal/httpapi/adapter.go:129:18
+        Header.Del @ stdlib/src/net/http/header.go:80:17
+      #3: for function net/http.Header.Get
+        ClientSource @ github.com/444112029012/short-url/internal/ratelimit/source.go:69:31
+        Header.Get @ stdlib/src/net/http/header.go:49:17
+      #4: for function net/http.Header.Set
+        HTTPAPIAdapter.HandleRedirect @ github.com/444112029012/short-url/internal/httpapi/adapter.go:134:12
+        Header.Set @ stdlib/src/net/http/header.go:39:17
+      #5: for function net/http.Header.Values
+        ClientSource @ github.com/444112029012/short-url/internal/ratelimit/source.go:66:49
+        joinedForwardedFor @ github.com/444112029012/short-url/internal/ratelimit/source.go:82:37
+        Header.Values @ stdlib/src/net/http/header.go:58:17
+      #6: for function net/http.Server.ListenAndServe
+        main @ github.com/444112029012/short-url/cmd/shorturl/main.go:26:15
+        run @ github.com/444112029012/short-url/cmd/shorturl/main.go:68:2
+        run @ github.com/444112029012/short-url/cmd/shorturl/main.go:70:33
+        Server.ListenAndServe @ stdlib/src/net/http/server.go:3473:18
+      #7: for function net/http.Server.Shutdown
+        main @ github.com/444112029012/short-url/cmd/shorturl/main.go:26:15
+        run @ github.com/444112029012/short-url/cmd/shorturl/main.go:86:21
+        Server.Shutdown @ stdlib/src/net/http/server.go:3272:18
+      #8: for function net/http.body.Read
+        HTTPAPIAdapter.HandleCreate @ github.com/444112029012/short-url/internal/httpapi/adapter.go:94:33
+        decodeCreate @ github.com/444112029012/short-url/internal/httpapi/adapter.go:171:24
+        ReadAll @ stdlib/src/io/io.go:722:19
+        LimitedReader.Read @ stdlib/src/io/io.go:479:19
+        body.Read @ stdlib/src/net/http/transfer.go:847:16
+      #9: for function net/http.bodyEOFSignal.Read
+        HTTPAPIAdapter.HandleCreate @ github.com/444112029012/short-url/internal/httpapi/adapter.go:94:33
+        decodeCreate @ github.com/444112029012/short-url/internal/httpapi/adapter.go:171:24
+        ReadAll @ stdlib/src/io/io.go:722:19
+        LimitedReader.Read @ stdlib/src/io/io.go:479:19
+        bodyEOFSignal.Read @ stdlib/src/net/http/transport.go:3250:26
+      #10: for function net/http.bodyLocked.Read
+        HTTPAPIAdapter.HandleCreate @ github.com/444112029012/short-url/internal/httpapi/adapter.go:94:33
+        decodeCreate @ github.com/444112029012/short-url/internal/httpapi/adapter.go:171:24
+        ReadAll @ stdlib/src/io/io.go:722:19
+        LimitedReader.Read @ stdlib/src/io/io.go:479:19
+        bodyLocked.Read @ stdlib/src/net/http/transfer.go:1081:22
+      #11: for function net/http.checkConnErrorWriter.Write
+        cacheControlWriter.Write @ github.com/444112029012/short-url/internal/httpapi/security_headers.go:64:31
+        responseWriter.Write @ stdlib/src/net/http/internal/http2/server.go:2914:16
+        responseWriter.write @ stdlib/src/net/http/internal/http2/server.go:2940:22
+        Writer.Write @ stdlib/src/bufio/bufio.go:682:25
+        checkConnErrorWriter.Write @ stdlib/src/net/http/server.go:4278:31
+      #12: for function net/http.chunkWriter.Write
+        cacheControlWriter.Write @ github.com/444112029012/short-url/internal/httpapi/security_headers.go:64:31
+        responseWriter.Write @ stdlib/src/net/http/internal/http2/server.go:2914:16
+        responseWriter.write @ stdlib/src/net/http/internal/http2/server.go:2940:22
+        Writer.Write @ stdlib/src/bufio/bufio.go:682:25
+        chunkWriter.Write @ stdlib/src/net/http/server.go:377:24
+      #13: for function net/http.connReader.Read
+        HTTPAPIAdapter.HandleCreate @ github.com/444112029012/short-url/internal/httpapi/adapter.go:94:33
+        decodeCreate @ github.com/444112029012/short-url/internal/httpapi/adapter.go:171:24
+        ReadAll @ stdlib/src/io/io.go:722:19
+        LimitedReader.Read @ stdlib/src/io/io.go:479:19
+        connReader.Read @ stdlib/src/net/http/server.go:823:23
+      #14: for function net/http.expectContinueReader.Read
+        HTTPAPIAdapter.HandleCreate @ github.com/444112029012/short-url/internal/httpapi/adapter.go:94:33
+        decodeCreate @ github.com/444112029012/short-url/internal/httpapi/adapter.go:171:24
+        ReadAll @ stdlib/src/io/io.go:722:19
+        LimitedReader.Read @ stdlib/src/io/io.go:479:19
+        expectContinueReader.Read @ stdlib/src/net/http/server.go:994:34
+      #15: for function net/http.loggingConn.Read
+        main @ github.com/444112029012/short-url/cmd/shorturl/main.go:26:15
+        run @ github.com/444112029012/short-url/cmd/shorturl/main.go:77:15
+        Notify @ stdlib/src/os/signal/signal.go:174:7
+        Notify @ stdlib/src/os/signal/signal.go:162:27
+        Once.Do @ stdlib/src/sync/once.go:69:11
+        Once.doSlow @ stdlib/src/sync/once.go:78:4
+        readServices @ stdlib/src/net/port_unix.go:25:31
+        file.readLine @ stdlib/src/net/parse.go:55:24
+        ReadFull @ stdlib/src/io/io.go:354:20
+        ReadAtLeast @ stdlib/src/io/io.go:335:19
+        loggingConn.Read @ stdlib/src/net/http/server.go:4257:23
+      #16: for function net/http.loggingConn.Write
+        URLStore.Save @ github.com/444112029012/short-url/internal/infra/sqlite/store.go:123:28
+        DB.ExecContext @ stdlib/src/database/sql/sql.go:1676:16
+        DB.retry @ stdlib/src/database/sql/sql.go:1581:12
+        PingContext @ stdlib/src/database/sql/sql.go:905:20
+        DB.conn @ stdlib/src/database/sql/sql.go:1397:17
+        DB.putConn @ stdlib/src/database/sql/sql.go:1496:14
+        Printf @ stdlib/src/fmt/print.go:225:16
+        Fprintf @ stdlib/src/fmt/print.go:217:18
+        loggingConn.Write @ stdlib/src/net/http/server.go:4250:23
+      #17: for function net/http.maxBytesReader.Read
+        HTTPAPIAdapter.HandleCreate @ github.com/444112029012/short-url/internal/httpapi/adapter.go:94:33
+        decodeCreate @ github.com/444112029012/short-url/internal/httpapi/adapter.go:171:24
+        ReadAll @ stdlib/src/io/io.go:722:19
+        LimitedReader.Read @ stdlib/src/io/io.go:479:19
+        maxBytesReader.Read @ stdlib/src/net/http/request.go:1234:26
+      #18: for function net/http.onceCloseListener.Close
+        main @ github.com/444112029012/short-url/cmd/shorturl/main.go:26:15
+        run @ github.com/444112029012/short-url/cmd/shorturl/main.go:77:15
+        Notify @ stdlib/src/os/signal/signal.go:174:7
+        Notify @ stdlib/src/os/signal/signal.go:162:27
+        Once.Do @ stdlib/src/sync/once.go:69:11
+        Once.doSlow @ stdlib/src/sync/once.go:78:4
+        onceCloseListener.close @ stdlib/src/net/http/server.go:4182:71
+        onceCloseListener.Close @ stdlib/src/net/http/server.go:4177:30
+      #19: for function net/http.response.Write
+        cacheControlWriter.Write @ github.com/444112029012/short-url/internal/httpapi/security_headers.go:64:31
+        response.Write @ stdlib/src/net/http/server.go:1670:20
+      #20: for function net/http.response.WriteHeader
+        cacheControlWriter.WriteHeader @ github.com/444112029012/short-url/internal/httpapi/security_headers.go:57:30
+        response.WriteHeader @ stdlib/src/net/http/server.go:1202:20
+
+=== Package Results ===
+
+No other vulnerabilities found.
+
+=== Module Results ===
+
+No other vulnerabilities found.
+
+Your code is affected by 1 vulnerability from the Go standard library.
+This scan found no other vulnerabilities in packages you import or modules you
+require.

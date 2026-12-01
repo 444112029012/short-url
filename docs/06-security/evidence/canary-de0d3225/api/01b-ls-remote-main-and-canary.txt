@@ -1,0 +1,6 @@
+# extracted from api/01-ls-remote.txt; captured 2026-12-01 14:36:45 CST +0800 (Asia/Taipei)
+# HEAD / refs/heads/main:
+90e55d61aea20d0a6eb021872ae8557a6c6b84ae	HEAD
+90e55d61aea20d0a6eb021872ae8557a6c6b84ae	refs/heads/main
+# refs containing canary/ (expect none):
+(none)

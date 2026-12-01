@@ -1,0 +1,10 @@
+GET https://api.github.com/repos/444112029012/short-url/rulesets/rule-suites/5477410739
+Accept: application/vnd.github+json
+retrieved: 2026-12-01 15:47:00 CST
+HTTP status: 401
+
+{
+  "message": "Requires authentication",
+  "documentation_url": "https://docs.github.com/rest",
+  "status": "401"
+}

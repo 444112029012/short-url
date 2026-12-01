@@ -1,0 +1,2 @@
+ internal/httpapi/method_not_allowed_test.go | 69 +++++++++++++++++++++++++++++
+ 1 file changed, 69 insertions(+)

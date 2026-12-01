@@ -1,0 +1,25 @@
+manifest_sha256 54d9d41b7a75b460c7aa2cea013144b70da8b40fcfb77e29d8542e7178cbdef0 bytes 266139
+1.27 entries: 5
+---
+version 1.27.4 stable True
+keys ['version', 'stable', 'release_url', 'files']
+ file {'filename': 'go-1.27.4-linux-x64.tar.gz', 'arch': 'x64', 'platform': 'linux', 'download_url': 'https://github.com/actions/go-versions/releases/download/1.27.4-42945153609/go-1.27.4-linux-x64.tar.gz'}
+---
+version 1.27.3 stable True
+keys ['version', 'stable', 'release_url', 'files']
+ file {'filename': 'go-1.27.3-linux-x64.tar.gz', 'arch': 'x64', 'platform': 'linux', 'download_url': 'https://github.com/actions/go-versions/releases/download/1.27.3-39437817176/go-1.27.3-linux-x64.tar.gz'}
+---
+version 1.27.2 stable True
+keys ['version', 'stable', 'release_url', 'files']
+ file {'filename': 'go-1.27.2-linux-x64.tar.gz', 'arch': 'x64', 'platform': 'linux', 'download_url': 'https://github.com/actions/go-versions/releases/download/1.27.2-37875086547/go-1.27.2-linux-x64.tar.gz'}
+---
+version 1.27.1 stable True
+keys ['version', 'stable', 'release_url', 'files']
+ file {'filename': 'go-1.27.1-linux-x64.tar.gz', 'arch': 'x64', 'platform': 'linux', 'download_url': 'https://github.com/actions/go-versions/releases/download/1.27.1-33583469715/go-1.27.1-linux-x64.tar.gz'}
+---
+version 1.27.0 stable True
+keys ['version', 'stable', 'release_url', 'files']
+ file {'filename': 'go-1.27.0-linux-x64.tar.gz', 'arch': 'x64', 'platform': 'linux', 'download_url': 'https://github.com/actions/go-versions/releases/download/1.27.0-32325163857/go-1.27.0-linux-x64.tar.gz'}
+HAS_1.27.4 True
+exact versions 1.27.* ['1.27.0', '1.27.1', '1.27.2', '1.27.3', '1.27.4']
+api sha 82a09fae978e0c618341dea654343378abb7ff0f size 266139 url https://github.com/actions/go-versions/blob/main/versions-manifest.json git_url https://api.github.com/repos/actions/go-versions/git/blobs/82a09fae978e0c618341dea654343378abb7ff0f

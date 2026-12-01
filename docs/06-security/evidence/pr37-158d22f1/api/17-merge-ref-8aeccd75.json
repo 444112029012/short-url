@@ -1,0 +1,106 @@
+{
+  "sha": "8aeccd756d6b09980d9737f383a5fb7a65cd6715",
+  "node_id": "C_kwDOU--etdoAKDhhZWNjZDc1NmQ2YjA5OTgwZDk3MzdmMzgzYTVmYjdhNjVjZDY3MTU",
+  "commit": {
+    "author": {
+      "name": "YSW",
+      "email": "144210461+444112029012@users.noreply.github.com",
+      "date": "2026-12-01T06:27:24Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-12-01T06:27:24Z"
+    },
+    "message": "Merge 158d22f17be9b9ff813c70ebd96800bbd617c343 into 90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+    "tree": {
+      "sha": "9a1ee6cb54eb6586e5667a401eec8059a6c8076e",
+      "url": "https://api.github.com/repos/444112029012/short-url/git/trees/9a1ee6cb54eb6586e5667a401eec8059a6c8076e"
+    },
+    "url": "https://api.github.com/repos/444112029012/short-url/git/commits/8aeccd756d6b09980d9737f383a5fb7a65cd6715",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDmjMCRC1aQ7uu5UhlAAAoekQAEfhEvXXSR9KLkf/QtimQzUj\ntSNEUeFaaqPe1sjyQxOzkD0idkEc18GLDyiCgumI1fg4ZauJwzjq8TinqSBlT9K1\nkWfAuQRmG7iyYFF37wFf12yz2Rf9KrKv/vxSMTK5Meek42pFgGKhszLbRBybsDvw\nEfYHeVj+AHCUdPJnb/YYzpvN2J9mFmQZlq+FvepA+0JR3Q6r9LQMM/lCVvJeE5+x\nxi1OGDtqBN0s2n1pqD28IVCSk4e6f1W9FmLYDiZkmRB7bGU6vs8bB1i7g42QKhC1\nfUZ22yePAdNE8LCtpJHkBgo8KcyjglWOPrxZbH8KCwi7y9ALEBzN5xMxXnAyY0qi\nLsZFUIW/xqNwh25jOp04BQB33/38bfHTZXma1uC3Nn8bOBMJDva1mG3ilw0rHDnf\nPeN4OHRukJTI6MIWnAKZo9yh1Nvmxj9+jvJJ8r/ZgUZZdo3POROOun+2JdWGagxz\nf+y2CmVhtgbQLOIYg9CmexSWVKGVV+j51TUFBMm7W2ch8MzPi1kaoOxICg0LiOfe\nqm3P5OdxjwcJhjhnQw9yGaoUF628+VEJ5kUAgoxKB2l+EfjS3vOkkWFPMaoycr5a\ngXfAE9BpHjXuc8ZNdHlJ1oRoVJHFucOaILcH6dqZHJ9jtSlSGeh+0pgEF6YniWQk\nkYPWj5ABVdelE2GkFcF/\n=SLI4\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 9a1ee6cb54eb6586e5667a401eec8059a6c8076e\nparent 90e55d61aea20d0a6eb021872ae8557a6c6b84ae\nparent 158d22f17be9b9ff813c70ebd96800bbd617c343\nauthor YSW <144210461+444112029012@users.noreply.github.com> 1796106444 +0000\ncommitter GitHub <noreply@github.com> 1796106444 +0000\n\nMerge 158d22f17be9b9ff813c70ebd96800bbd617c343 into 90e55d61aea20d0a6eb021872ae8557a6c6b84ae\n",
+      "verified_at": "2026-12-01T06:27:25Z"
+    }
+  },
+  "url": "https://api.github.com/repos/444112029012/short-url/commits/8aeccd756d6b09980d9737f383a5fb7a65cd6715",
+  "html_url": "https://github.com/444112029012/short-url/commit/8aeccd756d6b09980d9737f383a5fb7a65cd6715",
+  "comments_url": "https://api.github.com/repos/444112029012/short-url/commits/8aeccd756d6b09980d9737f383a5fb7a65cd6715/comments",
+  "author": {
+    "login": "444112029012",
+    "id": 144210461,
+    "node_id": "U_kgDOCJh6HQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/444112029012",
+    "html_url": "https://github.com/444112029012",
+    "followers_url": "https://api.github.com/users/444112029012/followers",
+    "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+    "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+    "organizations_url": "https://api.github.com/users/444112029012/orgs",
+    "repos_url": "https://api.github.com/users/444112029012/repos",
+    "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/444112029012/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+      "url": "https://api.github.com/repos/444112029012/short-url/commits/90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+      "html_url": "https://github.com/444112029012/short-url/commit/90e55d61aea20d0a6eb021872ae8557a6c6b84ae"
+    },
+    {
+      "sha": "158d22f17be9b9ff813c70ebd96800bbd617c343",
+      "url": "https://api.github.com/repos/444112029012/short-url/commits/158d22f17be9b9ff813c70ebd96800bbd617c343",
+      "html_url": "https://github.com/444112029012/short-url/commit/158d22f17be9b9ff813c70ebd96800bbd617c343"
+    }
+  ],
+  "stats": {
+    "total": 69,
+    "additions": 69,
+    "deletions": 0
+  },
+  "files": [
+    {
+      "sha": "914b66e335a825947f78ea7b4e86aa23ae162754",
+      "filename": "internal/httpapi/method_not_allowed_test.go",
+      "status": "added",
+      "additions": 69,
+      "deletions": 0,
+      "changes": 69,
+      "blob_url": "https://github.com/444112029012/short-url/blob/8aeccd756d6b09980d9737f383a5fb7a65cd6715/internal%2Fhttpapi%2Fmethod_not_allowed_test.go",
+      "raw_url": "https://github.com/444112029012/short-url/raw/8aeccd756d6b09980d9737f383a5fb7a65cd6715/internal%2Fhttpapi%2Fmethod_not_allowed_test.go",
+      "contents_url": "https://api.github.com/repos/444112029012/short-url/contents/internal%2Fhttpapi%2Fmethod_not_allowed_test.go?ref=8aeccd756d6b09980d9737f383a5fb7a65cd6715",
+      "patch": "@@ -0,0 +1,69 @@\n+package httpapi_test\n+\n+import (\n+\t\"net/http\"\n+\t\"net/http/httptest\"\n+\t\"slices\"\n+\t\"strings\"\n+\t\"testing\"\n+)\n+\n+// UT-HR-405-ALLOW (SEC-010 ENG-020): a registered path requested with a\n+// method it does not register must answer 405 with an Allow header that\n+// lists exactly the registered methods, each once. chi v5.3.0 appended the\n+// same method again when a static route and the /{shortCode} param route\n+// both matched (e.g. /health), yielding \"Allow: GET\" twice, and treated the\n+// QUERY method as unknown (no Allow at all). Per README line 68 the 405 body\n+// is empty and carries no Content-Type; Allow is a single header line.\n+func TestUTHR405Allow(t *testing.T) {\n+\tsrv := newServer(t)\n+\tcases := []struct {\n+\t\tname, method, path string\n+\t\tallow              []string\n+\t}{\n+\t\t{\"health static+param overlap\", http.MethodPost, \"/health\", []string{http.MethodGet}},\n+\t\t{\"health QUERY (chi v5.4.0 known method)\", \"QUERY\", \"/health\", []string{http.MethodGet}},\n+\t\t{\"health PUT\", http.MethodPut, \"/health\", []string{http.MethodGet}},\n+\t\t{\"create route DELETE\", http.MethodDelete, \"/api/v1/urls\", []string{http.MethodPost}},\n+\t\t{\"create route GET\", http.MethodGet, \"/api/v1/urls\", []string{http.MethodPost}},\n+\t\t{\"stats route POST\", http.MethodPost, \"/api/v1/urls/Abc12345/stats\", []string{http.MethodGet}},\n+\t\t{\"redirect route DELETE\", http.MethodDelete, \"/Abc12345\", []string{http.MethodGet}},\n+\t}\n+\tfor _, tc := range cases {\n+\t\tt.Run(tc.name, func(t *testing.T) {\n+\t\t\trec := httptest.NewRecorder()\n+\t\t\tsrv.ServeHTTP(rec, httptest.NewRequest(tc.method, tc.path, nil))\n+\t\t\tif rec.Code != http.StatusMethodNotAllowed {\n+\t\t\t\tt.Fatalf(\"%s %s status %d, want 405\", tc.method, tc.path, rec.Code)\n+\t\t\t}\n+\t\t\tif n := len(rec.Header().Values(\"Allow\")); n != 1 {\n+\t\t\t\tt.Errorf(\"%s %s Allow header lines %d, want 1: %q\", tc.method, tc.path, n, rec.Header().Values(\"Allow\"))\n+\t\t\t}\n+\t\t\tif rec.Body.Len() != 0 {\n+\t\t\t\tt.Errorf(\"%s %s 405 body %q, want empty\", tc.method, tc.path, rec.Body.String())\n+\t\t\t}\n+\t\t\tif ct, ok := rec.Header()[\"Content-Type\"]; ok {\n+\t\t\t\tt.Errorf(\"%s %s 405 Content-Type %q, want absent\", tc.method, tc.path, ct)\n+\t\t\t}\n+\t\t\tvar got []string\n+\t\t\tfor _, line := range rec.Header().Values(\"Allow\") {\n+\t\t\t\tfor _, m := range strings.Split(line, \",\") {\n+\t\t\t\t\tif m = strings.TrimSpace(m); m != \"\" {\n+\t\t\t\t\t\tgot = append(got, m)\n+\t\t\t\t\t}\n+\t\t\t\t}\n+\t\t\t}\n+\t\t\tsorted := slices.Clone(got)\n+\t\t\tslices.Sort(sorted)\n+\t\t\tif len(slices.Compact(slices.Clone(sorted))) != len(got) {\n+\t\t\t\tt.Errorf(\"%s %s Allow has duplicates: %q\", tc.method, tc.path, got)\n+\t\t\t}\n+\t\t\twant := slices.Clone(tc.allow)\n+\t\t\tslices.Sort(want)\n+\t\t\tif !slices.Equal(sorted, want) {\n+\t\t\t\tt.Errorf(\"%s %s Allow %q (count %d), want %q (count %d)\", tc.method, tc.path, got, len(got), tc.allow, len(tc.allow))\n+\t\t\t}\n+\t\t\tassertBaselineHeaders(t, rec)\n+\t\t})\n+\t}\n+}"
+    }
+  ]
+}

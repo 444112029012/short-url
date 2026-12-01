@@ -1,0 +1,5 @@
+# git ls-remote 2026-12-01 14:36:10 CST
+90e55d61aea20d0a6eb021872ae8557a6c6b84ae	refs/heads/main
+158d22f17be9b9ff813c70ebd96800bbd617c343	refs/heads/test/ENG-020-405-allow-header
+158d22f17be9b9ff813c70ebd96800bbd617c343	refs/pull/37/head
+8aeccd756d6b09980d9737f383a5fb7a65cd6715	refs/pull/37/merge

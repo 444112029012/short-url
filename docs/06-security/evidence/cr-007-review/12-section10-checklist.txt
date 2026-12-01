@@ -1,0 +1,46 @@
+# 39 號 §10 核對結果（安全部，2026-11-19）
+狀態值：PASS／FAIL／待實測（CI）／PASS（附條件或附建議）
+
+1 草稿使用編號 CR-007；類型為標準變更
+  結果：PASS
+  證據：CR-007-ci-go-1.27.4-v0.1.md 檔頭「文件：變更申請 CR-007」、第 21 行「類型：**標準變更**」
+
+2 擬議 go.mod 僅將 go 行改為 1.27.4，無 toolchain 行，模組圖無夾帶升級
+  結果：PASS
+  證據：go.mod.proposed sha256 c2041f9125f0af30796df39a61ea37bee7aa0983f42ee4e18b7c588e4f2f8c77 與 commit 97033905、套用後 worktree 一致；對 base 僅第 3 行 1.27.3→1.27.4；無 toolchain 行；go.sum 未改（3965f876…）；go list -m all（go1.27.4＋GOTOOLCHAIN=local）base 與 patched 各 27 列完全相同、exit 0；go mod tidy 後 go.mod／go.sum sha256 不變；go mod verify exit 0（all modules verified）
+
+3 擬議 workflow：三處 go-version "1.27.4"；check-latest: false；setup-go SHA 未改；gosec 安裝與 h1 比對未改
+  結果：PASS
+  證據：套用後行號 64、101、152 為 go-version: "1.27.4"（與維運宣稱相符）；三處 check-latest: false；uses SHA 不變（見 05-yaml）；gosec@v2.30.0 與 expected h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0= 未改；govulncheck@v1.8.0 未改。結構性比對：去掉 job env、斷言步驟、並還原 go-version 後，三個 Go job 其餘內容與 base 完全相同；gitleaks job 完全相同。
+
+4 三個 Go job 皆設 GOTOOLCHAIN: local（或等價、且覆蓋相同範圍）
+  結果：PASS
+  證據：job 層級（與 runs-on 同層，4 格縮排）env GOTOOLCHAIN: local，位於 sast-gosec 58–59、sca-govulncheck 95–96、unit-test 146–147 行；secrets-gitleaks 未設；無 workflow 層級 env。
+
+5 是否補上 Go 版本斷言步驟；若有，失敗條件是否足夠（不是 go1.27.4 即失敗）
+  結果：PASS（設計與本機模擬）；待實測（CI／L8）
+  證據：三個 job 在 setup-go 之後、指定後續步驟之前插入相同步驟「Assert Go toolchain is go1.27.4 (SCR-053)」；指令含 set -euo pipefail、got="$(go env GOVERSION)"、比對 "go1.27.4"、不符則 ::error:: 並 exit 1。本機：go1.27.4＋GOTOOLCHAIN=local 輸出 go env GOVERSION=go1.27.4、exit 0；go1.27.3＋GOTOOLCHAIN=local（patched tree）輸出 ::error::expected go1.27.4, got go1.27.3、exit 1。尚未在 GitHub Actions 實跑。
+
+6 未放寬 §4 門檻、未改 job 名、未把 required check 改為可略過、未改 ruleset
+  結果：PASS（就本機 commit／草稿而言）
+  證據：job 名稱仍為 secrets-gitleaks／sast-gosec／sca-govulncheck／unit-test；fail-on-severity: critical 不變；gosec -severity=high -no-fail=false -tests 不變；govulncheck ./... 不變；on／permissions／concurrency 不變；commit 僅 4 檔，不含 ruleset。維運稱未改 GitHub 設定；安全部未寫入任何設定。01-ci-pipeline v0.2.6 對 v0.2.5 的 diff 未放寬門檻（見 09）。
+
+7 範圍符合 S1；同一 commit 包含 go.mod 與三處 setup-go（及 GOTOOLCHAIN）
+  結果：PASS（附說明）
+  證據：9703390518f25e162a9d2a7d17bd62d5b0bea120 為單一 parent（00fedc2d）的非 merge commit；git show --stat 4 files：ci-devsecops.yml、go.mod、README.md、README.en.md（31 insertions, 7 deletions）。README 兩檔僅第 16 行釘版句 1.27.3→1.27.4，仍保留系列描述「Go 1.27.x」（非 setup-go 釘版）。符合 39 號 S1 第 161 行「允許的附帶文件改動」。與 S5「S4 之後」改 README 的時點並存，見評估建議。
+
+8 回滾說明清楚（含 GOTOOLCHAIN）
+  結果：PASS
+  證據：CR §7：同一 commit 還原 workflow 至 06833a31…、go.mod 至 3a33db76…（go 1.27.3），GOTOOLCHAIN 與斷言一併回滾；若 README 已隨本體合併則還原至 e374f10e…／8fa33a86…；禁止放寬門檻、關閉 required check、無核准單先合併。與 S7 相符。
+
+9 G404 金絲雀計畫符合 S4（含「推分支前須使用者核准」）
+  結果：PASS
+  證據：§9.4 ⑬：合併後 7 日內；分支 canary/cr007-g404-red；推分支前須使用者在維運部聊天核准並綁定 SHA；預期 sast-gosec 紅燈（G404 HIGH、Issues 1、exit 1）；刪分支後分開記載 ls-remote 確認不存在的時間。
+
+10 文件影響清單含 03 號、01-ci-pipeline、根目錄 README、G5 清單（S5／S6），且不改寫歷史 evidence
+  結果：PASS（附建議：README 時點）
+  證據：S5／S6 均有對照。01-ci-pipeline v0.2.6 草稿已備、不在本體 commit，計畫於 ⑭（文件 PR）。03 號由安全部依 S5 辦理。G5 清單列為後續、不進本體。README 已納入本體 commit。維運稱未改歷史 evidence、未改 06-security 原檔（安全部核對時亦未改那些原檔）。
+
+11 安全部對擬議檔做 sha256sum 核對，並把草稿 SHA256SUMS 寫入後續確認檔
+  結果：PASS
+  證據：本目錄 01-ops-SHA256SUMS.copy 與 01-ops-sha256sums-check.txt。維運 SHA256SUMS sha256 a31ada443591d914f10032f6092b686905c38d5ce34ddf9fa9b460665b6f20e6（44 列），sha256sum -c 全部 OK。交付清單六個具名檔雜湊皆相符；清單寫 proposed.yml，實際檔名為 ci-devsecops.proposed.yml（雜湊 7d37e6d8… 相符）。

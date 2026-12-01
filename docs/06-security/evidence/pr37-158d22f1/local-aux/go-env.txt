@@ -1,0 +1,4 @@
+2026-12-01 14:34:26 CST
+go=/workspace/sec-go1274/toolchains/go1.27.4/go/bin/go go version go1.27.4 linux/amd64
+GOVERSION=go1.27.4 GOTOOLCHAIN=local
+HEAD=158d22f17be9b9ff813c70ebd96800bbd617c343

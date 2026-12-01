@@ -1,0 +1,54 @@
+[gosec] 2026/12/01 12:51:39 Including rules: default
+[gosec] 2026/12/01 12:51:39 Excluding rules: default
+[gosec] 2026/12/01 12:51:39 Including analyzers: default
+[gosec] 2026/12/01 12:51:39 Excluding analyzers: default
+[gosec] 2026/12/01 12:51:39 Import directory: /workspace/sec-go1274/pr38-97033905/internal/config
+[gosec] 2026/12/01 12:51:39 Import directory: /workspace/sec-go1274/pr38-97033905/internal/observability
+[gosec] 2026/12/01 12:51:39 Import directory: /workspace/sec-go1274/pr38-97033905/internal/integration
+[gosec] 2026/12/01 12:51:39 Import directory: /workspace/sec-go1274/pr38-97033905/internal/health
+[gosec] 2026/12/01 12:51:39 Import directory: /workspace/sec-go1274/pr38-97033905/internal/ratelimit
+[gosec] 2026/12/01 12:51:39 Import directory: /workspace/sec-go1274/pr38-97033905/internal/ports
+[gosec] 2026/12/01 12:51:39 Import directory: /workspace/sec-go1274/pr38-97033905/cmd/shorturl
+[gosec] 2026/12/01 12:51:39 Import directory: /workspace/sec-go1274/pr38-97033905/internal/application
+[gosec] 2026/12/01 12:51:39 Import directory: /workspace/sec-go1274/pr38-97033905/internal/domain
+[gosec] 2026/12/01 12:51:39 Checking package: health
+[gosec] 2026/12/01 12:51:39 Checking file: /workspace/sec-go1274/pr38-97033905/internal/health/health.go
+[gosec] 2026/12/01 12:51:39 Import directory: /workspace/sec-go1274/pr38-97033905/internal/httpapi
+[gosec] 2026/12/01 12:51:40 Checking package: config
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/config/config.go
+[gosec] 2026/12/01 12:51:40 Checking package: observability
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/observability/hooks.go
+[gosec] 2026/12/01 12:51:40 Import directory: /workspace/sec-go1274/pr38-97033905/internal/infra/sqlite
+[gosec] 2026/12/01 12:51:40 Checking package: ports
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/ports/store.go
+[gosec] 2026/12/01 12:51:40 Checking package: application
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/application/redirect.go
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/application/service.go
+[gosec] 2026/12/01 12:51:40 Checking package: domain
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/domain/errors.go
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/domain/generator.go
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/domain/types.go
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/domain/validator.go
+[gosec] 2026/12/01 12:51:40 Checking package: ratelimit
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/ratelimit/guard.go
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/ratelimit/source.go
+[gosec] 2026/12/01 12:51:40 Checking package: httpapi
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/httpapi/adapter.go
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/httpapi/mapper.go
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/httpapi/response.go
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/httpapi/router.go
+[gosec] 2026/12/01 12:51:40 Checking file: /workspace/sec-go1274/pr38-97033905/internal/httpapi/security_headers.go
+[gosec] 2026/12/01 12:51:48 Checking package: sqlite
+[gosec] 2026/12/01 12:51:48 Checking file: /workspace/sec-go1274/pr38-97033905/internal/infra/sqlite/store.go
+[gosec] 2026/12/01 12:51:48 Checking package: main
+[gosec] 2026/12/01 12:51:48 Checking file: /workspace/sec-go1274/pr38-97033905/cmd/shorturl/main.go
+Results:
+
+
+Summary:
+  Gosec  : dev
+  Files  : 19
+  Lines  : 1719
+  Nosec  : 0
+  Issues : 0
+

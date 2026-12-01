@@ -1,0 +1,29 @@
+RUN 46577913581 pull_request completed success
+head_sha 9703390518f25e162a9d2a7d17bd62d5b0bea120
+head_branch ci/CR-007-go-1.27.4
+created 2026-12-01 12:44:31 Asia/Taipei
+run_started 2026-12-01 12:44:31 Asia/Taipei
+updated 2026-12-01 12:46:15 Asia/Taipei
+name ci-devsecops
+path .github/workflows/ci-devsecops.yml
+check_suite_id 125976375423
+JOB 142404944957 sca-govulncheck success completed
+  started 2026-12-01 12:44:35 Asia/Taipei completed 2026-12-01 12:45:20 Asia/Taipei head 9703390518f25e162a9d2a7d17bd62d5b0bea120
+  step 4: Assert Go toolchain is go1.27.4 (SCR-053) success
+  step 5: Ensure go.sum present success
+  step 7: Run govulncheck success
+JOB 142404945206 sast-gosec success completed
+  started 2026-12-01 12:44:35 Asia/Taipei completed 2026-12-01 12:46:14 Asia/Taipei head 9703390518f25e162a9d2a7d17bd62d5b0bea120
+  step 4: Assert Go toolchain is go1.27.4 (SCR-053) success
+  step 5: Install gosec success
+  step 7: Run gosec (block HIGH/CRITICAL) success
+JOB 142404945224 secrets-gitleaks success completed
+  started 2026-12-01 12:44:35 Asia/Taipei completed 2026-12-01 12:44:40 Asia/Taipei head 9703390518f25e162a9d2a7d17bd62d5b0bea120
+  step 3: Install gitleaks success
+  step 4: Run gitleaks success
+JOB 142404945374 unit-test success completed
+  started 2026-12-01 12:44:34 Asia/Taipei completed 2026-12-01 12:45:46 Asia/Taipei head 9703390518f25e162a9d2a7d17bd62d5b0bea120
+  step 4: Assert Go toolchain is go1.27.4 (SCR-053) success
+  step 5: go vet success
+  step 6: go test (-race, JSON) success
+  step 7: ENG-011 per-source isolation test must PASS (no SKIP) success

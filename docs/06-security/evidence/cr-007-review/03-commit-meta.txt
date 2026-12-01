@@ -1,0 +1,16 @@
+FULL=9703390518f25e162a9d2a7d17bd62d5b0bea120
+SHORT=9703390
+PARENTS=00fedc2d131b58e23961df6f410776fc39dd280f
+AUTHOR=444112029012 144210461+444112029012@users.noreply.github.com
+DATE=2026-11-19 16:11:03 +0800
+SUBJECT=ci: 將 Go 釘為 1.27.4，並設 GOTOOLCHAIN=local（CR-007）
+BODY=修 GO-2026-6859，併 SCR-053。同一 commit 改：
+- go.mod 第 3 行（不加 toolchain 行）
+- workflow 檔頭註解、三處 setup-go 的 go-version
+- 三個 Go job（sast-gosec、sca-govulncheck、unit-test）各在
+  job 層級設 GOTOOLCHAIN: local，並在 setup-go 之後加
+  「Assert Go toolchain is go1.27.4 (SCR-053)」斷言步驟
+- README.md 與 README.en.md 第 16 行釘版句
+門檻、四個 required job 名稱、gosec pin／h1、setup-go SHA、
+check-latest: false、dependency-review、ruleset 均不變。
+

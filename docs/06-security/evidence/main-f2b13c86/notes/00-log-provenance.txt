@@ -1,0 +1,16 @@
+CI job logs in logs/ were retrieved 2026-12-01 via cursor-github MCP get_job_logs
+(jobs 142475304440 secrets-gitleaks, 142475303881 sast-gosec,
+142475304229 sca-govulncheck, 142475304231 unit-test of run 46599040301).
+MCP results were wrapped in a cursor_untrusted_data fence; files stored here
+are the inner GitHub Actions log text after that wrapper was stripped, starting
+at the first "2026-12-01T" timestamp line and ending at the last non-empty log
+line (the Node.js 20 deprecation warning). SHA256 in SHA256SUMS is of the
+stripped files.
+Unauthenticated download of artifact 15462368975 returned HTTP 401
+("Requires authentication"); see api/12-artifact-15462368975-unauth-download.txt.
+Official digest from the artifacts API and from the unit-test upload log is
+sha256:00a8ab47edef4403876253d8e3b59822c88ffc26ebf3d71ec75c44fbb3cd31cc.
+L7 counts are therefore 待證 until a digest-matching zip is independently verified.
+This directory does not include, and did not read or modify,
+evidence/pr37-158d22f1/ (that directory's 20 號 was being renumbered to 21 號
+when this file was written).

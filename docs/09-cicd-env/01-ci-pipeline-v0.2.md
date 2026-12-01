@@ -1,9 +1,9 @@
 ---
 文件：CI 流水線設計與分支保護
-版本：v0.2.5
-狀態：核准（D-07 CI 變更、D-08 合併路徑 A；RR-006 已接受）
+版本：v0.2.6
+狀態：草稿（CR-007 已合併；待文件 PR 入庫。D-07、D-08、RR-006 既有核准未撤回）
 負責角色：維運部
-最後更新：2026-11-03
+最後更新：2026-12-01
 對應需求：NFR-004、SI-05、SEC-009、SEC-010、SEC-011
 專案代號：SHORTURL
 ---
@@ -40,7 +40,7 @@
 | 容器映像 | — | **Trivy image** | 開源 | **有 Dockerfile 時啟用** |
 | IaC／組態 | — | Checkov 或 Trivy misconfig | 開源 | **暫不適用**（尚無 Terraform）；**有 Dockerfile 時**可掃 misconfig |
 
-### 2.1 現行版本鎖定（v0.2，PR #2 起；CR-002 自 PR #15 起；CR-005 自 PR #29 起；CR-006 自 PR #31 起）
+### 2.1 現行版本鎖定（v0.2，PR #2 起；CR-002 自 PR #15 起；CR-005 自 PR #29 起；CR-006 自 PR #31 起；CR-007 自 PR #38 起）
 
 | 項目 | 版本 | 理由 |
 |---|---|---|
@@ -49,13 +49,20 @@
 | Go toolchain（**CR-002，依 D-13，已由 CR-006 取代；[PR #15](https://github.com/444112029012/short-url/pull/15) 已於 2026-10-19 10:22（UTC+8）合併，merge commit `c341be1`**） | `go 1.27.2`／`setup-go` 三處皆精確 `"1.27.2"`、`check-latest: false` | 1.27.1 有 5 個可達標準庫漏洞（GO-2026-6617／6613／6612／6611／6603），1.27.2 已修補；禁止 `1.27.x` |
 | gosec（**CR-002，依 D-13，已由 CR-005 取代**） | `v2.29.1-0.20261015133444-707f2271f665`（commit `707f2271f66579a18e1da25794b1e8012247274b`） | v2.29.0 內含 x/tools v0.49.0，讀不了 Go 1.27.2 的 export data v5；上游尚無發行版。CI 以 `go version -m` 比對 h1 `h1:KvLOP3HNC+bEcwPGBQ4mVI70uhZ/scyFgiF1IVooj40=`，不符即失敗；不得關閉 sumdb 驗證或改 `GOPROXY=direct`；`-severity=high`、`-no-fail=false` 不變。上游發行後換回發行版（C7） |
 | gosec（**CR-005，依 D-19，現行；[PR #29](https://github.com/444112029012/short-url/pull/29) 已於 2026-10-27 16:37（UTC+8）合併，merge commit `db380a4`**） | `v2.30.0`（tag 指向 commit `5eb1d104ef85ff2c905c877eb600e8c1dee33a22`） | 上游已發行 v2.30.0（內含 x/tools v0.52.0），換回發行版，C7 的觸發條件成立。CI 以 `go version -m` 比對 h1 `h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0=`，不符即失敗；其餘規則同 CR-002 列（不得關閉 sumdb、不得改 `GOPROXY=direct`；`-severity=high`、`-no-fail=false`、`-tests` 不變）。合併後 main push run 40474778561 四綠；K4 G404 金絲雀 run 40477332321 sast-gosec 如預期轉紅（證據 `evidence/cr-005/19`–`21`，安全部 32 號結案） |
-| Go toolchain（**CR-006，現行；[PR #31](https://github.com/444112029012/short-url/pull/31) 已於 2026-11-03 09:20（UTC+8）合併，merge commit `1b53fcd`**） | `go 1.27.3`／`setup-go` 三處皆精確 `"1.27.3"`、`check-latest: false` | 1.27.2 的 gosec 二進位含 GO-2026-6809（情境嚴重度低，14 日規則不適用），1.27.3 已修補，RR-012 可結案（安全部 35 號）；禁止 `1.27.x`；gosec `v2.30.0`／h1 不變。合併後 main push run 41559091290 四綠，三個 Go job 皆 `go1.27.3`、gosec 57／7485／0／0（證據 `evidence/cr-006/`）；G404 金絲雀已完成（35 號 S4）：分支 `canary/cr006-g404-red`，commit `790b1c3aeef41ae5c80d6831b4afed27cebe926e`（parent `1b53fcde`），workflow_dispatch run 41561438299，sast-gosec 如預期轉紅（`canary.go:12` G404 HIGH、Issues 1、exit code 1），分支已於 2026-11-03 09:44:26（UTC+8）刪除（證據 `evidence-canary-g404/`，SHA256SUMS `20a382d1…`） |
+| Go toolchain（**CR-006，已由 CR-007 取代；[PR #31](https://github.com/444112029012/short-url/pull/31) 已於 2026-11-03 09:20（UTC+8）合併，merge commit `1b53fcd`**） | `go 1.27.3`／`setup-go` 三處皆精確 `"1.27.3"`、`check-latest: false` | 1.27.2 的 gosec 二進位含 GO-2026-6809（情境嚴重度低，14 日規則不適用），1.27.3 已修補，RR-012 可結案（安全部 35 號）；禁止 `1.27.x`；gosec `v2.30.0`／h1 不變。合併後 main push run 41559091290 四綠，三個 Go job 皆 `go1.27.3`、gosec 57／7485／0／0（證據 `evidence/cr-006/`）；G404 金絲雀已完成（35 號 S4）：分支 `canary/cr006-g404-red`，commit `790b1c3aeef41ae5c80d6831b4afed27cebe926e`（parent `1b53fcde`），workflow_dispatch run 41561438299，sast-gosec 如預期轉紅（`canary.go:12` G404 HIGH、Issues 1、exit code 1），分支已於 2026-11-03 09:44:26（UTC+8）刪除（證據 `evidence-canary-g404/`，SHA256SUMS `20a382d1…`） |
+| Go toolchain（**CR-007，現行；[PR #38](https://github.com/444112029012/short-url/pull/38) 已於 2026-12-01 13:23:50（UTC+8）合併，merge commit `90e55d61`**） | `go 1.27.4`／`setup-go` 三處皆精確 `"1.27.4"`、`check-latest: false`；三個 Go job（`sast-gosec`、`sca-govulncheck`、`unit-test`）於 job 層級設 `GOTOOLCHAIN: local`，並在 setup-go 之後加斷言步驟「Assert Go toolchain is go1.27.4 (SCR-053)」；`secrets-gitleaks` 不設此 env | 1.27.3 的標準庫 `net/http` 含 GO-2026-6859（官方無 CVSS；次要來源 NVD／GHSA Medium 5.9；安全部 39 號情境風險低，03 號 14 日規則不適用）。1.27.4 已修補。禁止 `1.27.x`／`stable`；gosec `v2.30.0`／h1 不變；`go.mod` 不加 toolchain 行。合併後 main push run [46582647201](https://github.com/444112029012/short-url/actions/runs/46582647201) 四綠，三個 Go job 皆 `go1.27.4` 且斷言步驟通過（`go env GOVERSION=go1.27.4`、`GOTOOLCHAIN: local`）、gosec 57／7485／0／0。G404 金絲雀尚未執行（此句待金絲雀完成後更正）；預定分支名 `canary/cr007-g404-red`，推送前須使用者核准。 |
 | govulncheck | `v1.8.0` | 舊版 `v1.1.3` 無法以 Go 1.25+ 編譯；`govulncheck ./...` 非零即擋，不變 |
 | gitleaks | `8.21.2` | 不變 |
 
 **維護規則**：Go 僅使用官方支援中的兩條版本線；`go.mod` 的 `go`／`toolchain` 須與 CI `setup-go` 一致；掃描器**精確釘版**（release tag 或 commit SHA，禁止 `@latest`）；升版須維持「High／Critical 擋」語意，並於 PR 說明附新舊版本對照與 CI 綠燈。
 
 > Action 版本字串於範例檔僅供參考；**穩定後須釘定 commit SHA**（見 [`examples/ci-devsecops.yml.example`](./examples/ci-devsecops.yml.example)）。
+
+### 2.2 執行環境與快取（記錄項，非阻擋條件）
+
+workflow 四個 job 皆為 `runs-on: ubuntu-latest`。**`ubuntu-latest` 會隨 GitHub hosted runner 映像滾動**，不是釘死的 OS 版本。合併後 main push run [46582647201](https://github.com/444112029012/short-url/actions/runs/46582647201)（2026-12-01，head `90e55d61`）四個 job 的 Image 皆為 **ubuntu-26.04**（Version `20261122.9.1`，OS Ubuntu 26.04.1 LTS）。先前基準 run [41777183872](https://github.com/444112029012/short-url/actions/runs/41777183872)（main `00fedc2d`）為 ubuntu-24.04。
+
+setup-go 快取 key 形如 `setup-go-Linux-x64-<ubuntuNN>-go-1.27.4-<sha256(sha256(go.sum))>`。本 run 三個 Go job 的 key 皆為 `setup-go-Linux-x64-ubuntu26-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b`（雜湊段與 go.sum 不變時的預期值相同；前綴由先前的 `ubuntu24` 改為 `ubuntu26`）。**L2（cache key）只記錄，不作為阻擋條件**；命中或未命中不作判定。是否將 `runs-on` pin 到 `ubuntu-26.04` 另案評估，不在本文件改版範圍，亦未改 workflow。
 
 ---
 
@@ -235,3 +242,4 @@ checkout
 | v0.2.3 | 2026-10-27 | 維運部 | CR-005（D-19）：§2.1 gosec 改為發行版 `v2.30.0`＋h1 比對，CR-002 列標「已由 CR-005 取代」；PR #29 已合併（`db380a4`），main 四綠，K4 金絲雀已轉紅。門檻未放寬；檔名維持 v0.2 |
 | v0.2.4 | 2026-11-03 | 維運部 | CR-006：§2.1 新增 Go 1.27.3 列（PR #31 已合併，`1b53fcd`；main run 41559091290 四綠），CR-002 Go 1.27.2 列標「已由 CR-006 取代」；gosec 版本與 h1 不變。G404 金絲雀尚未執行（此句已由 v0.2.5 更正）。門檻未放寬；檔名維持 v0.2 |
 | v0.2.5 | 2026-11-03 | 維運部 | 依審查部 PR33-R1：更正 v0.2.4「G404 金絲雀尚未執行」為已完成——分支 `canary/cr006-g404-red`，commit `790b1c3aeef41ae5c80d6831b4afed27cebe926e`（parent `1b53fcde`），workflow_dispatch run 41561438299，sast-gosec 失敗：`canary.go:12` G404（Severity: HIGH）、Issues 1、exit code 1；分支已於 2026-11-03 09:44:26（UTC+8）刪除；證據 `evidence-canary-g404/`（SHA256SUMS `20a382d1c50a69dfd44458b020f0370f50ca9ea8a38f0ae9f2442178d3d9c536`）。§2.1 CR-006 列同步更新。門檻未放寬；檔名維持 v0.2 |
+| v0.2.6 | 2026-12-01 | 維運部 | CR-007（[PR #38](https://github.com/444112029012/short-url/pull/38) 已合併，merge `90e55d61`；main push run 46582647201 四綠）：§2.1 新增 Go 1.27.4 列（含 `GOTOOLCHAIN: local` 與 SCR-053 斷言步驟，修 GO-2026-6859），CR-006 列標「已由 CR-007 取代」；新增 §2.2 註記 `ubuntu-latest` 會滾動、目前為 ubuntu-26.04，L2（cache key）只記錄不作為阻擋條件。G404 金絲雀尚未執行。門檻未放寬；四個 required job 名稱未改；檔名維持 `01-ci-pipeline-v0.2.md`（D-25：舊版 v0.2.5 另存 `01-ci-pipeline-v0.2.5-snapshot.md`） |

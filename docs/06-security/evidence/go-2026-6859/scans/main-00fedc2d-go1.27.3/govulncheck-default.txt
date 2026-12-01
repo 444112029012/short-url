@@ -1,0 +1,34 @@
+=== Symbol Results ===
+
+Vulnerability #1: GO-2026-6859
+    HTTP/1 server crash due to MaxBytesReader header race in net/http
+  More info: https://pkg.go.dev/vuln/GO-2026-6859
+  Standard library
+    Found in: net/http@go1.27.3
+    Fixed in: net/http@go1.27.4
+    Example traces found:
+      #1: internal/httpapi/security_headers.go:64:31: httpapi.cacheControlWriter.Write calls http2.responseWriter.Write, which eventually calls http.CanonicalHeaderKey
+      #2: internal/httpapi/adapter.go:129:18: httpapi.HTTPAPIAdapter.HandleRedirect calls http.Header.Del
+      #3: internal/ratelimit/source.go:69:31: ratelimit.ClientSource calls http.Header.Get
+      #4: internal/httpapi/adapter.go:134:12: httpapi.HTTPAPIAdapter.HandleRedirect calls http.Header.Set
+      #5: internal/ratelimit/source.go:82:37: ratelimit.joinedForwardedFor calls http.Header.Values
+      #6: cmd/shorturl/main.go:70:33: shorturl.run calls http.Server.ListenAndServe
+      #7: cmd/shorturl/main.go:86:21: shorturl.run calls http.Server.Shutdown
+      #8: internal/httpapi/adapter.go:171:24: httpapi.decodeCreate calls io.ReadAll, which eventually calls http.body.Read
+      #9: internal/httpapi/adapter.go:171:24: httpapi.decodeCreate calls io.ReadAll, which eventually calls http.bodyEOFSignal.Read
+      #10: internal/httpapi/adapter.go:171:24: httpapi.decodeCreate calls io.ReadAll, which eventually calls http.bodyLocked.Read
+      #11: internal/httpapi/security_headers.go:64:31: httpapi.cacheControlWriter.Write calls http2.responseWriter.Write, which eventually calls http.checkConnErrorWriter.Write
+      #12: internal/httpapi/security_headers.go:64:31: httpapi.cacheControlWriter.Write calls http2.responseWriter.Write, which eventually calls http.chunkWriter.Write
+      #13: internal/httpapi/adapter.go:171:24: httpapi.decodeCreate calls io.ReadAll, which eventually calls http.connReader.Read
+      #14: internal/httpapi/adapter.go:171:24: httpapi.decodeCreate calls io.ReadAll, which eventually calls http.expectContinueReader.Read
+      #15: cmd/shorturl/main.go:77:15: shorturl.run calls signal.Notify, which eventually calls http.loggingConn.Read
+      #16: internal/infra/sqlite/store.go:123:28: sqlite.URLStore.Save calls sql.DB.ExecContext, which eventually calls http.loggingConn.Write
+      #17: internal/httpapi/adapter.go:171:24: httpapi.decodeCreate calls io.ReadAll, which eventually calls http.maxBytesReader.Read
+      #18: cmd/shorturl/main.go:77:15: shorturl.run calls signal.Notify, which eventually calls http.onceCloseListener.Close
+      #19: internal/httpapi/security_headers.go:64:31: httpapi.cacheControlWriter.Write calls http.response.Write
+      #20: internal/httpapi/security_headers.go:57:30: httpapi.cacheControlWriter.WriteHeader calls http.response.WriteHeader
+
+Your code is affected by 1 vulnerability from the Go standard library.
+This scan found no other vulnerabilities in packages you import or modules you
+require.
+Use '-show verbose' for more details.

@@ -1,0 +1,8 @@
+# CR-007 v0.1 安全部核對證據
+時區：Asia/Taipei（UTC+8）
+開始：2026-11-19 16:16:26 CST
+本目錄產生：見檔案 mtime；SHA256SUMS 產生時間見 00-sums-created.txt
+約束：只讀評估。未修改 /workspace/rebuild/cr-007/、/workspace/ops-cr007，未推送、未留言、未改 GitHub 設定。未寫 exploit。
+獨立 worktree：/workspace/sec-go1274/cr007-apply（自 short-url 於 00fedc2d 新增，僅套用維運 patch）
+工具鏈：/workspace/sec-go1274/toolchains/go1.27.4/go（官方 linux/amd64 sha256 7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840，先前於 2026-11-19 15:56:53 CST 核對）
+govulncheck：/workspace/sec-go1274/gopath-govulncheck/bin/govulncheck（v1.8.0）

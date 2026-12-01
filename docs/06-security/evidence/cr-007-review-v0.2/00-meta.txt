@@ -1,0 +1,11 @@
+title: 安全部對維運 CR-007 v0.2 只讀複核
+reviewer: 安全部
+time_zone: Asia/Taipei (UTC+8)；本目錄時間皆取自 date，box 時區 CST
+started: 2026-11-19 16:51:38 CST
+evidence_packed: 2026-11-19 16:56:04 CST（打包開始）
+constraints:
+  - 全程只讀：未修改 /workspace/rebuild/cr-007/、/workspace/ops-cr007 或其他部門檔案
+  - GitHub 只讀：未推送、未留言、未開 PR、未建立或推送任何分支
+  - 證據只新增於本目錄
+  - 未撰寫 exploit
+scope: 核對 CR-007 v0.2 交付雜湊、與 v0.1 差異、本體 patch／commit 是否不變、維運五點、條件／門檻是否放寬、是否符合 39 號 S1～S9、是否建議 39 號 v0.3

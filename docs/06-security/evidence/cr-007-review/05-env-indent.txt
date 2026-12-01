@@ -1,0 +1,52 @@
+-----
+29:  secrets-gitleaks:
+30:    name: secrets-gitleaks
+31:    runs-on: ubuntu-latest
+32:    steps:
+33:      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+34:        with:
+35:          fetch-depth: 0
+36:      - name: Install gitleaks
+37:        run: |
+38:          set -euo pipefail
+39:          VER=8.21.2
+40:          TGZ="gitleaks_${VER}_linux_x64.tar.gz"
+-----
+55:  sast-gosec:
+56:    name: sast-gosec
+57:    runs-on: ubuntu-latest
+58:    env:
+59:      GOTOOLCHAIN: local
+60:    steps:
+61:      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+62:      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+63:        with:
+64:          go-version: "1.27.4"
+65:          check-latest: false
+66:      - name: Assert Go toolchain is go1.27.4 (SCR-053)
+-----
+92:  sca-govulncheck:
+93:    name: sca-govulncheck
+94:    runs-on: ubuntu-latest
+95:    env:
+96:      GOTOOLCHAIN: local
+97:    steps:
+98:      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+99:      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+100:        with:
+101:          go-version: "1.27.4"
+102:          check-latest: false
+103:      - name: Assert Go toolchain is go1.27.4 (SCR-053)
+-----
+143:  unit-test:
+144:    name: unit-test
+145:    runs-on: ubuntu-latest
+146:    env:
+147:      GOTOOLCHAIN: local
+148:    steps:
+149:      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+150:      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+151:        with:
+152:          go-version: "1.27.4"
+153:          check-latest: false
+154:          cache: true

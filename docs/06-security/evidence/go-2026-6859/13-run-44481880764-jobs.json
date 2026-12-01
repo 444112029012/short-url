@@ -1,0 +1,405 @@
+{
+  "total_count": 4,
+  "jobs": [
+    {
+      "id": 135415842680,
+      "run_id": 44481880764,
+      "workflow_name": "ci-devsecops",
+      "head_branch": "test/ENG-020-405-allow-header",
+      "run_url": "https://api.github.com/repos/444112029012/short-url/actions/runs/44481880764",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOU--etc8AAAAfh2nHeA",
+      "head_sha": "80bac18a9ce721cc6303194bbbd0e7a3b90adebe",
+      "url": "https://api.github.com/repos/444112029012/short-url/actions/jobs/135415842680",
+      "html_url": "https://github.com/444112029012/short-url/actions/runs/44481880764/job/135415842680",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-19T07:44:03Z",
+      "started_at": "2026-11-19T07:44:07Z",
+      "completed_at": "2026-11-19T07:45:51Z",
+      "name": "sast-gosec",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-19T07:44:08Z",
+          "completed_at": "2026-11-19T07:44:11Z"
+        },
+        {
+          "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-19T07:44:11Z",
+          "completed_at": "2026-11-19T07:44:17Z"
+        },
+        {
+          "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-19T07:44:17Z",
+          "completed_at": "2026-11-19T07:44:23Z"
+        },
+        {
+          "name": "Install gosec",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-19T07:44:23Z",
+          "completed_at": "2026-11-19T07:45:20Z"
+        },
+        {
+          "name": "Verify gosec module hash (CR-002)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-19T07:45:20Z",
+          "completed_at": "2026-11-19T07:45:20Z"
+        },
+        {
+          "name": "Run gosec (block HIGH/CRITICAL)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-19T07:45:20Z",
+          "completed_at": "2026-11-19T07:45:45Z"
+        },
+        {
+          "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-11-19T07:45:45Z",
+          "completed_at": "2026-11-19T07:45:48Z"
+        },
+        {
+          "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-11-19T07:45:48Z",
+          "completed_at": "2026-11-19T07:45:48Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-11-19T07:45:48Z",
+          "completed_at": "2026-11-19T07:45:48Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/444112029012/short-url/check-runs/135415842680",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000441,
+      "runner_name": "GitHub Actions 1000000441",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 135415842898,
+      "run_id": 44481880764,
+      "workflow_name": "ci-devsecops",
+      "head_branch": "test/ENG-020-405-allow-header",
+      "run_url": "https://api.github.com/repos/444112029012/short-url/actions/runs/44481880764",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOU--etc8AAAAfh2nIUg",
+      "head_sha": "80bac18a9ce721cc6303194bbbd0e7a3b90adebe",
+      "url": "https://api.github.com/repos/444112029012/short-url/actions/jobs/135415842898",
+      "html_url": "https://github.com/444112029012/short-url/actions/runs/44481880764/job/135415842898",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-19T07:44:03Z",
+      "started_at": "2026-11-19T07:44:06Z",
+      "completed_at": "2026-11-19T07:44:11Z",
+      "name": "secrets-gitleaks",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-19T07:44:07Z",
+          "completed_at": "2026-11-19T07:44:07Z"
+        },
+        {
+          "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-19T07:44:07Z",
+          "completed_at": "2026-11-19T07:44:08Z"
+        },
+        {
+          "name": "Install gitleaks",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-19T07:44:08Z",
+          "completed_at": "2026-11-19T07:44:08Z"
+        },
+        {
+          "name": "Run gitleaks",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-19T07:44:08Z",
+          "completed_at": "2026-11-19T07:44:10Z"
+        },
+        {
+          "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-11-19T07:44:10Z",
+          "completed_at": "2026-11-19T07:44:10Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-11-19T07:44:10Z",
+          "completed_at": "2026-11-19T07:44:10Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/444112029012/short-url/check-runs/135415842898",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000442,
+      "runner_name": "GitHub Actions 1000000442",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 135415842945,
+      "run_id": 44481880764,
+      "workflow_name": "ci-devsecops",
+      "head_branch": "test/ENG-020-405-allow-header",
+      "run_url": "https://api.github.com/repos/444112029012/short-url/actions/runs/44481880764",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOU--etc8AAAAfh2nIgQ",
+      "head_sha": "80bac18a9ce721cc6303194bbbd0e7a3b90adebe",
+      "url": "https://api.github.com/repos/444112029012/short-url/actions/jobs/135415842945",
+      "html_url": "https://github.com/444112029012/short-url/actions/runs/44481880764/job/135415842945",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-19T07:44:03Z",
+      "started_at": "2026-11-19T07:44:06Z",
+      "completed_at": "2026-11-19T07:45:42Z",
+      "name": "unit-test",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-19T07:44:07Z",
+          "completed_at": "2026-11-19T07:44:09Z"
+        },
+        {
+          "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-19T07:44:09Z",
+          "completed_at": "2026-11-19T07:44:10Z"
+        },
+        {
+          "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-19T07:44:10Z",
+          "completed_at": "2026-11-19T07:44:17Z"
+        },
+        {
+          "name": "go vet",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-19T07:44:17Z",
+          "completed_at": "2026-11-19T07:44:49Z"
+        },
+        {
+          "name": "go test (-race, JSON)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-19T07:44:49Z",
+          "completed_at": "2026-11-19T07:45:32Z"
+        },
+        {
+          "name": "ENG-011 per-source isolation test must PASS (no SKIP)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-19T07:45:32Z",
+          "completed_at": "2026-11-19T07:45:34Z"
+        },
+        {
+          "name": "Upload test results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-11-19T07:45:34Z",
+          "completed_at": "2026-11-19T07:45:35Z"
+        },
+        {
+          "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-11-19T07:45:35Z",
+          "completed_at": "2026-11-19T07:45:40Z"
+        },
+        {
+          "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-11-19T07:45:40Z",
+          "completed_at": "2026-11-19T07:45:40Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-11-19T07:45:40Z",
+          "completed_at": "2026-11-19T07:45:40Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/444112029012/short-url/check-runs/135415842945",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000443,
+      "runner_name": "GitHub Actions 1000000443",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 135415843027,
+      "run_id": 44481880764,
+      "workflow_name": "ci-devsecops",
+      "head_branch": "test/ENG-020-405-allow-header",
+      "run_url": "https://api.github.com/repos/444112029012/short-url/actions/runs/44481880764",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOU--etc8AAAAfh2nI0w",
+      "head_sha": "80bac18a9ce721cc6303194bbbd0e7a3b90adebe",
+      "url": "https://api.github.com/repos/444112029012/short-url/actions/jobs/135415843027",
+      "html_url": "https://github.com/444112029012/short-url/actions/runs/44481880764/job/135415843027",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-11-19T07:44:03Z",
+      "started_at": "2026-11-19T07:44:06Z",
+      "completed_at": "2026-11-19T07:44:42Z",
+      "name": "sca-govulncheck",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-19T07:44:07Z",
+          "completed_at": "2026-11-19T07:44:08Z"
+        },
+        {
+          "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-19T07:44:08Z",
+          "completed_at": "2026-11-19T07:44:09Z"
+        },
+        {
+          "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-19T07:44:09Z",
+          "completed_at": "2026-11-19T07:44:16Z"
+        },
+        {
+          "name": "Ensure go.sum present",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-19T07:44:16Z",
+          "completed_at": "2026-11-19T07:44:16Z"
+        },
+        {
+          "name": "Install govulncheck",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-19T07:44:16Z",
+          "completed_at": "2026-11-19T07:44:30Z"
+        },
+        {
+          "name": "Run govulncheck",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 6,
+          "started_at": "2026-11-19T07:44:30Z",
+          "completed_at": "2026-11-19T07:44:40Z"
+        },
+        {
+          "name": "Probe dependency graph",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-11-19T07:44:40Z",
+          "completed_at": "2026-11-19T07:44:40Z"
+        },
+        {
+          "name": "Dependency review (PR only)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-11-19T07:44:40Z",
+          "completed_at": "2026-11-19T07:44:40Z"
+        },
+        {
+          "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-11-19T07:44:40Z",
+          "completed_at": "2026-11-19T07:44:40Z"
+        },
+        {
+          "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-11-19T07:44:40Z",
+          "completed_at": "2026-11-19T07:44:41Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-11-19T07:44:41Z",
+          "completed_at": "2026-11-19T07:44:41Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/444112029012/short-url/check-runs/135415843027",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000444,
+      "runner_name": "GitHub Actions 1000000444",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

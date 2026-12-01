@@ -1,15 +1,15 @@
 ---
 文件：06-security 章節索引
-版本：v0.36
+版本：v0.41
 狀態：審查中
 負責角色：安全部
-最後更新：2026-11-03
+最後更新：2026-12-01
 專案代號：SHORTURL
 ---
 
 # 06 資安｜章節索引
 
-> 命名規則：檔名保留主版號；小版修訂（如 v0.3.1、v0.3.2）只更新檔頭「版本」與修訂紀錄，不改檔名，以免斷鏈。
+> 命名規則：檔名保留主版號；小版修訂（如 v0.3.1、v0.3.2）只更新檔頭「版本」與修訂紀錄，不改檔名，以免斷鏈。自 **D-25**（2026-11-03）起，21、36、37 號及之後文件另採：同一檔名放最新版，舊版另存快照（快照檔名含該版版本號；一經入庫即凍結）。此為已定通則，不再待拍板。
 
 | 文件 | 版本 | 狀態 | 說明 |
 |---|---|---|---|
@@ -17,7 +17,8 @@
 | [01-sec-requirements-v0.2.md](./01-sec-requirements-v0.2.md) | **v0.2** | 審查中 | SEC-001～**SEC-017**（G2 回寫 TM；新增 016／017） |
 | [01-sec-requirements-v0.1.md](./01-sec-requirements-v0.1.md) | v0.1 | 歷史 | G1 初版；請以 v0.2 為準 |
 | [02-g1-security-pregate-v0.1.md](./02-g1-security-pregate-v0.1.md) | v0.1 | 審查中 | G1 審查部用書面前置結論 |
-| [03-ci-security-gates-v0.3.md](./03-ci-security-gates-v0.3.md) | **v0.3.11** | **已核准**（D-07／D-08）；§2 依 CR-005（D-19）**已生效**（#29，2026-10-27 16:37:12 UTC+8，merge `db380a40`） | **現行 CI 門檻**：Go **1.27.2（精確釘版）**／gosec **發行版 v2.30.0**（h1 `67aF6LHa…` 比對）／govulncheck v1.8.0；CR-002 的 gosec 暫行例外已結束（C6 見 29、K4 見 32）；dependency-review fail-closed；方案 A（D-08）；規則一 strict=true（D-10）。完整歷程見檔內修訂紀錄 |
+| [03-ci-security-gates-v0.3.md](./03-ci-security-gates-v0.3.md) | **v0.3.12** | 門檻語意已核准（D-07／D-08）；**v0.3.12 待簽核**（文件 PR）；§2 依 CR-007（PR #38，2026-12-01 13:23:50 UTC+8，merge `90e55d61`）改列 Go **1.27.4** | **現行 CI 門檻（v0.3.12 待簽核）**：Go **1.27.4（精確釘版；三個 Go job 須 `GOTOOLCHAIN: local`，setup-go 後斷言 `go env GOVERSION`）**／gosec **發行版 v2.30.0**（h1 `67aF6LHa…` 比對）／govulncheck v1.8.0；CR-002 的 gosec 暫行例外已結束（C6 見 29、K4 見 32）；dependency-review fail-closed；方案 A（D-08）；規則一 strict=true（D-10）。完整歷程見檔內修訂紀錄。v0.3.11 快照：[03-ci-security-gates-v0.3.11-snapshot.md](./03-ci-security-gates-v0.3.11-snapshot.md)（sha256 `8e953005347c5146d12fae6d2fb267b143642137128deaf595b3581e667d4640`） |
+| [03-ci-security-gates-v0.3.11-snapshot.md](./03-ci-security-gates-v0.3.11-snapshot.md) | v0.3.11 | 歷史快照（凍結） | 03 號 v0.3.11 原文（§2 Go 列為 1.27.3）。sha256 `8e953005347c5146d12fae6d2fb267b143642137128deaf595b3581e667d4640`，與改版前現行檔位元組一致。依 D-25 一經存檔即凍結。現行以同系列 `-v0.3.md` 檔名上的 v0.3.12 為準 |
 | [03-ci-security-gates-v0.2.md](./03-ci-security-gates-v0.2.md) | v0.2.3 | 已取代 | G3 定案稿；**已由 v0.3 取代（D-07）** |
 | [03-ci-security-gates-v0.1.md](./03-ci-security-gates-v0.1.md) | v0.1 | 歷史 | 已由 v0.2 取代 |
 | [04a-dfd-working-v0.1.md](./04a-dfd-working-v0.1.md) | v0.1 | 審查中 | DFD 對齊說明（採設計部定稿；**EE1**） |
@@ -56,6 +57,9 @@
 | [36-cr-006-pr31-m5-s2-confirmation-v0.1.md](./36-cr-006-pr31-m5-s2-confirmation-v0.1.md) | **v0.1.3** | **通過**，僅適用於 head `47475638`（v0.1 對舊 head `826d5d34` 的確認已作廢；合併由使用者決定） | **CR-006 PR #31 M5 獨立重跑與 S2 書面確認**：v0.1.1 對同步 main 後的新 head 重跑 M5-1～M5-8 全部 PASS；合併差異只含 docs 5 檔，go.mod／go.sum／workflow 與 CR 一致；L1、L3～L6 成立；證據 `evidence/cr-006-m5/47475638…/`；SCR-060～062 仍開放，新增 SCR-063（資訊）；v0.1.2：M5 目錄的 01、04 號檔因 gitleaks 誤判只留本機，repo 內驗證須加 `--ignore-missing`；v0.1.3：版本來源——v0.1＝main `1b53fcde` 上 blob b7444593…，v0.1.1＝[36-…-v0.1.1.md](./36-cr-006-pr31-m5-s2-confirmation-v0.1.1.md)（2936baec…），v0.1.2＝[36-…-v0.1.2.md](./36-cr-006-pr31-m5-s2-confirmation-v0.1.2.md)（2b7ade2f…） |
 | [37-cr-006-post-merge-confirmation-v0.1.md](./37-cr-006-post-merge-confirmation-v0.1.md) | **v0.1.3** | S1～S5 完成（S4 金絲雀 run 41561438299 紅燈；RR-012 結案）；S6 待到期（G5 前）；S7 未觸發；綁 merge `1b53fcde` | **CR-006 合併後確認**（35 號 S1～S7 彙整；證據 `evidence/cr-006-s4/`） |
 | [38-cr-006-m5-gitleaks-false-positive-ruling-v0.1.md](./38-cr-006-m5-gitleaks-false-positive-ruling-v0.1.md) | v0.1 | 已裁定 | **CR-006 M5 證據 gitleaks 誤判獨立裁定**（比照 33 號）：兩個 M5 目錄的 01、04 號檔只留本機，SUMS 不改，repo 內驗證須加 `--ignore-missing` |
+| [39-cr-007-go-1274-toolchain-security-opinion-v0.1.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.1.md) | **v0.4** | 對維運 CR-007 v0.4 同意進入審查部複審／使用者簽核（附條件；推送／開 PR／合併／金絲雀推送須使用者核准） | **CR-007 安全評估**（Go 1.27.3→1.27.4，修 GO-2026-6859／CVE-2026-97054，併 SCR-053）：情境風險低；標準變更；無必改項。v0.4 為對 CR-007 v0.4 的文件同步（正文 sha256 `d4f390e9…9ec6`，維運目錄 SUMS `d4c7813a…22ff`）：改綁該正文與 SUMS，加入正文／SUMS／patch／commit 任一改變即綁定失效的條款；引用 13 號書面（`f9732d8a…04db`）。本體未變，§10 對 v0.4 仍成立；12 號已失效。v0.3 原文快照：[39-cr-007-go-1274-toolchain-security-opinion-v0.3-snapshot.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.3-snapshot.md)（sha256 `35766d4afc3f9d16535b68176ceb4ad44b04eeeb04cc5b58b1d7e517a75b740a`）。v0.2 快照：[39-cr-007-go-1274-toolchain-security-opinion-v0.2-snapshot.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.2-snapshot.md)（sha256 `03ec986f…4f9e`）。v0.1 快照：[39-cr-007-go-1274-toolchain-security-opinion-v0.1-snapshot.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.1-snapshot.md)（sha256 `94fd2f88…d579`）。使用者決定為 Grok Bot 轉述 t432s1679。證據 `evidence/go-2026-6859/`、`evidence/cr-007-review/`、`evidence/cr-007-review-v0.2/`、`evidence/cr-007-review-v0.4/` |
+| [39-cr-007-go-1274-toolchain-security-opinion-v0.3-snapshot.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.3-snapshot.md) | v0.3 | 歷史快照（凍結） | 39 號 v0.3 原文（對維運 CR-007 v0.2 同意進入 PR 階段）。sha256 `35766d4afc3f9d16535b68176ceb4ad44b04eeeb04cc5b58b1d7e517a75b740a`，與改版前現行檔位元組一致。依 D-25 一經存檔即凍結。現行以同系列 `-v0.1.md` 檔名上的 v0.4 為準 |
+| [39-cr-007-go-1274-toolchain-security-opinion-v0.2-snapshot.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.2-snapshot.md) | v0.2 | 歷史快照（凍結） | 39 號 v0.2 原文（對維運 CR-007 v0.1 草稿同意進入 PR 階段）。sha256 `03ec986f4cab377a90b83fa7114624d03702485177568e8299cb29d456474f9e`，與改版前現行檔位元組一致。依 D-25 一經存檔即凍結。現行以同系列 `-v0.1.md` 檔名上的 v0.3 為準 |
 
 ## 準據 DFD
 
@@ -156,4 +160,9 @@
 | v0.33 | 2026-11-03 | 安全部 | 37 號改版為 v0.1.1（sha256 `c495a6c56a597cd6b204e3a4d9a45db0ed9354bf6a83f422a83dda63139e96d8`；S4 計畫改綁維運部 commit `790b1c3a…`、分支 `canary/cr006-g404-red`；新增單一 commit 偏離轉述紀錄）；小版修訂不改檔名 |
 | v0.34 | 2026-11-03 | 安全部 | 37 號改版為 v0.1.2（sha256 `9cacd4682464d8e5e3e87e72e9e047919da012826acbb13d6de5a2f093b2d4e4`；S4、S5 完成）；03 → v0.3.11（§2 Go 列 1.27.3）、05 → v0.1.15（RR-012 結案）、13 → v0.1.5（C8 補註）；小版修訂不改檔名 |
 | v0.35 | 2026-11-03 | 安全部 | 36 號改版為 v0.1.2（M5 證據 01、04 號檔不收進 repo，比照 33 號；驗證須加 `--ignore-missing`）；小版修訂不改檔名 |
-| v0.36 | 2026-11-03 | 安全部 | 回應審查部 PR #33：36 號 → v0.1.3（R2，v0.1.1／v0.1.2 另存快照檔）；37 號 → v0.1.3（S5，v0.1.2 另存快照）；新增 38 號（S3）。快照檔是審查部要求的例外，與本頁「小版不改檔名」規則的差異待使用者拍板 |
+| v0.36 | 2026-11-03 | 安全部 | 回應審查部 PR #33：36 號 → v0.1.3（R2，v0.1.1／v0.1.2 另存快照檔）；37 號 → v0.1.3（S5，v0.1.2 另存快照）；新增 38 號（S3）。快照檔當時記為審查部要求的例外，與本頁「小版不改檔名」規則的差異待使用者拍板；其後同日 D-25 已定為 21 號及之後文件通則（舊版另存快照，同一檔名放最新版），不再待拍板 |
+| v0.37 | 2026-11-19 | 安全部 | 索引新增 39（升 Go 1.27.4／GO-2026-6859 與 SCR-053 安全評估意見 v0.1，狀態草稿）；其後檔名改為 `39-cr-007-go-1274-toolchain-security-opinion-v0.1.md`（CR 編號已登記為 CR-007；版本維持 v0.37，因本版尚未交付入庫）。小版修訂不改檔名（現行檔名放最新版，舊版另存快照，依 D-25） |
+| v0.38 | 2026-11-19 | 安全部 | 39 號改為 v0.2（對維運 CR-007 v0.1 草稿同意進入 PR 階段，附條件；現行檔名不變，v0.1 原文另存 `39-cr-007-go-1274-toolchain-security-opinion-v0.1-snapshot.md`，sha256 `94fd2f88…`）。第 12 行補入 D-25 通則；v0.36 修訂列「待使用者拍板」加註已由 D-25 定案。版本來源與證據見 39 號 v0.2 |
+| v0.39 | 2026-11-19 | 安全部 | 39 號改為 v0.3（對維運 CR-007 v0.2 同意進入 PR 階段，附條件；只做文件同步。現行檔名不變，v0.2 原文另存 `39-cr-007-go-1274-toolchain-security-opinion-v0.2-snapshot.md`，sha256 `03ec986f…`；v0.1 快照不動）。索引新增 v0.2 快照列。版本來源與證據見 39 號 v0.3 |
+| v0.40 | 2026-12-01 | 安全部 | 39 號改為 v0.4（對維運 CR-007 v0.4 同意進入審查部複審／使用者簽核，附條件；只做文件同步。現行檔名不變，v0.3 原文另存 `39-cr-007-go-1274-toolchain-security-opinion-v0.3-snapshot.md`，sha256 `35766d4a…`；較早快照不動）。索引新增 v0.3 快照列。版本來源與證據見 39 號 v0.4 與 13 號書面 |
+| v0.41 | 2026-12-01 | 安全部 | 03 號改為 v0.3.12（CR-007／S5：§2 Go 列改 1.27.4，並納入 GOTOOLCHAIN／斷言、SCR-053 結案、GO-2026-6859 關閉、O1 註記與 §4 落差開放項；本版待簽核。現行檔名不變，v0.3.11 原文另存 `03-ci-security-gates-v0.3.11-snapshot.md`，sha256 `8e953005347c5146d12fae6d2fb267b143642137128deaf595b3581e667d4640`）。索引新增 v0.3.11 快照列。03 號原在 D-25「21 號及之後」範圍之前，本版起依指示改採快照。 |

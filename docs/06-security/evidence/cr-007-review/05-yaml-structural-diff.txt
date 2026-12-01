@@ -1,0 +1,219 @@
+base_yml_matches_origin_main True
+base_sha256 06833a314722d4bc7b436533a6268b2be29d5c56d028eeb1bfd20f9151def245
+prop_sha256 7d37e6d8bb7f9959604c2c2a46fd47584677d84a7a21e3a918393bd97c6d1775
+
+=== go-version / env / assert line numbers in proposed ===
+6: # 工具鏈釘 Go 1.27.4（CR-007 由 CR-006 的 1.27.3 升修補版，修 GO-2026-6859；check-latest: false）。1.22 標準庫有 GO-2025-3750；1.24.13 是 1.24 最後一版，
+59:       GOTOOLCHAIN: local
+64:           go-version: "1.27.4"
+65:           check-latest: false
+66:       - name: Assert Go toolchain is go1.27.4 (SCR-053)
+96:       GOTOOLCHAIN: local
+101:           go-version: "1.27.4"
+102:           check-latest: false
+103:       - name: Assert Go toolchain is go1.27.4 (SCR-053)
+147:       GOTOOLCHAIN: local
+152:           go-version: "1.27.4"
+153:           check-latest: false
+155:       - name: Assert Go toolchain is go1.27.4 (SCR-053)
+
+=== structural diffs (parsed yaml, comments ignored) ===
+count 46
+- $.jobs.sast-gosec.env
+  old: '<MISSING>'
+  new: {'GOTOOLCHAIN': 'local'}
+- $.jobs.sast-gosec.steps[len]
+  old: 5
+  new: 6
+- $.jobs.sast-gosec.steps[1].with.go-version
+  old: '1.27.3'
+  new: '1.27.4'
+- $.jobs.sast-gosec.steps[2].name
+  old: 'Install gosec'
+  new: 'Assert Go toolchain is go1.27.4 (SCR-053)'
+- $.jobs.sast-gosec.steps[2].run
+  old: 'go install github.com/securego/gosec/v2/cmd/gosec@v2.30.0'
+  new: 'set -euo pipefail\ngot="$(go env GOVERSION)"\necho "go env GOVERSION=${got}"\nif [ "${got}" != "go1.27.4" ]; then echo "::error::expected go1.27.4, got ${got}"; exit 1; fi\n'
+- $.jobs.sast-gosec.steps[3].name
+  old: 'Verify gosec module hash (CR-002)'
+  new: 'Install gosec'
+- $.jobs.sast-gosec.steps[3].run
+  old: 'set -euo pipefail\nexpected=\'h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0=\'\nbin="$(go env GOPATH)/bin/gosec"\nline="$(go version -m "$bin" | awk \'$1=="mod" && $2=="github.com/securego/gosec/v2"\')" || true\nif [ -z "$line" ]; then echo "::error::mod github.com/securego/gosec/v2 line missing";...
+  new: 'go install github.com/securego/gosec/v2/cmd/gosec@v2.30.0'
+- $.jobs.sast-gosec.steps[4].name
+  old: 'Run gosec (block HIGH/CRITICAL)'
+  new: 'Verify gosec module hash (CR-002)'
+- $.jobs.sast-gosec.steps[4].run
+  old: 'set -euo pipefail\n# -severity=high：僅 high/critical 導致非零；對齊 SEC-009\n# -tests：測試檔一併掃描（SCR-032）；以絕對路徑呼叫，不依賴 PATH（SCR-019）\n"$(go env GOPATH)/bin/gosec" -fmt=text -no-fail=false -severity=high -tests ./...\n'
+  new: 'set -euo pipefail\nexpected=\'h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0=\'\nbin="$(go env GOPATH)/bin/gosec"\nline="$(go version -m "$bin" | awk \'$1=="mod" && $2=="github.com/securego/gosec/v2"\')" || true\nif [ -z "$line" ]; then echo "::error::mod github.com/securego/gosec/v2 line missing";...
+- $.jobs.sast-gosec.steps[5]
+  old: '<MISSING>'
+  new: {'name': 'Run gosec (block HIGH/CRITICAL)', 'run': 'set -euo pipefail\n# -severity=high：僅 high/critical 導致非零；對齊 SEC-009\n# -tests：測試檔一併掃描（SCR-032）；以絕對路徑呼叫，不依賴 PATH（SCR-019）\n"$(go env GOPATH)/bin/gosec" -fmt=text -no-fail=false -severity=high -tests ./...\n'}
+- $.jobs.sca-govulncheck.env
+  old: '<MISSING>'
+  new: {'GOTOOLCHAIN': 'local'}
+- $.jobs.sca-govulncheck.steps[len]
+  old: 7
+  new: 8
+- $.jobs.sca-govulncheck.steps[1].with.go-version
+  old: '1.27.3'
+  new: '1.27.4'
+- $.jobs.sca-govulncheck.steps[2].name
+  old: 'Ensure go.sum present'
+  new: 'Assert Go toolchain is go1.27.4 (SCR-053)'
+- $.jobs.sca-govulncheck.steps[2].run
+  old: 'test -f go.sum'
+  new: 'set -euo pipefail\ngot="$(go env GOVERSION)"\necho "go env GOVERSION=${got}"\nif [ "${got}" != "go1.27.4" ]; then echo "::error::expected go1.27.4, got ${got}"; exit 1; fi\n'
+- $.jobs.sca-govulncheck.steps[3].name
+  old: 'Install govulncheck'
+  new: 'Ensure go.sum present'
+- $.jobs.sca-govulncheck.steps[3].run
+  old: 'go install golang.org/x/vuln/cmd/govulncheck@v1.8.0'
+  new: 'test -f go.sum'
+- $.jobs.sca-govulncheck.steps[4].name
+  old: 'Run govulncheck'
+  new: 'Install govulncheck'
+- $.jobs.sca-govulncheck.steps[4].run
+  old: 'govulncheck ./...'
+  new: 'go install golang.org/x/vuln/cmd/govulncheck@v1.8.0'
+- $.jobs.sca-govulncheck.steps[5].env
+  old: {'GH_TOKEN': '${{ github.token }}', 'REPO': '${{ github.repository }}', 'BASE_SHA': '${{ github.event.pull_request.base.sha }}', 'HEAD_SHA': '${{ github.event.pull_request.head.sha }}'}
+  new: '<MISSING>'
+- $.jobs.sca-govulncheck.steps[5].if
+  old: "github.event_name == 'pull_request'"
+  new: '<MISSING>'
+- $.jobs.sca-govulncheck.steps[5].name
+  old: 'Probe dependency graph'
+  new: 'Run govulncheck'
+- $.jobs.sca-govulncheck.steps[5].run
+  old: 'set -euo pipefail\ncode=$(curl -sS -o /tmp/dep-review.json -w \'%{http_code}\' \\\n  -H "Authorization: Bearer ${GH_TOKEN}" \\\n  -H "Accept: application/vnd.github+json" \\\n  "https://api.github.com/repos/${REPO}/dependency-graph/compare/${BASE_SHA}...${HEAD_SHA}")\necho "dependency graph compare...
+  new: 'govulncheck ./...'
+- $.jobs.sca-govulncheck.steps[6].env
+  old: '<MISSING>'
+  new: {'GH_TOKEN': '${{ github.token }}', 'REPO': '${{ github.repository }}', 'BASE_SHA': '${{ github.event.pull_request.base.sha }}', 'HEAD_SHA': '${{ github.event.pull_request.head.sha }}'}
+- $.jobs.sca-govulncheck.steps[6].name
+  old: 'Dependency review (PR only)'
+  new: 'Probe dependency graph'
+- $.jobs.sca-govulncheck.steps[6].run
+  old: '<MISSING>'
+  new: 'set -euo pipefail\ncode=$(curl -sS -o /tmp/dep-review.json -w \'%{http_code}\' \\\n  -H "Authorization: Bearer ${GH_TOKEN}" \\\n  -H "Accept: application/vnd.github+json" \\\n  "https://api.github.com/repos/${REPO}/dependency-graph/compare/${BASE_SHA}...${HEAD_SHA}")\necho "dependency graph compare...
+- $.jobs.sca-govulncheck.steps[6].uses
+  old: 'actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48'
+  new: '<MISSING>'
+- $.jobs.sca-govulncheck.steps[6].with
+  old: {'fail-on-severity': 'critical'}
+  new: '<MISSING>'
+- $.jobs.sca-govulncheck.steps[7]
+  old: '<MISSING>'
+  new: {'name': 'Dependency review (PR only)', 'if': "github.event_name == 'pull_request'", 'uses': 'actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48', 'with': {'fail-on-severity': 'critical'}}
+- $.jobs.unit-test.env
+  old: '<MISSING>'
+  new: {'GOTOOLCHAIN': 'local'}
+- $.jobs.unit-test.steps[len]
+  old: 6
+  new: 7
+- $.jobs.unit-test.steps[1].with.go-version
+  old: '1.27.3'
+  new: '1.27.4'
+- $.jobs.unit-test.steps[2].name
+  old: 'go vet'
+  new: 'Assert Go toolchain is go1.27.4 (SCR-053)'
+- $.jobs.unit-test.steps[2].run
+  old: 'go vet ./...'
+  new: 'set -euo pipefail\ngot="$(go env GOVERSION)"\necho "go env GOVERSION=${got}"\nif [ "${got}" != "go1.27.4" ]; then echo "::error::expected go1.27.4, got ${got}"; exit 1; fi\n'
+- $.jobs.unit-test.steps[3].env
+  old: {'CGO_ENABLED': '1'}
+  new: '<MISSING>'
+- $.jobs.unit-test.steps[3].name
+  old: 'go test (-race, JSON)'
+  new: 'go vet'
+- $.jobs.unit-test.steps[3].run
+  old: 'set -euo pipefail\ngo test -race -json ./... | tee go-test.json > /dev/null\n'
+  new: 'go vet ./...'
+- $.jobs.unit-test.steps[4].name
+  old: 'ENG-011 per-source isolation test must PASS (no SKIP)'
+  new: 'go test (-race, JSON)'
+- $.jobs.unit-test.steps[4].run
+  old: 'set -euo pipefail\ngo test -race -count=1 -v -run \'^TestENG011_PerSourceIsolationByPeerAddress$\' ./internal/integration/ | tee eng011.log\nif ! grep -q -- \'--- PASS: TestENG011_PerSourceIsolationByPeerAddress\' eng011.log; then\n  echo "::error::TestENG011_PerSourceIsolationByPeerAddress 未執行或被 S...
+  new: 'set -euo pipefail\ngo test -race -json ./... | tee go-test.json > /dev/null\n'
+- $.jobs.unit-test.steps[5].env
+  old: '<MISSING>'
+  new: {'CGO_ENABLED': '1'}
+- $.jobs.unit-test.steps[5].if
+  old: 'always()'
+  new: '<MISSING>'
+- $.jobs.unit-test.steps[5].name
+  old: 'Upload test results'
+  new: 'ENG-011 per-source isolation test must PASS (no SKIP)'
+- $.jobs.unit-test.steps[5].run
+  old: '<MISSING>'
+  new: 'set -euo pipefail\ngo test -race -count=1 -v -run \'^TestENG011_PerSourceIsolationByPeerAddress$\' ./internal/integration/ | tee eng011.log\nif ! grep -q -- \'--- PASS: TestENG011_PerSourceIsolationByPeerAddress\' eng011.log; then\n  echo "::error::TestENG011_PerSourceIsolationByPeerAddress 未執行或被 S...
+- $.jobs.unit-test.steps[5].uses
+  old: 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02'
+  new: '<MISSING>'
+- $.jobs.unit-test.steps[5].with
+  old: {'name': 'go-test-json', 'path': 'go-test.json', 'retention-days': 14, 'if-no-files-found': 'warn'}
+  new: '<MISSING>'
+- $.jobs.unit-test.steps[6]
+  old: '<MISSING>'
+  new: {'name': 'Upload test results', 'if': 'always()', 'uses': 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02', 'with': {'name': 'go-test-json', 'path': 'go-test.json', 'retention-days': 14, 'if-no-files-found': 'warn'}}
+
+=== invariant checks ===
+name ci-devsecops -> ci-devsecops same True
+on True
+permissions True
+concurrency True
+job names base ['secrets-gitleaks', 'sast-gosec', 'sca-govulncheck', 'unit-test']
+job names prop ['secrets-gitleaks', 'sast-gosec', 'sca-govulncheck', 'unit-test']
+job names same True
+
+uses base:
+  ('$.jobs.secrets-gitleaks.steps[0]', 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262')
+  ('$.jobs.sast-gosec.steps[0]', 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262')
+  ('$.jobs.sast-gosec.steps[1]', 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff')
+  ('$.jobs.sca-govulncheck.steps[0]', 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262')
+  ('$.jobs.sca-govulncheck.steps[1]', 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff')
+  ('$.jobs.sca-govulncheck.steps[6]', 'actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48')
+  ('$.jobs.unit-test.steps[0]', 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262')
+  ('$.jobs.unit-test.steps[1]', 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff')
+  ('$.jobs.unit-test.steps[5]', 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02')
+uses prop:
+  ('$.jobs.secrets-gitleaks.steps[0]', 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262')
+  ('$.jobs.sast-gosec.steps[0]', 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262')
+  ('$.jobs.sast-gosec.steps[1]', 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff')
+  ('$.jobs.sca-govulncheck.steps[0]', 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262')
+  ('$.jobs.sca-govulncheck.steps[1]', 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff')
+  ('$.jobs.sca-govulncheck.steps[7]', 'actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48')
+  ('$.jobs.unit-test.steps[0]', 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262')
+  ('$.jobs.unit-test.steps[1]', 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff')
+  ('$.jobs.unit-test.steps[6]', 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02')
+
+gitleaks job identical True
+
+sast-gosec name sast-gosec sast-gosec True
+sast-gosec runs-on True
+sast-gosec base has env False prop has env True prop env {'GOTOOLCHAIN': 'local'}
+
+sca-govulncheck name sca-govulncheck sca-govulncheck True
+sca-govulncheck runs-on True
+sca-govulncheck base has env False prop has env True prop env {'GOTOOLCHAIN': 'local'}
+
+unit-test name unit-test unit-test True
+unit-test runs-on True
+unit-test base has env False prop has env True prop env {'GOTOOLCHAIN': 'local'}
+
+base pins:
+  gosec install ['gosec/v2/cmd/gosec@v2.30.0']
+  h1 ["expected='h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0='"]
+  govulncheck ['govulncheck@v1.1.3／gosec@v2.21.4', 'govulncheck@v1.8.0']
+  fail-on-severity ['fail-on-severity: critical']
+  check-latest ['check-latest: false）。1.22', 'check-latest: false', 'check-latest: false', 'check-latest: false']
+  go-version ['go-version: "1.27.3"', 'go-version: "1.27.3"', 'go-version: "1.27.3"']
+
+prop pins:
+  gosec install ['gosec/v2/cmd/gosec@v2.30.0']
+  h1 ["expected='h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0='"]
+  govulncheck ['govulncheck@v1.1.3／gosec@v2.21.4', 'govulncheck@v1.8.0']
+  fail-on-severity ['fail-on-severity: critical']
+  check-latest ['check-latest: false）。1.22', 'check-latest: false', 'check-latest: false', 'check-latest: false']
+  go-version ['go-version: "1.27.4"', 'go-version: "1.27.4"', 'go-version: "1.27.4"']
