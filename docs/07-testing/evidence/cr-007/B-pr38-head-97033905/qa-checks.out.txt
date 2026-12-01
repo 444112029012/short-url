@@ -1,0 +1,37 @@
+== sast-gosec
+spec1.27.4=1 goversion=1 GOVERSION=1 GOROOT=1 GOTOOLCHAIN_local=1 GOTOOLCHAIN_auto=0
+neg1.27.3=0 switch_download=0 assert_out=1 datarace=0
+setup-go-Linux-x64-ubuntu26-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b
+== sca-govulncheck
+spec1.27.4=1 goversion=1 GOVERSION=1 GOROOT=1 GOTOOLCHAIN_local=1 GOTOOLCHAIN_auto=0
+neg1.27.3=0 switch_download=0 assert_out=1 datarace=0
+setup-go-Linux-x64-ubuntu26-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b
+== unit-test
+spec1.27.4=1 goversion=1 GOVERSION=1 GOROOT=1 GOTOOLCHAIN_local=1 GOTOOLCHAIN_auto=0
+neg1.27.3=0 switch_download=0 assert_out=1 datarace=0
+setup-go-Linux-x64-ubuntu26-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b
+== secrets-gitleaks
+spec1.27.4=0 goversion=0 GOVERSION=0 GOROOT=0 GOTOOLCHAIN_local=0 GOTOOLCHAIN_auto=0
+neg1.27.3=1 switch_download=0 assert_out=0 datarace=0
+== L4
+1
+2
+== L5
+1
+Files : 57
+Lines : 7485
+Nosec : 0
+Issues : 0
+== L6
+NoVuln=1 alsoFound=0 GO-2026-6859(job)=0 VulnN(job)=0
+== L7
+    181 pass
+pkg_fail=0 CT_pass=14 CT_fail=0 json_DATA_RACE=0
+fbf1bb17009407486524e1af85ea13dbe32194a810f76c133d04ddb377718b59  -
+2
+1
+== exit code lines
+job-sast-gosec.log:0
+job-sca-govulncheck.log:0
+job-secrets-gitleaks.log:0
+job-unit-test.log:0

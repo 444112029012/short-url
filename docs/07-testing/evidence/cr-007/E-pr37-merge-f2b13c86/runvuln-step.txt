@@ -1,0 +1,7 @@
+sca-govulncheck	Run govulncheck	﻿2026-12-01T07:31:38.3745476Z ##[group]Run govulncheck ./...
+sca-govulncheck	Run govulncheck	2026-12-01T07:31:38.3745769Z ^[[36;1mgovulncheck ./...^[[0m
+sca-govulncheck	Run govulncheck	2026-12-01T07:31:38.3774864Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	Run govulncheck	2026-12-01T07:31:38.3775079Z env:
+sca-govulncheck	Run govulncheck	2026-12-01T07:31:38.3775249Z   GOTOOLCHAIN: local
+sca-govulncheck	Run govulncheck	2026-12-01T07:31:38.3775438Z ##[endgroup]
+sca-govulncheck	Run govulncheck	2026-12-01T07:31:41.9438492Z No vulnerabilities found.

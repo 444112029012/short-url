@@ -1,0 +1,4 @@
+secrets-gitleaks	success	36b97c2bd4326858aec74c6a59b78ae583d167a2	https://github.com/444112029012/short-url/actions/runs/41765546124/job/126362941180
+unit-test	success	36b97c2bd4326858aec74c6a59b78ae583d167a2	https://github.com/444112029012/short-url/actions/runs/41765546124/job/126362941177
+sca-govulncheck	success	36b97c2bd4326858aec74c6a59b78ae583d167a2	https://github.com/444112029012/short-url/actions/runs/41765546124/job/126362941043
+sast-gosec	success	36b97c2bd4326858aec74c6a59b78ae583d167a2	https://github.com/444112029012/short-url/actions/runs/41765546124/job/126362940758

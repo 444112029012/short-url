@@ -1,0 +1,35 @@
+unit-test	Set up job	﻿2026-12-01T05:23:58.3926486Z Current runner version: '2.338.2'
+unit-test	Set up job	2026-12-01T05:23:58.3948559Z ##[group]Runner Image Provisioner
+unit-test	Set up job	2026-12-01T05:23:58.3949345Z Hosted Compute Agent
+unit-test	Set up job	2026-12-01T05:23:58.3949847Z Version: 20261111.635
+unit-test	Set up job	2026-12-01T05:23:58.3950407Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+unit-test	Set up job	2026-12-01T05:23:58.3951045Z Build Date: 2026-11-11T01:49:01Z
+unit-test	Set up job	2026-12-01T05:23:58.3951609Z Worker ID: {104a2201-d0e5-43e0-a722-fa34e44fc798}
+unit-test	Set up job	2026-12-01T05:23:58.3952172Z Region: westus2
+unit-test	Set up job	2026-12-01T05:23:58.3952700Z Cloud: Azure
+unit-test	Set up job	2026-12-01T05:23:58.3953210Z ##[endgroup]
+unit-test	Set up job	2026-12-01T05:23:58.3954308Z ##[group]Operating System
+unit-test	Set up job	2026-12-01T05:23:58.3955030Z Ubuntu
+unit-test	Set up job	2026-12-01T05:23:58.3955461Z 26.04.1
+unit-test	Set up job	2026-12-01T05:23:58.3955952Z LTS
+unit-test	Set up job	2026-12-01T05:23:58.3956413Z ##[endgroup]
+unit-test	Set up job	2026-12-01T05:23:58.3957245Z ##[group]Runner Image
+unit-test	Set up job	2026-12-01T05:23:58.3957752Z Image: ubuntu-26.04
+unit-test	Set up job	2026-12-01T05:23:58.3958223Z Version: 20261122.9.1
+unit-test	Set up job	2026-12-01T05:23:58.3959114Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+unit-test	Set up job	2026-12-01T05:23:58.3960576Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+unit-test	Set up job	2026-12-01T05:23:58.3961367Z ##[endgroup]
+unit-test	Set up job	2026-12-01T05:23:58.3962408Z ##[group]GITHUB_TOKEN Permissions
+unit-test	Set up job	2026-12-01T05:23:58.3964005Z Contents: read
+unit-test	Set up job	2026-12-01T05:23:58.3964572Z Metadata: read
+unit-test	Set up job	2026-12-01T05:23:58.3965359Z PullRequests: read
+unit-test	Set up job	2026-12-01T05:23:58.3965845Z ##[endgroup]
+unit-test	Set up job	2026-12-01T05:23:58.3968019Z Secret source: Actions
+unit-test	Set up job	2026-12-01T05:23:58.3968832Z Cache mode: write
+unit-test	Set up job	2026-12-01T05:23:58.3969638Z Prepare workflow directory
+unit-test	Set up job	2026-12-01T05:23:58.4299565Z Prepare all required actions
+unit-test	Set up job	2026-12-01T05:23:58.4359802Z Getting action download info
+unit-test	Set up job	2026-12-01T05:23:58.7594109Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+unit-test	Set up job	2026-12-01T05:23:58.8369578Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+unit-test	Set up job	2026-12-01T05:23:59.0636037Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+unit-test	Set up job	2026-12-01T05:23:59.2948935Z Complete job name: unit-test

@@ -1,9 +1,9 @@
 ---
 文件：09-cicd-env 章節索引
-版本：v0.1.8
+版本：v0.1.9
 狀態：審查中
 負責角色：維運部
-最後更新：2026-10-19
+最後更新：2026-12-01
 對應需求：NFR-004、SI-05、SEC-007、SEC-009～SEC-012、SEC-017
 專案代號：SHORTURL
 ---
@@ -17,7 +17,7 @@
 
 | 文件 | 版本 | 狀態 | 說明 |
 |---|---|---|---|
-| [01-ci-pipeline-v0.2.md](./01-ci-pipeline-v0.2.md) | v0.2.2 | 核准（D-07、D-08；CR-002 依 D-13） | **現行** CI 流水線設計：Go 1.27.2（`go.mod` 與三處 `setup-go` 精確釘版）／gosec `v2.29.1-0.20261015133444-707f2271f665`＋h1 比對／govulncheck v1.8.0（CR-002，PR #15 已合併）；dependency review fail-closed、合併路徑 A（Rulesets）；SCR-032 評估 |
+| [01-ci-pipeline-v0.2.md](./01-ci-pipeline-v0.2.md) | v0.2.7 | 草稿（CR-007 已合併；待文件 PR 入庫。D-07、D-08、RR-006 既有核准未撤回） | **現行** CI 流水線設計：Go 1.27.4（`go.mod` 與三處 `setup-go` 精確釘版 `"1.27.4"`、`check-latest: false`；三個 Go job 設 `GOTOOLCHAIN: local` 與 SCR-053 斷言；CR-007，[PR #38](https://github.com/444112029012/short-url/pull/38) 已合併，merge `90e55d61`）／gosec `v2.30.0`＋h1 比對／govulncheck（沿用）；dependency review fail-closed、合併路徑 A（Rulesets）。門檻未放寬；四個 required job 名稱未改 |
 | [01-ci-pipeline-v0.1.md](./01-ci-pipeline-v0.1.md) | v0.1 | 已由 v0.2 取代 | 歷史版本：CI 流水線設計、工具鎖定、分支保護、啟用檢查清單 |
 | [02-environments-v0.1.md](./02-environments-v0.1.md) | v0.1.2 | 審查中 | local／staging／production 區隔、限流預設、SQLite、託管選項；代理後必設 `TRUSTED_PROXY_CIDRS`、邊緣 TLS／HSTS、觀測日誌、`MaxHeaderBytes`；§6.2 保留／未實作變數（APP_ENV、LOG_LEVEL、TLS_*、HSTS_ENABLED；TLS 與 HSTS 由 G5 邊緣層處理） |
 | [03-secrets-management-v0.1.md](./03-secrets-management-v0.1.md) | v0.1 | 審查中 | 機密不進版控、存放、輪替、allowlist、gitignore |
@@ -26,7 +26,8 @@
 | [evidence/g3r1-landing-evidence-2026-10-07.md](./evidence/g3r1-landing-evidence-2026-10-07.md) | v0.2 | 完成 | G3-R1 落地證據（Actions 四 checks、classic 保護時點與改用 Rulesets 說明） |
 | [05-pr2-ci-change-review-v0.1.md](./05-pr2-ci-change-review-v0.1.md) | v0.1 | 會簽完成 | PR #2 CI 變更的維運意見（同意 (a)(b)） |
 | [06-rulesets-setup-guide-v0.1.md](./06-rulesets-setup-guide-v0.1.md) | v0.1.1 | 已完成 | main 分支 Rulesets 設定步驟（D-08 方案 A；v0.1.1 加註 D-10 後規則一 strict=true） |
-| [07-g5-deploy-checklist-v0.1.md](./07-g5-deploy-checklist-v0.1.md) | v0.1 | 草稿待審查 | G5 部署檢核清單（12 項：可信代理、X-Real-IP 覆寫、邊緣 HSTS、觀測日誌、MaxHeaderBytes 等）與證據要求 |
+| [07-g5-deploy-checklist-v0.1.md](./07-g5-deploy-checklist-v0.1.md) | v0.1.1 | 草稿待審查 | G5 部署檢核清單（12 項：可信代理、X-Real-IP 覆寫、邊緣 HSTS、觀測日誌、MaxHeaderBytes 等）與證據要求；v0.1.1 補正式建置 Go 版本須與 CI 相同（現行 1.27.4） |
+| [evidence/cr-007/](./evidence/cr-007/) | 2026-12-01 | 本機待文件 PR 入庫 | CR-007 證據：合併後取證（main push run 46582647201）、G404 金絲雀取證（workflow_dispatch run 46590628266）、runner pin 評估（僅評估，是否開 SCR 尚未經使用者拍板） |
 | [evidence/g3-addendum-pr2-toolchain-2026-10-07.md](./evidence/g3-addendum-pr2-toolchain-2026-10-07.md) | v0.2 | 草稿待審查 | G3 證據補註：PR #2 工具鏈升版的影響、dependency review 恢復 fail-closed |
 | [evidence/rulesets-snapshot-2026-10-07.md](./evidence/rulesets-snapshot-2026-10-07.md) | v0.3.1 | 草稿待審查 | Rulesets API 快照與截圖證據（13 項 PASS＋2 項已記錄；D-10 前時點，v0.3.1 加註 strict 已改 true） |
 | [evidence/ruleset-strict-true-d10-2026-10-07.md](./evidence/ruleset-strict-true-d10-2026-10-07.md) | v0.1 | 完成 | 規則一 strict=true（D-10）生效取證 |
@@ -83,3 +84,4 @@
 | v0.1.6 | 2026-10-19 | 維運部 | 索引補 07 G5 部署檢核清單（v0.1，草稿待審查）；02 版本更新為 v0.1.1、06 為 v0.1.1（G4-PR13 S3）、Rulesets 快照為 v0.3.1 |
 | v0.1.7 | 2026-10-19 | 維運部 | 依審查部 G4-PR15-R2：01-ci-pipeline 更新為 v0.2.1（補 CR-002 版本鎖定，待 PR #15 合併後生效）；說明欄 CR-001 Go 版本寫明 `go.mod` 1.27.1／`setup-go` 1.27.x |
 | v0.1.8 | 2026-10-19 | 維運部 | PR #15 已合併：01 更新為 v0.2.2（CR-002 現行、SCR-032 評估）；02 更新為 v0.1.2（未實作變數移到 §6.2，不寫成程式已支援） |
+| v0.1.9 | 2026-12-01 | 維運部 | 索引對齊 01-ci-pipeline v0.2.7（Go 1.27.4，CR-007／PR #38 已合併；G404 金絲雀已完成）與 07-g5-deploy-checklist v0.1.1（正式建置 Go 與 CI 相同為 1.27.4）；補 evidence/cr-007/ 列。舊版 v0.1.8 另存 `README-v0.1.8-snapshot.md`（D-25） |

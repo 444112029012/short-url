@@ -1,0 +1,53 @@
+# 紅燈對照：head 158d22f1 的 UT-HR-405-ALLOW 在 chi v5.3.0 與 v5.4.0 各跑一次（本機暫存 worktree，未 commit）
+## v5.4.0（head 原狀）
+=== RUN   TestUTHR405Allow
+=== RUN   TestUTHR405Allow/health_static+param_overlap
+=== RUN   TestUTHR405Allow/health_QUERY_(chi_v5.4.0_known_method)
+=== RUN   TestUTHR405Allow/health_PUT
+=== RUN   TestUTHR405Allow/create_route_DELETE
+=== RUN   TestUTHR405Allow/create_route_GET
+=== RUN   TestUTHR405Allow/stats_route_POST
+=== RUN   TestUTHR405Allow/redirect_route_DELETE
+--- PASS: TestUTHR405Allow (0.01s)
+    --- PASS: TestUTHR405Allow/health_static+param_overlap (0.00s)
+    --- PASS: TestUTHR405Allow/health_QUERY_(chi_v5.4.0_known_method) (0.00s)
+    --- PASS: TestUTHR405Allow/health_PUT (0.00s)
+    --- PASS: TestUTHR405Allow/create_route_DELETE (0.00s)
+    --- PASS: TestUTHR405Allow/create_route_GET (0.00s)
+    --- PASS: TestUTHR405Allow/stats_route_POST (0.00s)
+    --- PASS: TestUTHR405Allow/redirect_route_DELETE (0.00s)
+PASS
+ok  	github.com/444112029012/short-url/internal/httpapi	0.013s
+exit=0
+go: downloading github.com/go-chi/chi/v5 v5.3.0
+go: downgraded github.com/go-chi/chi/v5 v5.4.0 => v5.3.0
+	github.com/go-chi/chi/v5 v5.3.0
+## v5.3.0
+=== RUN   TestUTHR405Allow
+=== RUN   TestUTHR405Allow/health_static+param_overlap
+    method_not_allowed_test.go:40: POST /health Allow header lines 2, want 1: ["GET" "GET"]
+    method_not_allowed_test.go:59: POST /health Allow has duplicates: ["GET" "GET"]
+    method_not_allowed_test.go:64: POST /health Allow ["GET" "GET"] (count 2), want ["GET"] (count 1)
+=== RUN   TestUTHR405Allow/health_QUERY_(chi_v5.4.0_known_method)
+    method_not_allowed_test.go:40: QUERY /health Allow header lines 0, want 1: []
+    method_not_allowed_test.go:64: QUERY /health Allow [] (count 0), want ["GET"] (count 1)
+=== RUN   TestUTHR405Allow/health_PUT
+    method_not_allowed_test.go:40: PUT /health Allow header lines 2, want 1: ["GET" "GET"]
+    method_not_allowed_test.go:59: PUT /health Allow has duplicates: ["GET" "GET"]
+    method_not_allowed_test.go:64: PUT /health Allow ["GET" "GET"] (count 2), want ["GET"] (count 1)
+=== RUN   TestUTHR405Allow/create_route_DELETE
+=== RUN   TestUTHR405Allow/create_route_GET
+=== RUN   TestUTHR405Allow/stats_route_POST
+=== RUN   TestUTHR405Allow/redirect_route_DELETE
+--- FAIL: TestUTHR405Allow (0.01s)
+    --- FAIL: TestUTHR405Allow/health_static+param_overlap (0.00s)
+    --- FAIL: TestUTHR405Allow/health_QUERY_(chi_v5.4.0_known_method) (0.00s)
+    --- FAIL: TestUTHR405Allow/health_PUT (0.00s)
+    --- PASS: TestUTHR405Allow/create_route_DELETE (0.00s)
+    --- PASS: TestUTHR405Allow/create_route_GET (0.00s)
+    --- PASS: TestUTHR405Allow/stats_route_POST (0.00s)
+    --- PASS: TestUTHR405Allow/redirect_route_DELETE (0.00s)
+FAIL
+FAIL	github.com/444112029012/short-url/internal/httpapi	0.010s
+FAIL
+exit=1

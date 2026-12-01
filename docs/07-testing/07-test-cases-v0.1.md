@@ -1,13 +1,14 @@
 ---
 文件：測試案例目錄
-版本：v0.2
+版本：v0.3
 狀態：審查中
 負責角色：品保部
-最後更新：2026-10-22
+最後更新：2026-12-01
 對應需求：REQ-001～REQ-012、NFR-001～NFR-008、SEC-001～SEC-017
 對應規格：方法規格、OpenAPI、SEC v0.2
 專案代號：SHORTURL
-關卡：G3（v0.2：G4 S6、CR-003）
+關卡：G3（v0.2：G4 S6、CR-003；v0.3：DEF-PR36-01／PR #37 UT-HR-405-ALLOW）
+版本來源：v0.2 原文＝`07-test-cases-v0.2-snapshot.md`（sha256 `ef8ed11d6e8324b3d52a5cb6d597b12b13c6e0896730dd7ef458672978f098e5`，快照凍結不改）。本檔 `-v0.1.md` 為現行 v0.3（依 D-25：舊版存快照，同一檔名放最新版）
 ---
 
 # 測試案例目錄：SHORTURL
@@ -82,7 +83,29 @@
 | UT-HR-03 | unit | Given 非法短碼格式；When handleRedirect；Then 400 invalid_url 不計次 | REQ-006；SEC-013 | handleRedirect |
 | UT-HS-01 | unit | Given 有效短碼；When handleStats；Then 200＋click_count | REQ-004；getUrlStats | handleStats |
 | UT-HS-02 | unit | Given 非法／不存在；When handleStats；Then 400／404 | REQ-006、008 | handleStats |
+| UT-HR-405-ALLOW | unit | Given 已註冊路徑；When 用該路徑未註冊的方法請求；Then 405、`Allow` 只有 1 行且恰列出已註冊方法、不重複、主體為空、無 Content-Type（細分見 §2.1；v0.3 新增） | SEC-010（回歸，ENG-020）；README 第 68 行 405 承諾；DEF-PR36-01 | 路由層（`NewRouter`／chi 405 處理） |
 | UT-OBS-01 | unit | Given 成功／失敗路徑；When 對應 hook；Then 被呼叫且參數無 Authorization／Cookie 原文、無業務 IP 明細 | NFR-006；SEC-005 | ObservabilityHooks（合併） |
+
+### 2.1 UT-HR-405-ALLOW 細分（v0.3；實作 `internal/httpapi/method_not_allowed_test.go`）
+
+- 追溯：DEF-PR36-01（輕微，測試缺口；PR #36 品保書面 §4，`evidence/pr36-c2fe8e72/QA-PR36-conclusion-v0.1.md`）。PR #37 新增本測試；**DEF-PR36-01 已關閉**：main `f2b13c863a25ee9fa6fef813fefea51c789c8e86`、main push run 46599040301 的 go-test-json 中 `TestUTHR405Allow` 與下列 7 個子測試全部 pass（`evidence/cr-007/E-pr37-merge-f2b13c86/ut-hr-405-events.txt`；判定見 22 號 §3）。矩陣 v0.7 對應列：§7「UT-HR-405-ALLOW」、§7.1「#37」。
+- 實作測試：`TestUTHR405Allow`（測試檔 blob `914b66e3…2754`，69 行；名稱含 TC ID，屬「標記」）。table-driven，7 個 `t.Run` 子測試。
+- 前置條件：`newServer(t)`（`router_test.go`）建立暫存 SQLite（`t.TempDir()`、執行 Migrate）、限流 `ratelimit.NewGuard(30, 120)`、`httpapi.NewRouter`（未開 HSTS）。子測試以 `httptest.NewRequest`（無 body）直接呼叫 `ServeHTTP`；路徑中的短碼 `Abc12345` 不需事先建立。
+- 步驟：對下表每列送出「方法＋路徑」請求，讀取回應。
+- 共同預期結果（每個子測試都斷言）：(1) 狀態碼 405；(2) `Allow` 標頭恰 1 行；(3) 主體長度 0；(4) 沒有 `Content-Type` 標頭；(5) `Allow` 以逗號拆開、去空白後，方法不重複，且排序後的集合等於該列的預期方法；(6) 基準安全標頭（`assertBaselineHeaders`）：`X-Content-Type-Options: nosniff`、`Referrer-Policy: no-referrer`、`X-Frame-Options: DENY`、`Content-Security-Policy: default-src 'none'; frame-ancestors 'none'`，且沒有 `Server`、`Access-Control-Allow-Origin`。
+- 紅綠對照（品保，非 CI）：chi 降到 v5.3.0 時本測試 FAIL（`POST /health`、`PUT /health` 得 `["GET" "GET"]` 重複；`QUERY /health` 得 `[]` 缺漏），v5.4.0 全部 PASS（`evidence/cr-007/D-pr37-r1-head-158d22f1/red-green-chi-v530-v540.txt`）。
+
+| 子測試（`t.Run` 名稱） | 請求 | 預期 `Allow` | 備註 | 自動化 |
+|---|---|---|---|---|
+| `health static+param overlap` | `POST /health` | `GET` | 靜態路由與 `/{shortCode}` 參數路由同時符合；chi v5.3.0 會重複列 GET | 是 |
+| `health QUERY (chi v5.4.0 known method)` | `QUERY /health` | `GET` | chi v5.3.0 視 QUERY 為未知方法、沒有 Allow | 是 |
+| `health PUT` | `PUT /health` | `GET` | — | 是 |
+| `create route DELETE` | `DELETE /api/v1/urls` | `POST` | README 第 68 行範例 | 是 |
+| `create route GET` | `GET /api/v1/urls` | `POST` | README 第 68 行範例 | 是 |
+| `stats route POST` | `POST /api/v1/urls/Abc12345/stats` | `GET` | — | 是 |
+| `redirect route DELETE` | `DELETE /Abc12345` | `GET` | — | 是 |
+
+> 未涵蓋：README 第 68 行舉例的 `HEAD /<shortCode>` 不在子測試中；未知方法（如 `FOO /health`）回 405 但沒有 Allow，屬 PR #36 書面 OBS-01（交設計部決定），本 TC 不斷言。
 
 ---
 
@@ -206,13 +229,13 @@
 
 | 類型 | 數量 |
 |---|---:|
-| UT | 34 |
+| UT | 35 |
 | IT | 6 |
 | CT | 6 |
 | E2E | 6 |
 | E2E-05 細分 | 11 |
 | CHK | 18 |
-| **合計（具名 ID）** | **約 81** |
+| **合計（具名 ID）** | **約 82** |
 
 ---
 
@@ -222,3 +245,4 @@
 |---|---|---|---|
 | v0.1 | 2026-10-07 | 品保部 | G3：案例目錄初版；公開方法 UT 100%；REQ／關鍵 SEC 覆蓋 |
 | v0.2 | 2026-10-22 | 品保部 | G4 S6：E2E-05 細分 E2E-05-01～11（§5.1）；CR-003：新增 CHK-ENG-022；數量更新 |
+| v0.3 | 2026-12-01 | 品保部 | 依 D-25 舊版存快照 `07-test-cases-v0.2-snapshot.md`；§2 新增 UT-HR-405-ALLOW（DEF-PR36-01 已關閉，run 46599040301／f2b13c86）、§2.1 細分 7 子測試（依 `method_not_allowed_test.go` 原始碼）；§9 UT 34→35、合計約 82 |

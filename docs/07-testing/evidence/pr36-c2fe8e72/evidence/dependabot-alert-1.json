@@ -1,0 +1,1 @@
+{"created_at":"2026-10-27T08:37:17Z","cve":"CVE-2026-114437","dependency":"github.com/go-chi/chi/v5","first_patched":"5.4.0","ghsa":"GHSA-j6qf-3m9c-vwj3","manifest":"go.mod","number":1,"severity":"medium","state":"open","vulnerable_range":"\u003c= 5.3.2"}

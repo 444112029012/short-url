@@ -1,7 +1,7 @@
 ---
 文件：CI 資安掃描阻擋門檻
-版本：v0.3.12
-狀態：門檻語意已核准（D-07：CR-001；D-08：合併路徑 A；RR-006 已接受）；**v0.3.7 §2 工具鏈／SAST 暫行例外：依 D-13（CR-002）核准、安全部同意（附條件）；v0.3.8：已生效（#15 於 2026-10-19 10:22:50（UTC+8）合併，merge commit `c341be1a390a0a0eeed057a4e862d6cd1a9bd38b`）**；**v0.3.12（§2 改列 Go 1.27.4、GOTOOLCHAIN／斷言、O1 註記）待簽核**
+版本：v0.3.13
+狀態：門檻語意已核准（D-07：CR-001；D-08：合併路徑 A；RR-006 已接受）；**v0.3.7 §2 工具鏈／SAST 暫行例外：依 D-13（CR-002）核准、安全部同意（附條件）；v0.3.8：已生效（#15 於 2026-10-19 10:22:50（UTC+8）合併，merge commit `c341be1a390a0a0eeed057a4e862d6cd1a9bd38b`）**；**v0.3.12（§2 改列 Go 1.27.4、GOTOOLCHAIN／斷言、O1 註記）待簽核**；**v0.3.13（§4.2 gosec Summary 記錄基準 L5：改為「硬條件＋diff 解釋」，記錄基準 58／7554／0／0）待簽核**
 負責角色：安全部
 最後更新：2026-12-01
 對應需求：NFR-004、SI-05；SEC-009～SEC-011
@@ -16,6 +16,7 @@
 > **零現金預算**：僅採免費／開源／GitHub 內建工具；不得以付費授權為必選。  
 > **技術棧（D-04）**：Go＋chi／SQLite。  
 > **門檻語意**：以本文件為準；維運實作**不得放寬**阻擋級別（High／Critical／機密語意與 v0.2 相同）。  
+> **v0.3.13 變更摘要（L5 基準寫法，PR #37 合併後）**：新增 §4.2「gosec Summary 記錄基準（L5）」。記錄基準改為 **58／7554／0／0**（Files／Lines／Nosec／Issues；main `f2b13c863a25ee9fa6fef813fefea51c789c8e86`，main push run 46599040301，見 22 號書面 `evidence/main-f2b13c86/22-security-written-conclusion-post-PR37-L5-baseline.md`）。**硬條件**為 Issues 0、Nosec 0、gosec 步驟 exit 0；Files／Lines **不設固定門檻**，變動須能由該次 diff 解釋。舊基準 57／7485／0／0（main `90e55d61`）留作歷史。§4 阻擋規則、job 名、工具版本都不變。本版待簽核。  
 > **v0.3.12 變更摘要（CR-007，39 號 S5）**：§2 Go toolchain 列改為 `1.27.4`；三個 Go job 須設 job 層級 `GOTOOLCHAIN: local`，setup-go 後須斷言 `go env GOVERSION` 等於 pin 值（SCR-053，已併入 CR-007 並於 merge `90e55d61aea20d0a6eb021872ae8557a6c6b84ae` 生效；L1／L8 在 PR run 46577913581 與 main run 46582647201 實測 PASS，見 14、17 號書面）。CR-007 PR #38 於 2026-12-01 13:23:50（UTC+8）合併；main push run 46582647201。GO-2026-6859（CVE-2026-97054，Medium，SLA 期限 2026-12-11）在 main 以該 run 的 govulncheck「No vulnerabilities found」關閉。補 O1 註記（`runs-on: ubuntu-latest` 會隨 GitHub 滾動）。§4 政策與 workflow 落差列為開放項，本版不改政策。門檻、job 名、阻擋語意都不變。本版待簽核。  
 > **v0.3.11 變更摘要（CR-006，35 號 S5）**：§2 Go toolchain 列改為 `1.27.3`。CR-006 merge `1b53fcde7cf5068dcf7193b92205d6e6e9adb09d`；main push run 41559091290 四項 success（S3）；金絲雀 run 41561438299（workflow_dispatch，分支 `canary/cr006-g404-red`，head `790b1c3a`，sast-gosec failure：G404 HIGH、Issues 1、exit 1，分支已刪；見 [37](./37-cr-006-post-merge-confirmation-v0.1.md)）（S4）。門檻、job 名、阻擋語意都不變。  
 > **v0.3.10 狀態註記（CR-006，未改門檻）**：CR-006 PR #31 於 2026-11-03 09:20:21（UTC+8，API merged_at 換算）合併，merge commit `1b53fcde7cf5068dcf7193b92205d6e6e9adb09d`（parents `164b62c9`＋PR head `47475638`）；main push run 41559091290 四項 success（S3 成立，見 [37](./37-cr-006-post-merge-confirmation-v0.1.md)）。main 的 go.mod 與三處 setup-go 實際已是 `1.27.3`；**§2 Go toolchain 列依 35 號 S5 要等 S4（G404 金絲雀，最遲 2026-11-10）完成後才正式改列 1.27.3**，在那之前本列文字照舊，以本註記為準。若回滾，依 35 號 S7 處理。  
@@ -101,6 +102,19 @@
 | 期限（歷史） | 原期限 min(2026-10-14, G5 送審前)（兩者取較早），已於期限內履行 |
 | 合併前 | PR #2 須先補 `::warning::`（見 [08-pr-002-security-review-v0.1.md](./08-pr-002-security-review-v0.1.md) SCR-001；**已於 `3061289` 關閉**） |
 | **履行狀態** | 已於 [PR #6](https://github.com/444112029012/short-url/pull/6) 恢復 fail-closed，暫行條款結束。複核對象：實際合併之 PR #6 head `37d906a96f14d855dc33b742c273a0686d2a9956`（merge commit `161a4fdd0abf9b242ec22ff2c1cdba4d82ba9f86`，2026-10-07 14:04:02 UTC+8）；以實際合併 head 為準，與前次複核 `cc75d35` 之差異（env: 傳入 REPO／BASE_SHA／HEAD_SHA、註解）經安全部書面接受——無放寬、env: 為改善。已驗證：run [37579097511](https://github.com/444112029012/short-url/actions/runs/37579097511)（pull_request、head＝37d906a）四項 required checks success；log `dependency graph compare HTTP 200`；`Dependency review (PR only)` 實跑 success、critical 0。**已滿足事實：**fail-closed PR 已先於本文件合併，CI 已驗證，連結已為實際網址。安全部書面結論為事後補登；PR #6 合併時無審查部「可合併」結論（見 [05](./05-residual-risk-register-v0.1.md) RR-006 偏離紀錄）。詳見 [09](./09-cr-ci-deviations-ruling-v0.1.md) CR-001 第 3 項履行複核。 |
+
+### 4.2 gosec Summary 記錄基準（L5；v0.3.13 新增）
+
+本節定義合併前／合併後取證時，`sast-gosec` job log 中 gosec Summary（`Files`／`Lines`／`Nosec`／`Issues`）的判讀方式。**本節不放寬 §4 的 SAST 阻擋規則**（High／Critical 仍一律擋）；只規定「記錄基準」怎麼用。
+
+| 項 | 定案 |
+|---|---|
+| **硬條件**（任一不成立，L5 不得判 PASS） | **Issues＝0**；**Nosec＝0**；gosec 步驟以 exit 0 結束（本 workflow 為 `-no-fail=false`，對應步驟與 job conclusion＝success） |
+| Files／Lines | **不設固定門檻**。相對現行記錄基準若有變動，必須能由該次提交相對比較對象的 **diff 解釋**（新增／刪除的 `.go` 檔與行數，且 log 顯示 gosec 確有掃描該檔）。無法解釋時，L5 不得判 PASS，須查明原因（例如掃描範圍、命令列或工具鏈改變） |
+| **現行記錄基準** | **58／7554／0／0**（Files／Lines／Nosec／Issues）；main `f2b13c863a25ee9fa6fef813fefea51c789c8e86`（PR #37 合併），main push run **46599040301**，job sast-gosec 142475303881；證據為 22 號書面 `evidence/main-f2b13c86/22-security-written-conclusion-post-PR37-L5-baseline.md`（sha256 `f32c396240228f61452eea7a349a8ab6507442f387a3b8141535f2aba2b8d3c4`）與同目錄 `logs/job-142475303881-sast-gosec.log` |
+| 例（基準如何由 diff 解釋） | 舊基準 → 現行基準：Files **+1**、Lines **+69**，Nosec／Issues 仍為 0；compare `90e55d61…f2b13c86` 唯一變更檔為新增的 `internal/httpapi/method_not_allowed_test.go`（+69／−0），gosec log 有掃描該檔（見 22 號 §1～§2） |
+| 歷史基準（保留，不廢） | **57／7485／0／0**；main `90e55d61aea20d0a6eb021872ae8557a6c6b84ae`（CR-007／PR #38 合併），main push run 46582647201；見 17 號書面 `evidence/main-90e55d61/17-security-written-conclusion-CR-007-post-merge.md` |
+| 基準更新 | main 前進且合併後四綠、L5 硬條件成立、差異可由 diff 解釋時，由安全部出具綁 merge sha 與 run 的書面後更新本列；舊值移入「歷史基準」 |
 
 ---
 
@@ -246,3 +260,4 @@
 | v0.3.10 | 2026-11-03 | 安全部 | CR-006 合併後狀態註記：merge `1b53fcde7cf5068dcf7193b92205d6e6e9adb09d`、main run 41559091290 四項 success（S3）；GO-2026-6809 在 CI gosec 二進位已由 1.27.3 修正（main run log 與安全部本機 S4 證據）；§2 Go 列正式改版待 S4（35 號 S5）；門檻、job 名、阻擋語意不變；小版修訂不改檔名 |
 | v0.3.11 | 2026-11-03 | 安全部 | 35 號 S5：§2 Go toolchain 列改 `1.27.3`（CR-006 merge `1b53fcde7cf5068dcf7193b92205d6e6e9adb09d`；main run 41559091290 四項 success；G404 金絲雀 run 41561438299 紅燈）；門檻、job 名、阻擋語意不變；小版修訂不改檔名 |
 | v0.3.12 | 2026-12-01 | 安全部 | CR-007／39 號 S5：§2 Go toolchain 列改 `1.27.4`（PR #38，merge `90e55d61aea20d0a6eb021872ae8557a6c6b84ae`，2026-12-01 13:23:50 UTC+8；main run 46582647201）；新增 job 層級 `GOTOOLCHAIN: local` 與 setup-go 後斷言 `go env GOVERSION` 為政策要求（SCR-053，已併入 CR-007 並於該 merge 生效；L1／L8 於 PR run 46577913581 與 main run 46582647201 實測 PASS，14、17 號書面）；GO-2026-6859（CVE-2026-97054）在 main 以該 run govulncheck「No vulnerabilities found」關閉（原 SLA 期限 2026-12-11）；補 O1 註記（`ubuntu-latest` 滾動；是否 pin runner 為低風險開放項，由維運另開 SCR）；§4 政策與 workflow 落差列為開放項，本版不改政策；門檻、job 名、阻擋語意不變；本版待簽核；依指示採 D-25，舊版另存 `03-ci-security-gates-v0.3.11-snapshot.md`，同檔名放新版 |
+| v0.3.13 | 2026-12-01 | 安全部 | 新增 §4.2 gosec Summary 記錄基準（L5）：硬條件 Issues 0、Nosec 0、gosec exit 0；Files／Lines 不設固定門檻，變動須能由該次 diff 解釋。現行記錄基準 58／7554／0／0（main `f2b13c863a25ee9fa6fef813fefea51c789c8e86`，run 46599040301，見 22 號書面）；舊基準 57／7485／0／0（main `90e55d61`，run 46582647201，見 17 號）留作歷史。例：PR #37 的 +1 檔、+69 行即 `internal/httpapi/method_not_allowed_test.go`。狀態列與變更摘要同步。§4 阻擋規則、job 名、工具版本不變。依 D-25 改版前 v0.3.12 原文另存 `03-ci-security-gates-v0.3.12-snapshot.md`（sha256 `b43b03f2e25c417097f5cc40c274051cf698af71aeed07f5dcf78ce34fe8d666`）。本版待簽核（本機草稿 2026-12-01 16:58 Asia/Taipei，未入庫） |

@@ -1,0 +1,13 @@
+internal/application/service_test.go:151:func TestCreateShortURLAllowsDuplicateLongURL(t *testing.T) {
+internal/integration/security_headers_test.go:24:// httptest server wired like cmd/shorturl (router, middleware, adapter,
+internal/integration/security_headers_test.go:138:// router 404 and 405. The create handler answers a wrong Content-Type with
+internal/integration/security_headers_test.go:191:	add("DELETE create route 405", http.StatusMethodNotAllowed, "", cacheAbsent, res, body)
+internal/httpapi/security_headers_test.go:68:	if method.Code != http.StatusMethodNotAllowed {
+internal/httpapi/security_headers_test.go:69:		t.Fatalf("405 %d", method.Code)
+internal/httpapi/security_headers_test.go:177:	if got := res.Header().Get("Access-Control-Allow-Origin"); got != "" {
+internal/httpapi/adapter.go:125:	target, appErr := a.redirect.Redirect(r.Context(), chi.URLParam(r, "shortCode"))
+internal/httpapi/adapter.go:132:	a.obs.OnRedirectSuccess(chi.URLParam(r, "shortCode"))
+internal/httpapi/adapter.go:140:	stats, appErr := a.app.GetStats(r.Context(), chi.URLParam(r, "shortCode"))
+internal/httpapi/security_headers.go:20:// referrer headers to every response, including 404 and 405.
+internal/httpapi/router.go:13:// HSTS is off unless the process opts in; the middleware still sends it
+internal/httpapi/router.go:27:	r := chi.NewRouter()

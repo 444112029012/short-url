@@ -1,0 +1,5 @@
+go version go1.27.4 linux/amd64
+go1.27.4
+local
+/workspace/sec-go1274/toolchains/go1.27.4/go
+9703390518f25e162a9d2a7d17bd62d5b0bea120

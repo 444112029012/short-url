@@ -1,0 +1,1233 @@
+sca-govulncheck	Set up job	﻿2026-12-01T04:44:36.2758348Z Current runner version: '2.338.2'
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2784390Z ##[group]Runner Image Provisioner
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2785353Z Hosted Compute Agent
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2785965Z Version: 20261111.635
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2786730Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2787512Z Build Date: 2026-11-11T01:49:01Z
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2788266Z Worker ID: {4f089f3f-8157-4165-a3a5-34a230221b1a}
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2789563Z Region: westcentralus
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2790176Z Cloud: Azure
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2790836Z ##[endgroup]
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2792269Z ##[group]Operating System
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2793002Z Ubuntu
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2793623Z 26.04.1
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2794233Z LTS
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2794837Z ##[endgroup]
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2795427Z ##[group]Runner Image
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2796074Z Image: ubuntu-26.04
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2796833Z Version: 20261122.9.1
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2797930Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2799855Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2800941Z ##[endgroup]
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2802288Z ##[group]GITHUB_TOKEN Permissions
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2804376Z Contents: read
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2805073Z Metadata: read
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2805705Z PullRequests: read
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2806372Z ##[endgroup]
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2808507Z Secret source: Actions
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2809869Z Cache mode: write
+sca-govulncheck	Set up job	2026-12-01T04:44:36.2810628Z Prepare workflow directory
+sca-govulncheck	Set up job	2026-12-01T04:44:36.3259294Z Prepare all required actions
+sca-govulncheck	Set up job	2026-12-01T04:44:36.3328481Z Getting action download info
+sca-govulncheck	Set up job	2026-12-01T04:44:36.6933908Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+sca-govulncheck	Set up job	2026-12-01T04:44:36.7733251Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+sca-govulncheck	Set up job	2026-12-01T04:44:37.2601291Z Download action repository 'actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48' (SHA:2031cfc080254a8a887f58cffee85186f0e49e48)
+sca-govulncheck	Set up job	2026-12-01T04:44:37.9181226Z Complete job name: sca-govulncheck
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-01T04:44:38.0244978Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0247047Z with:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0248035Z   repository: 444112029012/short-url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0257068Z   token: ***
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0258001Z   ssh-strict: true
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0259087Z   ssh-user: git
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0260074Z   persist-credentials: true
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0261148Z   clean: true
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0262137Z   sparse-checkout-cone-mode: true
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0263292Z   fetch-depth: 1
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0264242Z   fetch-tags: false
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0265239Z   show-progress: true
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0266217Z   lfs: false
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0267130Z   submodules: false
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0268113Z   set-safe-directory: true
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0269350Z   allow-unsafe-pr-checkout: false
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0270761Z env:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0271650Z   GOTOOLCHAIN: local
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.0272639Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2596533Z Syncing repository: 444112029012/short-url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2600586Z ##[group]Getting Git version info
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2603152Z Working directory is '/home/runner/work/short-url/short-url'
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2606735Z [command]/usr/bin/git version
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2621835Z git version 2.56.1
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2644835Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2667443Z Temporarily overriding HOME='/home/runner/work/_temp/9689948d-f2c8-483a-b543-f11f867563d8' before making global git config changes
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2672203Z Adding repository directory to the temporary git global config as a safe directory
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2676245Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2742659Z Deleting the contents of '/home/runner/work/short-url/short-url'
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2747013Z ##[group]Initializing the repository
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2751782Z [command]/usr/bin/git init /home/runner/work/short-url/short-url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2838223Z hint: Using 'master' as the name for the initial branch. This default branch name
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2841453Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2844407Z hint: to use in all of your new repositories, which will suppress this warning,
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2846705Z hint: call:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2847939Z hint:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2849529Z hint: 	git config --global init.defaultBranch <name>
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2851121Z hint:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2852344Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2854293Z hint: 'development'. The just-created branch can be renamed via this command:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2856236Z hint:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2857436Z hint: 	git branch -m <name>
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2858491Z hint:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2860028Z hint: Disable this message with "git config set advice.defaultBranchName false"
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2862159Z Initialized empty Git repository in /home/runner/work/short-url/short-url/.git/
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2866179Z [command]/usr/bin/git remote add origin https://github.com/444112029012/short-url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2909501Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2911264Z ##[group]Disabling automatic garbage collection
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2913320Z [command]/usr/bin/git config --local gc.auto 0
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2952422Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2954142Z ##[group]Setting up auth
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.2959931Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.3011118Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.3529201Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.3610825Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.3996809Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.4035912Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.4332540Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.4373920Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.4376078Z ##[group]Fetching the repository
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.4384959Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +01855fb2d5190a15b0a7f504e958bc6a383a76e0:refs/remotes/pull/38/merge
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.0855443Z From https://github.com/444112029012/short-url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.0857901Z  * [new ref]         01855fb2d5190a15b0a7f504e958bc6a383a76e0 -> pull/38/merge
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.0950289Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.0952185Z ##[group]Determining the checkout info
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.0953998Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.0954997Z [command]/usr/bin/git sparse-checkout disable
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.0957994Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.0966909Z ##[group]Checking out the ref
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.0972122Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/38/merge
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1437351Z Note: switching to 'refs/remotes/pull/38/merge'.
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1438394Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1439573Z You are in 'detached HEAD' state. You can look around, make experimental
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1441835Z changes and commit them, and you can discard any commits you make in this
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1444114Z state without impacting any branches by switching back to a branch.
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1445211Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1445981Z If you want to create a new branch to retain commits you create, you may
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1447919Z do so (now or later) by using -c with the switch command. Example:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1449525Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1449984Z   git switch -c <new-branch-name>
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1450686Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1451117Z Or undo this operation with:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1451756Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1452141Z   git switch -
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1452659Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1453465Z Turn off this advice by setting config variable advice.detachedHead to false
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1454631Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1455915Z HEAD is now at 01855fb Merge 9703390518f25e162a9d2a7d17bd62d5b0bea120 into 00fedc2d131b58e23961df6f410776fc39dd280f
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1460070Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1497924Z [command]/usr/bin/git log -1 --format=%H
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:39.1524624Z 01855fb2d5190a15b0a7f504e958bc6a383a76e0
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	﻿2026-12-01T04:44:39.1875860Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.1877367Z with:
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.1878219Z   go-version: 1.27.4
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.1879514Z   check-latest: false
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.1887843Z   token: ***
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.1888717Z   cache: true
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.1889812Z env:
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.1890652Z   GOTOOLCHAIN: local
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.1891572Z ##[endgroup]
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.3290595Z Setup go version spec 1.27.4
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.3443805Z Found in cache @ /opt/hostedtoolcache/go/1.27.4/x64
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.3448280Z Added go to the path
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.3453241Z Successfully set up Go version 1.27.4
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.3463711Z (node:2500) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:39.3467671Z (Use `node --trace-deprecation ...` to show where the warning was created)
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.0572682Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.0619075Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.0656057Z /home/runner/go/pkg/mod
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.0683119Z /home/runner/.cache/go-build
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.2655846Z Cache is not found
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.2678672Z go version go1.27.4 linux/amd64
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.2679487Z 
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.2679911Z ##[group]go env
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4385011Z AR='ar'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4385567Z CC='gcc'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4385992Z CGO_CFLAGS='-O2 -g'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4386419Z CGO_CPPFLAGS=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4386845Z CGO_CXXFLAGS='-O2 -g'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4387299Z CGO_ENABLED='1'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4387583Z CGO_FFLAGS='-O2 -g'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4387875Z CGO_LDFLAGS='-O2 -g'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4388149Z CXX='g++'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4388411Z GCCGO='gccgo'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4388691Z GO111MODULE=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4389290Z GOAMD64='v1'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4389647Z GOARCH='amd64'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4390092Z GOAUTH='netrc'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4390516Z GOBIN='/home/runner/go/bin'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4391000Z GOCACHE='/home/runner/.cache/go-build'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4391900Z GOCACHEPROG=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4392287Z GODEBUG=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4392696Z GOENV='/home/runner/.config/go/env'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4393154Z GOEXE=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4393508Z GOEXPERIMENT=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4393924Z GOFIPS140='off'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4394548Z GOFLAGS=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4395693Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build1974790628=/tmp/go-build -gno-record-gcc-switches'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4396722Z GOHOSTARCH='amd64'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4397099Z GOHOSTOS='linux'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4397675Z GOINSECURE=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4398148Z GOMOD='/home/runner/work/short-url/short-url/go.mod'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4398723Z GOMODCACHE='/home/runner/go/pkg/mod'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4399500Z GONOPROXY=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4400270Z GONOSUMDB=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4400642Z GOOS='linux'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4401095Z GOPACKAGESDRIVER=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4401636Z GOPATH='/home/runner/go'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4402111Z GOPRIVATE=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4402692Z GOPROXY='https://proxy.golang.org,direct'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4403387Z GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4404002Z GOSUMDB='sum.golang.org'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4404522Z GOTELEMETRY='local'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4405064Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4405671Z GOTMPDIR=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4406182Z GOTOOLCHAIN='local'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4406910Z GOTOOLDIR='/opt/hostedtoolcache/go/1.27.4/x64/pkg/tool/linux_amd64'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4407543Z GOVCS=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4408397Z GOVERSION='go1.27.4'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4409601Z GOWORK=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4410520Z PKG_CONFIG='pkg-config'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4411223Z 
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:40.4412540Z ##[endgroup]
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	﻿2026-12-01T04:44:40.4580311Z ##[group]Run set -euo pipefail
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:40.4580791Z ^[[36;1mset -euo pipefail^[[0m
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:40.4581119Z ^[[36;1mgot="$(go env GOVERSION)"^[[0m
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:40.4581500Z ^[[36;1mecho "go env GOVERSION=${got}"^[[0m
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:40.4582032Z ^[[36;1mif [ "${got}" != "go1.27.4" ]; then echo "::error::expected go1.27.4, got ${got}"; exit 1; fi^[[0m
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:40.4625164Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:40.4625524Z env:
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:40.4625796Z   GOTOOLCHAIN: local
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:40.4626098Z ##[endgroup]
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:40.4757285Z go env GOVERSION=go1.27.4
+sca-govulncheck	Ensure go.sum present	﻿2026-12-01T04:44:40.4804495Z ##[group]Run test -f go.sum
+sca-govulncheck	Ensure go.sum present	2026-12-01T04:44:40.4804860Z ^[[36;1mtest -f go.sum^[[0m
+sca-govulncheck	Ensure go.sum present	2026-12-01T04:44:40.4838620Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	Ensure go.sum present	2026-12-01T04:44:40.4839171Z env:
+sca-govulncheck	Ensure go.sum present	2026-12-01T04:44:40.4839523Z   GOTOOLCHAIN: local
+sca-govulncheck	Ensure go.sum present	2026-12-01T04:44:40.4839808Z ##[endgroup]
+sca-govulncheck	Install govulncheck	﻿2026-12-01T04:44:40.4936423Z ##[group]Run go install golang.org/x/vuln/cmd/govulncheck@v1.8.0
+sca-govulncheck	Install govulncheck	2026-12-01T04:44:40.4936977Z ^[[36;1mgo install golang.org/x/vuln/cmd/govulncheck@v1.8.0^[[0m
+sca-govulncheck	Install govulncheck	2026-12-01T04:44:40.4970017Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	Install govulncheck	2026-12-01T04:44:40.4970341Z env:
+sca-govulncheck	Install govulncheck	2026-12-01T04:44:40.4970593Z   GOTOOLCHAIN: local
+sca-govulncheck	Install govulncheck	2026-12-01T04:44:40.4970874Z ##[endgroup]
+sca-govulncheck	Install govulncheck	2026-12-01T04:44:40.6557178Z go: downloading golang.org/x/vuln v1.8.0
+sca-govulncheck	Install govulncheck	2026-12-01T04:44:41.0387901Z go: downloading golang.org/x/telemetry v0.0.0-20260908163034-4bcc4b2ee518
+sca-govulncheck	Install govulncheck	2026-12-01T04:44:41.8283755Z go: downloading golang.org/x/sync v0.23.0
+sca-govulncheck	Install govulncheck	2026-12-01T04:44:42.1747278Z go: downloading golang.org/x/mod v0.41.0
+sca-govulncheck	Install govulncheck	2026-12-01T04:44:42.1833497Z go: downloading golang.org/x/tools v0.50.0
+sca-govulncheck	Run govulncheck	﻿2026-12-01T04:45:03.7304139Z ##[group]Run govulncheck ./...
+sca-govulncheck	Run govulncheck	2026-12-01T04:45:03.7304511Z ^[[36;1mgovulncheck ./...^[[0m
+sca-govulncheck	Run govulncheck	2026-12-01T04:45:03.7341069Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	Run govulncheck	2026-12-01T04:45:03.7341363Z env:
+sca-govulncheck	Run govulncheck	2026-12-01T04:45:03.7341577Z   GOTOOLCHAIN: local
+sca-govulncheck	Run govulncheck	2026-12-01T04:45:03.7341836Z ##[endgroup]
+sca-govulncheck	Run govulncheck	2026-12-01T04:45:12.2653586Z No vulnerabilities found.
+sca-govulncheck	Probe dependency graph	﻿2026-12-01T04:45:12.3788292Z ##[group]Run set -euo pipefail
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3788705Z ^[[36;1mset -euo pipefail^[[0m
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3789380Z ^[[36;1mcode=$(curl -sS -o /tmp/dep-review.json -w '%{http_code}' \^[[0m
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3790145Z ^[[36;1m  -H "Authorization: ***" \^[[0m
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3790561Z ^[[36;1m  -H "Accept: application/vnd.github+json" \^[[0m
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3791141Z ^[[36;1m  "https://api.github.com/repos/${REPO}/dependency-graph/compare/${BASE_SHA}...${HEAD_SHA}")^[[0m
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3791683Z ^[[36;1mecho "dependency graph compare HTTP ${code}"^[[0m
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3792014Z ^[[36;1mif [ "${code}" != "200" ]; then^[[0m
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3792577Z ^[[36;1m  echo "::error::Dependency graph compare API returned HTTP ${code}; dependency-review is fail-closed (CR-001 ruling)."^[[0m
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3793119Z ^[[36;1m  exit 1^[[0m
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3793340Z ^[[36;1mfi^[[0m
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3829885Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3830179Z env:
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3830400Z   GOTOOLCHAIN: local
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3832955Z   GH_TOKEN: ***
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3833409Z   REPO: 444112029012/short-url
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3833715Z   BASE_SHA: 00fedc2d131b58e23961df6f410776fc39dd280f
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3834069Z   HEAD_SHA: 9703390518f25e162a9d2a7d17bd62d5b0bea120
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:12.3834395Z ##[endgroup]
+sca-govulncheck	Probe dependency graph	2026-12-01T04:45:13.0241252Z dependency graph compare HTTP 200
+sca-govulncheck	Dependency review (PR only)	﻿2026-12-01T04:45:13.0348599Z ##[group]Run actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:13.0349299Z with:
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:13.0349540Z   fail-on-severity: critical
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:13.0352050Z   repo-token: ***
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:13.0352292Z env:
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:13.0352515Z   GOTOOLCHAIN: local
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:13.0352758Z ##[endgroup]
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:14.0471984Z ##[group]Vulnerabilities
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:14.0473235Z Dependency review did not detect any vulnerable packages with severity level "critical" or higher.
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:14.0474453Z ##[endgroup]
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:14.0475648Z ##[group]Licenses
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:14.0477208Z ##[endgroup]
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:14.0479964Z ##[group]Denied
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:14.0481488Z Dependency review did not detect any denied packages
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:14.0482416Z ##[endgroup]
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:14.0484316Z ##[group]Scorecard
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:14.0489438Z ##[group]Dependency Changes
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:14.0492395Z ##[endgroup]
+sca-govulncheck	Dependency review (PR only)	2026-12-01T04:45:14.0493329Z ##[endgroup]
+sca-govulncheck	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	﻿2026-12-01T04:45:14.1033675Z Post job cleanup.
+sca-govulncheck	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:14.2327273Z (node:4832) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+sca-govulncheck	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:14.2328105Z (Use `node --trace-deprecation ...` to show where the warning was created)
+sca-govulncheck	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:14.2406144Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+sca-govulncheck	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:14.2454438Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+sca-govulncheck	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:14.2495826Z /home/runner/go/pkg/mod
+sca-govulncheck	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:14.2522875Z /home/runner/.cache/go-build
+sca-govulncheck	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:14.2753322Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/short-url/short-url --files-from manifest.txt --use-compress-program zstdmt
+sca-govulncheck	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:15.8720246Z (node:4832) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+sca-govulncheck	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:16.8602987Z Sent 19132055 of 153349783 (12.5%), 18.2 MBs/sec
+sca-govulncheck	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:17.6176575Z Sent 153349783 of 153349783 (100.0%), 83.2 MBs/sec
+sca-govulncheck	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:17.8486311Z Cache saved with the key: setup-go-Linux-x64-ubuntu26-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-01T04:45:17.8696260Z Post job cleanup.
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:17.9599632Z [command]/usr/bin/git version
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:17.9647919Z git version 2.56.1
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:17.9686208Z Temporarily overriding HOME='/home/runner/work/_temp/0903c6f7-7e27-40fe-bb42-1217473aa37d' before making global git config changes
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:17.9687588Z Adding repository directory to the temporary git global config as a safe directory
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:17.9692072Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:17.9734276Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:17.9774320Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:18.0112969Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:18.0141618Z http.https://github.com/.extraheader
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:18.0164994Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:18.0205568Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:18.0567298Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:18.0610377Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sca-govulncheck	Complete job	﻿2026-12-01T04:45:18.1074495Z Cleaning up orphan processes
+sca-govulncheck	Complete job	2026-12-01T04:45:18.1493873Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48, actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+sast-gosec	Set up job	﻿2026-12-01T04:44:36.8058580Z Current runner version: '2.338.2'
+sast-gosec	Set up job	2026-12-01T04:44:36.8075240Z ##[group]Runner Image Provisioner
+sast-gosec	Set up job	2026-12-01T04:44:36.8075896Z Hosted Compute Agent
+sast-gosec	Set up job	2026-12-01T04:44:36.8076428Z Version: 20261111.635
+sast-gosec	Set up job	2026-12-01T04:44:36.8076870Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+sast-gosec	Set up job	2026-12-01T04:44:36.8077375Z Build Date: 2026-11-11T01:49:01Z
+sast-gosec	Set up job	2026-12-01T04:44:36.8077884Z Worker ID: {fb8236d4-4f27-4ee5-9ea6-73b147ff1f2b}
+sast-gosec	Set up job	2026-12-01T04:44:36.8078382Z Region: us-west-2
+sast-gosec	Set up job	2026-12-01T04:44:36.8078821Z Cloud: AWS
+sast-gosec	Set up job	2026-12-01T04:44:36.8079186Z ##[endgroup]
+sast-gosec	Set up job	2026-12-01T04:44:36.8080033Z ##[group]Operating System
+sast-gosec	Set up job	2026-12-01T04:44:36.8080603Z Ubuntu
+sast-gosec	Set up job	2026-12-01T04:44:36.8081022Z 26.04.1
+sast-gosec	Set up job	2026-12-01T04:44:36.8081628Z LTS
+sast-gosec	Set up job	2026-12-01T04:44:36.8082009Z ##[endgroup]
+sast-gosec	Set up job	2026-12-01T04:44:36.8082386Z ##[group]Runner Image
+sast-gosec	Set up job	2026-12-01T04:44:36.8082817Z Image: ubuntu-26.04
+sast-gosec	Set up job	2026-12-01T04:44:36.8083209Z Version: 20261122.9.1
+sast-gosec	Set up job	2026-12-01T04:44:36.8083982Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+sast-gosec	Set up job	2026-12-01T04:44:36.8085202Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+sast-gosec	Set up job	2026-12-01T04:44:36.8085897Z ##[endgroup]
+sast-gosec	Set up job	2026-12-01T04:44:36.8086786Z ##[group]GITHUB_TOKEN Permissions
+sast-gosec	Set up job	2026-12-01T04:44:36.8088403Z Contents: read
+sast-gosec	Set up job	2026-12-01T04:44:36.8088800Z Metadata: read
+sast-gosec	Set up job	2026-12-01T04:44:36.8089199Z PullRequests: read
+sast-gosec	Set up job	2026-12-01T04:44:36.8089603Z ##[endgroup]
+sast-gosec	Set up job	2026-12-01T04:44:36.8091036Z Secret source: Actions
+sast-gosec	Set up job	2026-12-01T04:44:36.8091916Z Cache mode: write
+sast-gosec	Set up job	2026-12-01T04:44:36.8092398Z Prepare workflow directory
+sast-gosec	Set up job	2026-12-01T04:44:36.8352744Z Prepare all required actions
+sast-gosec	Set up job	2026-12-01T04:44:36.8402452Z Getting action download info
+sast-gosec	Set up job	2026-12-01T04:44:37.2361371Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+sast-gosec	Set up job	2026-12-01T04:44:38.4330078Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+sast-gosec	Set up job	2026-12-01T04:44:38.9069810Z Complete job name: sast-gosec
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-01T04:44:38.9648032Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9648700Z with:
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9648976Z   repository: 444112029012/short-url
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9651112Z   token: ***
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9651592Z   ssh-strict: true
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9651885Z   ssh-user: git
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9652197Z   persist-credentials: true
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9652477Z   clean: true
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9652804Z   sparse-checkout-cone-mode: true
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9653112Z   fetch-depth: 1
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9653380Z   fetch-tags: false
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9653657Z   show-progress: true
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9653939Z   lfs: false
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9654219Z   submodules: false
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9654496Z   set-safe-directory: true
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9654796Z   allow-unsafe-pr-checkout: false
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9655292Z env:
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9655539Z   GOTOOLCHAIN: local
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.9655862Z ##[endgroup]
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.4503461Z Syncing repository: 444112029012/short-url
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.4505617Z ##[group]Getting Git version info
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.4506239Z Working directory is '/home/runner/work/short-url/short-url'
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.4507143Z [command]/usr/bin/git version
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.4514737Z git version 2.56.1
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.4527822Z ##[endgroup]
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.4539128Z Temporarily overriding HOME='/home/runner/work/_temp/ce7e1602-3b94-46f5-bf69-17bc1ed87dd3' before making global git config changes
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.4540234Z Adding repository directory to the temporary git global config as a safe directory
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.4543443Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5005865Z Deleting the contents of '/home/runner/work/short-url/short-url'
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5011786Z ##[group]Initializing the repository
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5012451Z [command]/usr/bin/git init /home/runner/work/short-url/short-url
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5880865Z hint: Using 'master' as the name for the initial branch. This default branch name
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5881736Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5882739Z hint: to use in all of your new repositories, which will suppress this warning,
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5883238Z hint: call:
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5883492Z hint:
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5883879Z hint: 	git config --global init.defaultBranch <name>
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5884194Z hint:
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5884528Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5884979Z hint: 'development'. The just-created branch can be renamed via this command:
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5885366Z hint:
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5885691Z hint: 	git branch -m <name>
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5886064Z hint:
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5886485Z hint: Disable this message with "git config set advice.defaultBranchName false"
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5906383Z Initialized empty Git repository in /home/runner/work/short-url/short-url/.git/
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5913592Z [command]/usr/bin/git remote add origin https://github.com/444112029012/short-url
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5974969Z ##[endgroup]
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5975457Z ##[group]Disabling automatic garbage collection
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5977567Z [command]/usr/bin/git config --local gc.auto 0
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5999215Z ##[endgroup]
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.5999675Z ##[group]Setting up auth
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.6004211Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:40.6026670Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.0635564Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.0659725Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.0837307Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.0858422Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.1028721Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.1052466Z ##[endgroup]
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.1053090Z ##[group]Fetching the repository
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.1058793Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +01855fb2d5190a15b0a7f504e958bc6a383a76e0:refs/remotes/pull/38/merge
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7278702Z From https://github.com/444112029012/short-url
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7279603Z  * [new ref]         01855fb2d5190a15b0a7f504e958bc6a383a76e0 -> pull/38/merge
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7294055Z ##[endgroup]
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7294680Z ##[group]Determining the checkout info
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7295288Z ##[endgroup]
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7295682Z [command]/usr/bin/git sparse-checkout disable
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7363604Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7365785Z ##[group]Checking out the ref
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7368117Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/38/merge
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7690392Z Note: switching to 'refs/remotes/pull/38/merge'.
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7690651Z 
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7690889Z You are in 'detached HEAD' state. You can look around, make experimental
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7691588Z changes and commit them, and you can discard any commits you make in this
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7692011Z state without impacting any branches by switching back to a branch.
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7692324Z 
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7692484Z If you want to create a new branch to retain commits you create, you may
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7693132Z do so (now or later) by using -c with the switch command. Example:
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7693363Z 
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7693468Z   git switch -c <new-branch-name>
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7693671Z 
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7693802Z Or undo this operation with:
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7693991Z 
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7694122Z   git switch -
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7694233Z 
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7694477Z Turn off this advice by setting config variable advice.detachedHead to false
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7694736Z 
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7695007Z HEAD is now at 01855fb Merge 9703390518f25e162a9d2a7d17bd62d5b0bea120 into 00fedc2d131b58e23961df6f410776fc39dd280f
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7722728Z ##[endgroup]
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7743904Z [command]/usr/bin/git log -1 --format=%H
+sast-gosec	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:41.7760904Z 01855fb2d5190a15b0a7f504e958bc6a383a76e0
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	﻿2026-12-01T04:44:41.7954183Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.7954525Z with:
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.7954748Z   go-version: 1.27.4
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.7954976Z   check-latest: false
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.7957027Z   token: ***
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.7957231Z   cache: true
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.7957427Z env:
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.7957628Z   GOTOOLCHAIN: local
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.7957852Z ##[endgroup]
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.8940482Z Setup go version spec 1.27.4
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.9662891Z (node:2364) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.9663526Z (Use `node --trace-deprecation ...` to show where the warning was created)
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.9664006Z Found in cache @ /opt/hostedtoolcache/go/1.27.4/x64
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.9665188Z Added go to the path
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:41.9667774Z Successfully set up Go version 1.27.4
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:43.1910289Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:43.1936459Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:43.1975968Z /home/runner/go/pkg/mod
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:43.1983748Z /home/runner/.cache/go-build
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:43.5512445Z Cache is not found
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:43.5530756Z go version go1.27.4 linux/amd64
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:43.5530940Z 
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:43.5531442Z ##[group]go env
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4493417Z AR='ar'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4493715Z CC='gcc'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4493941Z CGO_CFLAGS='-O2 -g'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4494478Z CGO_CPPFLAGS=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4494679Z CGO_CXXFLAGS='-O2 -g'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4494902Z CGO_ENABLED='1'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4495090Z CGO_FFLAGS='-O2 -g'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4495294Z CGO_LDFLAGS='-O2 -g'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4495505Z CXX='g++'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4495694Z GCCGO='gccgo'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4495869Z GO111MODULE=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4496014Z GOAMD64='v1'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4496156Z GOARCH='amd64'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4496300Z GOAUTH='netrc'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4496523Z GOBIN='/home/runner/go/bin'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4496728Z GOCACHE='/home/runner/.cache/go-build'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4496940Z GOCACHEPROG=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4497088Z GODEBUG=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4497245Z GOENV='/home/runner/.config/go/env'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4497440Z GOEXE=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4497582Z GOEXPERIMENT=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4497749Z GOFIPS140='off'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4497897Z GOFLAGS=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4498378Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build1768200344=/tmp/go-build -gno-record-gcc-switches'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4498845Z GOHOSTARCH='amd64'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4499000Z GOHOSTOS='linux'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4499151Z GOINSECURE=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4499425Z GOMOD='/home/runner/work/short-url/short-url/go.mod'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4499672Z GOMODCACHE='/home/runner/go/pkg/mod'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4499864Z GONOPROXY=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4500011Z GONOSUMDB=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4500150Z GOOS='linux'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4500300Z GOPACKAGESDRIVER=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4500496Z GOPATH='/home/runner/go'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4501000Z GOPRIVATE=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4501195Z GOPROXY='https://proxy.golang.org,direct'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4501794Z GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4502061Z GOSUMDB='sum.golang.org'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4502274Z GOTELEMETRY='local'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4502522Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4502792Z GOTMPDIR=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4502968Z GOTOOLCHAIN='local'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4503263Z GOTOOLDIR='/opt/hostedtoolcache/go/1.27.4/x64/pkg/tool/linux_amd64'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4503599Z GOVCS=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4503799Z GOVERSION='go1.27.4'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4504012Z GOWORK=''
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4504222Z PKG_CONFIG='pkg-config'
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4504368Z 
+sast-gosec	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:45.4504841Z ##[endgroup]
+sast-gosec	Assert Go toolchain is go1.27.4 (SCR-053)	﻿2026-12-01T04:44:45.4608770Z ##[group]Run set -euo pipefail
+sast-gosec	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:45.4609096Z ^[[36;1mset -euo pipefail^[[0m
+sast-gosec	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:45.4609300Z ^[[36;1mgot="$(go env GOVERSION)"^[[0m
+sast-gosec	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:45.4609518Z ^[[36;1mecho "go env GOVERSION=${got}"^[[0m
+sast-gosec	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:45.4609896Z ^[[36;1mif [ "${got}" != "go1.27.4" ]; then echo "::error::expected go1.27.4, got ${got}"; exit 1; fi^[[0m
+sast-gosec	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:45.7603761Z shell: /usr/bin/bash -e {0}
+sast-gosec	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:45.7604036Z env:
+sast-gosec	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:45.7604201Z   GOTOOLCHAIN: local
+sast-gosec	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:45.7604366Z ##[endgroup]
+sast-gosec	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:45.7702255Z go env GOVERSION=go1.27.4
+sast-gosec	Install gosec	﻿2026-12-01T04:44:45.7727906Z ##[group]Run go install github.com/securego/gosec/v2/cmd/gosec@v2.30.0
+sast-gosec	Install gosec	2026-12-01T04:44:45.7728297Z ^[[36;1mgo install github.com/securego/gosec/v2/cmd/gosec@v2.30.0^[[0m
+sast-gosec	Install gosec	2026-12-01T04:44:45.7757168Z shell: /usr/bin/bash -e {0}
+sast-gosec	Install gosec	2026-12-01T04:44:45.7757601Z env:
+sast-gosec	Install gosec	2026-12-01T04:44:45.7757855Z   GOTOOLCHAIN: local
+sast-gosec	Install gosec	2026-12-01T04:44:45.7758122Z ##[endgroup]
+sast-gosec	Install gosec	2026-12-01T04:44:45.8497241Z go: downloading github.com/securego/gosec/v2 v2.30.0
+sast-gosec	Install gosec	2026-12-01T04:44:46.4314609Z go: downloading golang.org/x/sync v0.24.0
+sast-gosec	Install gosec	2026-12-01T04:44:46.4384659Z go: downloading golang.org/x/tools v0.52.0
+sast-gosec	Install gosec	2026-12-01T04:44:46.8653490Z go: downloading github.com/anthropics/anthropic-sdk-go v1.82.0
+sast-gosec	Install gosec	2026-12-01T04:44:47.0171430Z go: downloading github.com/openai/openai-go/v3 v3.82.0
+sast-gosec	Install gosec	2026-12-01T04:44:47.1255076Z go: downloading google.golang.org/genai v1.75.0
+sast-gosec	Install gosec	2026-12-01T04:44:47.2338491Z go: downloading github.com/ccojocar/zxcvbn-go v1.0.4
+sast-gosec	Install gosec	2026-12-01T04:44:47.5769065Z go: downloading github.com/tidwall/sjson v1.2.5
+sast-gosec	Install gosec	2026-12-01T04:44:47.5793062Z go: downloading go.opentelemetry.io/otel/trace v1.47.0
+sast-gosec	Install gosec	2026-12-01T04:44:47.6247536Z go: downloading go.opentelemetry.io/otel v1.47.0
+sast-gosec	Install gosec	2026-12-01T04:44:47.6250470Z go: downloading github.com/invopop/jsonschema v0.14.0
+sast-gosec	Install gosec	2026-12-01T04:44:47.6814431Z go: downloading github.com/pb33f/ordered-map/v2 v2.3.2
+sast-gosec	Install gosec	2026-12-01T04:44:47.6952258Z go: downloading github.com/standard-webhooks/standard-webhooks/libraries v0.0.1
+sast-gosec	Install gosec	2026-12-01T04:44:47.7290783Z go: downloading github.com/tidwall/gjson v1.20.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.2845173Z go: downloading github.com/google/uuid v1.6.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.3034147Z go: downloading github.com/gookit/color v1.6.3
+sast-gosec	Install gosec	2026-12-01T04:44:48.3369772Z go: downloading go.yaml.in/yaml/v3 v3.0.5
+sast-gosec	Install gosec	2026-12-01T04:44:48.3395848Z go: downloading cloud.google.com/go/auth v0.24.1
+sast-gosec	Install gosec	2026-12-01T04:44:48.3882891Z go: downloading cloud.google.com/go v0.123.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.4457001Z go: downloading github.com/google/go-cmp v0.7.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.4457518Z go: downloading github.com/gorilla/websocket v1.5.3
+sast-gosec	Install gosec	2026-12-01T04:44:48.5503022Z go: downloading golang.org/x/mod v0.42.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.5740925Z go: downloading github.com/bahlo/generic-list-go v0.2.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.5763565Z go: downloading github.com/buger/jsonparser v1.6.1
+sast-gosec	Install gosec	2026-12-01T04:44:48.6046494Z go: downloading github.com/pb33f/go-yaml v0.1.1
+sast-gosec	Install gosec	2026-12-01T04:44:48.6353230Z go: downloading github.com/tidwall/match v1.2.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.6432791Z go: downloading github.com/tidwall/pretty v1.2.2
+sast-gosec	Install gosec	2026-12-01T04:44:48.7340107Z go: downloading github.com/coder/websocket v1.8.15
+sast-gosec	Install gosec	2026-12-01T04:44:48.7494297Z go: downloading github.com/xo/terminfo v1.2.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.7678917Z go: downloading github.com/googleapis/gax-go/v2 v2.26.2
+sast-gosec	Install gosec	2026-12-01T04:44:48.7844171Z go: downloading cloud.google.com/go/compute/metadata v0.10.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.8163595Z go: downloading go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.8164534Z go: downloading golang.org/x/net v0.61.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.8165241Z go: downloading google.golang.org/api v0.304.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.8936210Z go: downloading github.com/go-logr/logr v1.4.4
+sast-gosec	Install gosec	2026-12-01T04:44:48.9323669Z go: downloading go.opentelemetry.io/otel/log v1.47.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.9461895Z go: downloading go.opentelemetry.io/otel/metric v1.47.0
+sast-gosec	Install gosec	2026-12-01T04:44:48.9688204Z go: downloading github.com/cespare/xxhash/v2 v2.3.0
+sast-gosec	Install gosec	2026-12-01T04:44:49.0033225Z go: downloading github.com/googleapis/enterprise-certificate-proxy v0.3.23
+sast-gosec	Install gosec	2026-12-01T04:44:49.0034303Z go: downloading github.com/google/s2a-go v0.1.11
+sast-gosec	Install gosec	2026-12-01T04:44:49.0367945Z go: downloading google.golang.org/grpc v1.84.0
+sast-gosec	Install gosec	2026-12-01T04:44:49.2666943Z go: downloading google.golang.org/protobuf v1.36.12
+sast-gosec	Install gosec	2026-12-01T04:44:49.4332149Z go: downloading github.com/felixge/httpsnoop v1.1.0
+sast-gosec	Install gosec	2026-12-01T04:44:49.4343163Z go: downloading github.com/go-logr/stdr v1.2.2
+sast-gosec	Install gosec	2026-12-01T04:44:49.4346880Z go: downloading go.opentelemetry.io/auto/sdk v1.2.1
+sast-gosec	Install gosec	2026-12-01T04:44:49.4782546Z go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261012220534-4341edf3f941
+sast-gosec	Install gosec	2026-12-01T04:44:49.4990485Z go: downloading golang.org/x/text v0.43.0
+sast-gosec	Install gosec	2026-12-01T04:44:49.8377947Z go: downloading golang.org/x/sys v0.49.0
+sast-gosec	Install gosec	2026-12-01T04:44:49.8378678Z go: downloading golang.org/x/crypto v0.58.0
+sast-gosec	Verify gosec module hash (CR-002)	﻿2026-12-01T04:45:44.5477128Z ##[group]Run set -euo pipefail
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5477398Z ^[[36;1mset -euo pipefail^[[0m
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5477657Z ^[[36;1mexpected='h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0='^[[0m
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5477946Z ^[[36;1mbin="$(go env GOPATH)/bin/gosec"^[[0m
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5478264Z ^[[36;1mline="$(go version -m "$bin" | awk '$1=="mod" && $2=="github.com/securego/gosec/v2"')" || true^[[0m
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5478724Z ^[[36;1mif [ -z "$line" ]; then echo "::error::mod github.com/securego/gosec/v2 line missing"; exit 1; fi^[[0m
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5479037Z ^[[36;1mecho "$line"^[[0m
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5479234Z ^[[36;1mactual="$(echo "$line" | awk '{print $4}')"^[[0m
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5479590Z ^[[36;1mif [ "$actual" != "$expected" ]; then echo "::error::gosec h1 mismatch: $actual != $expected"; exit 1; fi^[[0m
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5479923Z ^[[36;1mecho "gosec h1 OK"^[[0m
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5510201Z shell: /usr/bin/bash -e {0}
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5510432Z env:
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5510594Z   GOTOOLCHAIN: local
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5510823Z ##[endgroup]
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5612184Z 	mod	github.com/securego/gosec/v2	v2.30.0	h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0=
+sast-gosec	Verify gosec module hash (CR-002)	2026-12-01T04:45:44.5628372Z gosec h1 OK
+sast-gosec	Run gosec (block HIGH/CRITICAL)	﻿2026-12-01T04:45:44.5649451Z ##[group]Run set -euo pipefail
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.5649694Z ^[[36;1mset -euo pipefail^[[0m
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.5649991Z ^[[36;1m# -severity=high：僅 high/critical 導致非零；對齊 SEC-009^[[0m
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.5650289Z ^[[36;1m# -tests：測試檔一併掃描（SCR-032）；以絕對路徑呼叫，不依賴 PATH（SCR-019）^[[0m
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.5650651Z ^[[36;1m"$(go env GOPATH)/bin/gosec" -fmt=text -no-fail=false -severity=high -tests ./...^[[0m
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.5672970Z shell: /usr/bin/bash -e {0}
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.5673182Z env:
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.5673338Z   GOTOOLCHAIN: local
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.5673505Z ##[endgroup]
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.6032098Z [gosec] 2026/12/01 04:45:44 Including rules: default
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.6032524Z [gosec] 2026/12/01 04:45:44 Excluding rules: default
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.6032921Z [gosec] 2026/12/01 04:45:44 Including analyzers: default
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.6033296Z [gosec] 2026/12/01 04:45:44 Excluding analyzers: default
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.6049649Z [gosec] 2026/12/01 04:45:44 Import directory: /home/runner/work/short-url/short-url/internal/config
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.6051503Z [gosec] 2026/12/01 04:45:44 Import directory: /home/runner/work/short-url/short-url/internal/domain
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.6052478Z [gosec] 2026/12/01 04:45:44 Import directory: /home/runner/work/short-url/short-url/internal/httpapi
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:44.6053503Z [gosec] 2026/12/01 04:45:44 Import directory: /home/runner/work/short-url/short-url/internal/integration
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3705494Z [gosec] 2026/12/01 04:45:45 Checking package: domain
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3710208Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/domain/errors.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3732283Z [gosec] 2026/12/01 04:45:45 Checking package: config
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3733295Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/config/config.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3774655Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/domain/generator.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3783519Z [gosec] 2026/12/01 04:45:45 Checking package: config
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3784617Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/config/config.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3788155Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/config/config_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3788900Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/domain/types.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3789673Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/domain/validator.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3798895Z [gosec] 2026/12/01 04:45:45 Checking package: domain
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3822075Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/domain/errors.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3854465Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/domain/generator.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3862596Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/domain/types.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3863393Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/domain/validator.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3864110Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/domain/generator_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3864825Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/domain/validator_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3865322Z [gosec] 2026/12/01 04:45:45 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3865762Z [gosec] 2026/12/01 04:45:45 Import directory: /home/runner/work/short-url/short-url/internal/ports
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3866244Z [gosec] 2026/12/01 04:45:45 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.3866673Z [gosec] 2026/12/01 04:45:45 Import directory: /home/runner/work/short-url/short-url/cmd/shorturl
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.4698903Z [gosec] 2026/12/01 04:45:45 Checking package: ports
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.4699839Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/ports/store.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.4702342Z [gosec] 2026/12/01 04:45:45 Import directory: /home/runner/work/short-url/short-url/internal/application
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6008854Z [gosec] 2026/12/01 04:45:45 Checking package: application
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6010166Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/application/redirect.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6012328Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/application/service.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6022047Z [gosec] 2026/12/01 04:45:45 Checking package: application_test
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6023357Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/application/create_retry_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6026432Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/application/redirect_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6028571Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/application/service_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6049512Z [gosec] 2026/12/01 04:45:45 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6054185Z [gosec] 2026/12/01 04:45:45 Import directory: /home/runner/work/short-url/short-url/internal/health
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6876328Z [gosec] 2026/12/01 04:45:45 Checking package: health
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6877402Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/health/health.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6878870Z [gosec] 2026/12/01 04:45:45 Checking package: health
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6879592Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/health/health.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6880163Z [gosec] 2026/12/01 04:45:45 Checking file: /home/runner/work/short-url/short-url/internal/health/health_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6887754Z [gosec] 2026/12/01 04:45:45 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:45:45.6892617Z [gosec] 2026/12/01 04:45:45 Import directory: /home/runner/work/short-url/short-url/internal/infra/sqlite
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.0362344Z [gosec] 2026/12/01 04:46:09 Checking package: sqlite
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.0372693Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/infra/sqlite/store.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.0452553Z [gosec] 2026/12/01 04:46:09 Checking package: sqlite
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.0453614Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/infra/sqlite/store.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.0454453Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/infra/sqlite/store_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.0455091Z [gosec] 2026/12/01 04:46:09 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.0455664Z [gosec] 2026/12/01 04:46:09 Import directory: /home/runner/work/short-url/short-url/internal/observability
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.2671635Z [gosec] 2026/12/01 04:46:09 Checking package: observability
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.2678017Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/observability/hooks.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.2727882Z [gosec] 2026/12/01 04:46:09 Checking package: observability
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.2728890Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/observability/hooks.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.2744958Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/observability/hooks_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.2767904Z [gosec] 2026/12/01 04:46:09 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.2794399Z [gosec] 2026/12/01 04:46:09 Import directory: /home/runner/work/short-url/short-url/internal/ratelimit
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.4943090Z [gosec] 2026/12/01 04:46:09 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.4972417Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/cmd/shorturl/main.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5155413Z [gosec] 2026/12/01 04:46:09 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5158690Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/cmd/shorturl/main.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5175160Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/cmd/shorturl/main_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5228161Z [gosec] 2026/12/01 04:46:09 Checking package: integration
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5251945Z [gosec] 2026/12/01 04:46:09 Checking package: integration
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5262274Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/integration/api_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5284602Z [gosec] 2026/12/01 04:46:09 Checking package: httpapi
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5285415Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/adapter.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5286413Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/integration/ratelimit_e2e_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5287253Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/mapper.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5288032Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/response.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5289064Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/router.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5289927Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/security_headers.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5309217Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/integration/security_headers_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5369423Z [gosec] 2026/12/01 04:46:09 Checking package: httpapi
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5392228Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/adapter.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5422179Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/mapper.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5423153Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/response.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5452208Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/router.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5482144Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/security_headers.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5511995Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/mapper_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5512817Z [gosec] 2026/12/01 04:46:09 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5622058Z [gosec] 2026/12/01 04:46:09 Checking package: httpapi_test
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5622949Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/bodylimit_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5625871Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/contract_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5639506Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/observability_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5663415Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/ratelimit_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5670544Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/router_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5684234Z [gosec] 2026/12/01 04:46:09 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5685088Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/security_headers_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5688054Z [gosec] 2026/12/01 04:46:09 Checking package: ratelimit
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5689356Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/guard.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5695037Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/source.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5712434Z [gosec] 2026/12/01 04:46:09 Checking package: ratelimit
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5713785Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/guard.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5717520Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/source.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5720010Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/guard_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5730785Z [gosec] 2026/12/01 04:46:09 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/source_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5808734Z [gosec] 2026/12/01 04:46:09 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5846365Z [gosec] 2026/12/01 04:46:09 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5852824Z Results:
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5853284Z 
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5853358Z 
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5853524Z Summary:
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5853747Z   Gosec  : dev
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5853989Z   Files  : 57
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5854209Z   Lines  : 7485
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5854453Z   Nosec  : 0
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5854667Z   Issues : 0
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T04:46:09.5855085Z 
+sast-gosec	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	﻿2026-12-01T04:46:09.5975157Z Post job cleanup.
+sast-gosec	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:46:09.6879086Z (node:7368) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+sast-gosec	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:46:09.6879632Z (Use `node --trace-deprecation ...` to show where the warning was created)
+sast-gosec	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:46:09.6924838Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+sast-gosec	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:46:09.6954973Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+sast-gosec	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:46:09.6986604Z /home/runner/go/pkg/mod
+sast-gosec	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:46:09.7001515Z /home/runner/.cache/go-build
+sast-gosec	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:46:09.7151184Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/short-url/short-url --files-from manifest.txt --use-compress-program zstdmt
+sast-gosec	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:46:12.4283512Z Failed to save: Unable to reserve cache with key setup-go-Linux-x64-ubuntu26-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b, another job may be creating this cache.
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-01T04:46:12.4606156Z Post job cleanup.
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5247316Z [command]/usr/bin/git version
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5281858Z git version 2.56.1
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5303031Z Temporarily overriding HOME='/home/runner/work/_temp/52410554-e55f-4f9b-b6ef-7f71c50861b1' before making global git config changes
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5304019Z Adding repository directory to the temporary git global config as a safe directory
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5308034Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5333339Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5355802Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5548197Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5564497Z http.https://github.com/.extraheader
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5579236Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5608089Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5790038Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sast-gosec	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:46:12.5813860Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sast-gosec	Complete job	﻿2026-12-01T04:46:12.6113030Z Cleaning up orphan processes
+sast-gosec	Complete job	2026-12-01T04:46:12.6333937Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+secrets-gitleaks	Set up job	﻿2026-12-01T04:44:35.7909310Z Current runner version: '2.338.2'
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7930861Z ##[group]Runner Image Provisioner
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7931787Z Hosted Compute Agent
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7932240Z Version: 20261111.635
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7932698Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7933155Z Build Date: 2026-11-11T01:49:01Z
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7933590Z Worker ID: {5ad8340d-de4e-4231-8af9-1e85ccafcdbb}
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7934066Z Region: southcentralus
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7934424Z Cloud: Azure
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7934788Z ##[endgroup]
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7936006Z ##[group]Operating System
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7936400Z Ubuntu
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7936766Z 26.04.1
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7937137Z LTS
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7937505Z ##[endgroup]
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7937902Z ##[group]Runner Image
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7938296Z Image: ubuntu-26.04
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7938683Z Version: 20261122.9.1
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7939327Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7940500Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7941072Z ##[endgroup]
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7942096Z ##[group]GITHUB_TOKEN Permissions
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7943559Z Contents: read
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7943965Z Metadata: read
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7944332Z PullRequests: read
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7944704Z ##[endgroup]
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7946338Z Secret source: Actions
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7946974Z Cache mode: write
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.7947514Z Prepare workflow directory
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.8229032Z Prepare all required actions
+secrets-gitleaks	Set up job	2026-12-01T04:44:35.8284441Z Getting action download info
+secrets-gitleaks	Set up job	2026-12-01T04:44:36.1263183Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+secrets-gitleaks	Set up job	2026-12-01T04:44:36.2682916Z Complete job name: secrets-gitleaks
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-01T04:44:36.3334726Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3335342Z with:
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3335601Z   fetch-depth: 0
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3335879Z   repository: 444112029012/short-url
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3337997Z   token: ***
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3338253Z   ssh-strict: true
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3338510Z   ssh-user: git
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3338770Z   persist-credentials: true
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3339058Z   clean: true
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3339326Z   sparse-checkout-cone-mode: true
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3339640Z   fetch-tags: false
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3339913Z   show-progress: true
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3340195Z   lfs: false
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3340449Z   submodules: false
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3340735Z   set-safe-directory: true
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3341051Z   allow-unsafe-pr-checkout: false
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.3341435Z ##[endgroup]
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5326584Z Syncing repository: 444112029012/short-url
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5328799Z ##[group]Getting Git version info
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5329662Z Working directory is '/home/runner/work/short-url/short-url'
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5330749Z [command]/usr/bin/git version
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5331212Z git version 2.56.1
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5336003Z ##[endgroup]
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5342889Z Temporarily overriding HOME='/home/runner/work/_temp/f0396e1b-6881-46ed-8459-e6d671be1d30' before making global git config changes
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5344199Z Adding repository directory to the temporary git global config as a safe directory
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5347795Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5413238Z Deleting the contents of '/home/runner/work/short-url/short-url'
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5417211Z ##[group]Initializing the repository
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5421685Z [command]/usr/bin/git init /home/runner/work/short-url/short-url
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5509470Z hint: Using 'master' as the name for the initial branch. This default branch name
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5510758Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5512165Z hint: to use in all of your new repositories, which will suppress this warning,
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5512853Z hint: call:
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5513224Z hint:
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5513721Z hint: 	git config --global init.defaultBranch <name>
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5514294Z hint:
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5514823Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5515726Z hint: 'development'. The just-created branch can be renamed via this command:
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5516429Z hint:
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5516802Z hint: 	git branch -m <name>
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5517225Z hint:
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5517814Z hint: Disable this message with "git config set advice.defaultBranchName false"
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5524985Z Initialized empty Git repository in /home/runner/work/short-url/short-url/.git/
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5536647Z [command]/usr/bin/git remote add origin https://github.com/444112029012/short-url
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5600740Z ##[endgroup]
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5601789Z ##[group]Disabling automatic garbage collection
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5609878Z [command]/usr/bin/git config --local gc.auto 0
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5682875Z ##[endgroup]
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5683477Z ##[group]Setting up auth
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5712831Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5736589Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.6146018Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.6181570Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.6434581Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.6472688Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.6737320Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.6778740Z ##[endgroup]
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.6779375Z ##[group]Fetching the repository
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.6786731Z [command]/usr/bin/git -c protocol.version=2 fetch --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/* +01855fb2d5190a15b0a7f504e958bc6a383a76e0:refs/remotes/pull/38/merge
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2800380Z From https://github.com/444112029012/short-url
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2802040Z  * [new branch]      chore/ENG-020-dependency-review-fail-closed -> origin/chore/ENG-020-dependency-review-fail-closed
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2803441Z  * [new branch]      ci/CR-005-gosec-v2.30.0                  -> origin/ci/CR-005-gosec-v2.30.0
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2804562Z  * [new branch]      ci/CR-006-go-1.27.3                      -> origin/ci/CR-006-go-1.27.3
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2805580Z  * [new branch]      ci/CR-007-go-1.27.4                      -> origin/ci/CR-007-go-1.27.4
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2806911Z  * [new branch]      ci/dependency-review-fail-closed         -> origin/ci/dependency-review-fail-closed
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2808553Z  * [new branch]      cursor/g3r1-landing-evidence-0021        -> origin/cursor/g3r1-landing-evidence-0021
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2810245Z  * [new branch]      docs/ENG-011-g4-batch2-security-reviews  -> origin/docs/ENG-011-g4-batch2-security-reviews
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2812803Z  * [new branch]      docs/ENG-011-security-08-v015-readme-v022 -> origin/docs/ENG-011-security-08-v015-readme-v022
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2814386Z  * [new branch]      docs/ENG-020-g3r1-landing-evidence       -> origin/docs/ENG-020-g3r1-landing-evidence
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2815606Z  * [new branch]      docs/ENG-020-g4-cr001-docs-sync          -> origin/docs/ENG-020-g4-cr001-docs-sync
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2817328Z  * [new branch]      docs/ENG-021-readme                      -> origin/docs/ENG-021-readme
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2818551Z  * [new branch]      docs/ENG-021-readme-followup             -> origin/docs/ENG-021-readme-followup
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2819876Z  * [new branch]      docs/G4-DR-G4-01-design-followups        -> origin/docs/G4-DR-G4-01-design-followups
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2821240Z  * [new branch]      docs/G4-DR-G4-01-openapi-and-index       -> origin/docs/G4-DR-G4-01-openapi-and-index
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2822634Z  * [new branch]      docs/cr-005-followups                    -> origin/docs/cr-005-followups
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2823742Z  * [new branch]      docs/cr-006-closeout                     -> origin/docs/cr-006-closeout
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2824932Z  * [new branch]      docs/cr-006-followups                    -> origin/docs/cr-006-followups
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2826210Z  * [new branch]      docs/g3-rulesets-snapshot-2026-10-07     -> origin/docs/g3-rulesets-snapshot-2026-10-07
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2827161Z  * [new branch]      docs/g4-cr001-ci-v02-gates-v03           -> origin/docs/g4-cr001-ci-v02-gates-v03
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2827915Z  * [new branch]      docs/g4-followups                        -> origin/docs/g4-followups
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2828687Z  * [new branch]      docs/g4-overall-evidence                 -> origin/docs/g4-overall-evidence
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2829515Z  * [new branch]      docs/pr33-followups                      -> origin/docs/pr33-followups
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2830308Z  * [new branch]      docs/readme-bilingual-d25                -> origin/docs/readme-bilingual-d25
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2831238Z  * [new branch]      feat/ENG-007-core-create-redirect-stats  -> origin/feat/ENG-007-core-create-redirect-stats
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2832453Z  * [new branch]      feat/ENG-007-create-body-limit-32768     -> origin/feat/ENG-007-create-body-limit-32768
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2833785Z  * [new branch]      feat/ENG-011-rate-limit-guard            -> origin/feat/ENG-011-rate-limit-guard
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2835206Z  * [new branch]      feat/ENG-012-observability-hooks         -> origin/feat/ENG-012-observability-hooks
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2836709Z  * [new branch]      feat/ENG-016-security-response-headers   -> origin/feat/ENG-016-security-response-headers
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2838418Z  * [new branch]      fix/ENG-020-chi-v5.4.0                   -> origin/fix/ENG-020-chi-v5.4.0
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2839919Z  * [new branch]      fix/ENG-020-cr-002-go-1272-gosec-pin     -> origin/fix/ENG-020-cr-002-go-1272-gosec-pin
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2841291Z  * [new branch]      fix/ENG-020-pin-go-1-27-1                -> origin/fix/ENG-020-pin-go-1-27-1
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2842779Z  * [new branch]      fix/ENG-022-ci-hardening-scr032          -> origin/fix/ENG-022-ci-hardening-scr032
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2843944Z  * [new branch]      main                                     -> origin/main
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2845090Z  * [new branch]      test/ENG-007-create-collision-tests      -> origin/test/ENG-007-create-collision-tests
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2846372Z  * [new branch]      test/ENG-011-rate-limit-e2e              -> origin/test/ENG-011-rate-limit-e2e
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2847384Z  * [new branch]      test/ENG-013-openapi-contract-tests      -> origin/test/ENG-013-openapi-contract-tests
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2848365Z  * [new branch]      test/ENG-016-security-headers-e2e        -> origin/test/ENG-016-security-headers-e2e
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2849290Z  * [new branch]      test/ENG-019-api-integration             -> origin/test/ENG-019-api-integration
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2850159Z  * [new branch]      test/ENG-020-405-allow-header            -> origin/test/ENG-020-405-allow-header
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2850917Z  * [new ref]         01855fb2d5190a15b0a7f504e958bc6a383a76e0 -> pull/38/merge
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2852978Z ##[endgroup]
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2853678Z ##[group]Determining the checkout info
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2854469Z ##[endgroup]
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2854884Z [command]/usr/bin/git sparse-checkout disable
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2872377Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2904866Z ##[group]Checking out the ref
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.2909525Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/38/merge
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3279283Z Note: switching to 'refs/remotes/pull/38/merge'.
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3280081Z 
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3280532Z You are in 'detached HEAD' state. You can look around, make experimental
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3281723Z changes and commit them, and you can discard any commits you make in this
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3282698Z state without impacting any branches by switching back to a branch.
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3283272Z 
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3283654Z If you want to create a new branch to retain commits you create, you may
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3284595Z do so (now or later) by using -c with the switch command. Example:
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3285299Z 
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3285506Z   git switch -c <new-branch-name>
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3285877Z 
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3286060Z Or undo this operation with:
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3286380Z 
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3286558Z   git switch -
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3286796Z 
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3287257Z Turn off this advice by setting config variable advice.detachedHead to false
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3287948Z 
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3288682Z HEAD is now at 01855fb Merge 9703390518f25e162a9d2a7d17bd62d5b0bea120 into 00fedc2d131b58e23961df6f410776fc39dd280f
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3293372Z ##[endgroup]
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3340793Z [command]/usr/bin/git log -1 --format=%H
+secrets-gitleaks	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.3368934Z 01855fb2d5190a15b0a7f504e958bc6a383a76e0
+secrets-gitleaks	Install gitleaks	﻿2026-12-01T04:44:37.3579623Z ##[group]Run set -euo pipefail
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3580204Z ^[[36;1mset -euo pipefail^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3580531Z ^[[36;1mVER=8.21.2^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3580886Z ^[[36;1mTGZ="gitleaks_${VER}_linux_x64.tar.gz"^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3581728Z ^[[36;1mBASE="https://github.com/gitleaks/gitleaks/releases/download/v${VER}"^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3582563Z ^[[36;1m# SCR-021：釘官方 checksums 檔中 linux_x64 的 sha256，並與同 release 的 checksums 檔交叉比對^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3583398Z ^[[36;1mEXPECTED_SHA256=5bc41815076e6ed6ef8fbecc9d9b75bcae31f39029ceb55da08086315316e3ba^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3584034Z ^[[36;1mcd "$(mktemp -d)"^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3584392Z ^[[36;1mcurl -fsSL -o "${TGZ}" "${BASE}/${TGZ}"^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3584955Z ^[[36;1mcurl -fsSL -o checksums.txt "${BASE}/gitleaks_${VER}_checksums.txt"^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3585614Z ^[[36;1mofficial="$(awk -v f="${TGZ}" '$2==f {print $1}' checksums.txt)"^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3586451Z ^[[36;1mif [ "${official}" != "${EXPECTED_SHA256}" ]; then echo "::error::checksums.txt 與釘選值不符：${official}"; exit 1; fi^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3587267Z ^[[36;1mecho "${EXPECTED_SHA256}  ${TGZ}" | sha256sum -c -^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3587760Z ^[[36;1mtar -xzf "${TGZ}" -C /usr/local/bin gitleaks^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3588169Z ^[[36;1mgitleaks version^[[0m
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3620985Z shell: /usr/bin/bash -e {0}
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.3621670Z ##[endgroup]
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.7810400Z gitleaks_8.21.2_linux_x64.tar.gz: OK
+secrets-gitleaks	Install gitleaks	2026-12-01T04:44:37.8113506Z 8.21.2
+secrets-gitleaks	Run gitleaks	﻿2026-12-01T04:44:37.8191287Z ##[group]Run gitleaks detect --source . --verbose --exit-code 1
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:37.8193159Z ^[[36;1mgitleaks detect --source . --verbose --exit-code 1^[[0m
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:37.8223926Z shell: /usr/bin/bash -e {0}
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:37.8224807Z ##[endgroup]
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:37.8383131Z 
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:37.8384654Z     ○
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:37.8385544Z     │╲
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:37.8386231Z     │ ○
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:37.8386915Z     ○ ░
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:37.8387578Z     ░    gitleaks
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:37.8387991Z 
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:38.6408460Z ^[[90m4:44AM^[[0m ^[[32mINF^[[0m 87 commits scanned.
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:38.6410220Z ^[[90m4:44AM^[[0m ^[[32mINF^[[0m scan completed in 788ms
+secrets-gitleaks	Run gitleaks	2026-12-01T04:44:38.6411771Z ^[[90m4:44AM^[[0m ^[[32mINF^[[0m no leaks found
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-01T04:44:38.6618900Z Post job cleanup.
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.7281193Z [command]/usr/bin/git version
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.7322428Z git version 2.56.1
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.7354639Z Temporarily overriding HOME='/home/runner/work/_temp/35f703be-110e-4493-ae56-8205663a0c62' before making global git config changes
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.7356755Z Adding repository directory to the temporary git global config as a safe directory
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.7360353Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.7406137Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.7449278Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.7788959Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.7820152Z http.https://github.com/.extraheader
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.7831978Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.7921058Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.8189199Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+secrets-gitleaks	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:38.8223240Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+secrets-gitleaks	Complete job	﻿2026-12-01T04:44:38.8647898Z Cleaning up orphan processes
+secrets-gitleaks	Complete job	2026-12-01T04:44:38.9046684Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+unit-test	Set up job	﻿2026-12-01T04:44:35.6471039Z Current runner version: '2.338.2'
+unit-test	Set up job	2026-12-01T04:44:35.6500966Z ##[group]Runner Image Provisioner
+unit-test	Set up job	2026-12-01T04:44:35.6502038Z Hosted Compute Agent
+unit-test	Set up job	2026-12-01T04:44:35.6502773Z Version: 20261111.635
+unit-test	Set up job	2026-12-01T04:44:35.6503530Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+unit-test	Set up job	2026-12-01T04:44:35.6504588Z Build Date: 2026-11-11T01:49:01Z
+unit-test	Set up job	2026-12-01T04:44:35.6505623Z Worker ID: {86a72539-a604-411d-b949-21c1ca09e2f5}
+unit-test	Set up job	2026-12-01T04:44:35.6506571Z Region: eastus2
+unit-test	Set up job	2026-12-01T04:44:35.6507250Z Cloud: Azure
+unit-test	Set up job	2026-12-01T04:44:35.6507924Z ##[endgroup]
+unit-test	Set up job	2026-12-01T04:44:35.6509799Z ##[group]Operating System
+unit-test	Set up job	2026-12-01T04:44:35.6510582Z Ubuntu
+unit-test	Set up job	2026-12-01T04:44:35.6511266Z 26.04.1
+unit-test	Set up job	2026-12-01T04:44:35.6511894Z LTS
+unit-test	Set up job	2026-12-01T04:44:35.6512513Z ##[endgroup]
+unit-test	Set up job	2026-12-01T04:44:35.6513264Z ##[group]Runner Image
+unit-test	Set up job	2026-12-01T04:44:35.6514012Z Image: ubuntu-26.04
+unit-test	Set up job	2026-12-01T04:44:35.6514677Z Version: 20261122.9.1
+unit-test	Set up job	2026-12-01T04:44:35.6516222Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+unit-test	Set up job	2026-12-01T04:44:35.6518496Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+unit-test	Set up job	2026-12-01T04:44:35.6519724Z ##[endgroup]
+unit-test	Set up job	2026-12-01T04:44:35.6521327Z ##[group]GITHUB_TOKEN Permissions
+unit-test	Set up job	2026-12-01T04:44:35.6523642Z Contents: read
+unit-test	Set up job	2026-12-01T04:44:35.6524528Z Metadata: read
+unit-test	Set up job	2026-12-01T04:44:35.6525221Z PullRequests: read
+unit-test	Set up job	2026-12-01T04:44:35.6526093Z ##[endgroup]
+unit-test	Set up job	2026-12-01T04:44:35.6529018Z Secret source: Actions
+unit-test	Set up job	2026-12-01T04:44:35.6530195Z Cache mode: write
+unit-test	Set up job	2026-12-01T04:44:35.6531289Z Prepare workflow directory
+unit-test	Set up job	2026-12-01T04:44:35.6964235Z Prepare all required actions
+unit-test	Set up job	2026-12-01T04:44:35.7043456Z Getting action download info
+unit-test	Set up job	2026-12-01T04:44:36.0048525Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+unit-test	Set up job	2026-12-01T04:44:36.0779770Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+unit-test	Set up job	2026-12-01T04:44:36.2634225Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+unit-test	Set up job	2026-12-01T04:44:36.4400898Z Complete job name: unit-test
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-01T04:44:36.5116032Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5116982Z with:
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5117378Z   repository: 444112029012/short-url
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5120942Z   token: ***
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5121337Z   ssh-strict: true
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5121728Z   ssh-user: git
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5122118Z   persist-credentials: true
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5122538Z   clean: true
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5122926Z   sparse-checkout-cone-mode: true
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5123384Z   fetch-depth: 1
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5123757Z   fetch-tags: false
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5124163Z   show-progress: true
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5124554Z   lfs: false
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5124928Z   submodules: false
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5125457Z   set-safe-directory: true
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5125921Z   allow-unsafe-pr-checkout: false
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5126545Z env:
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5126900Z   GOTOOLCHAIN: local
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.5127283Z ##[endgroup]
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.9520305Z Syncing repository: 444112029012/short-url
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.9522378Z ##[group]Getting Git version info
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.9523275Z Working directory is '/home/runner/work/short-url/short-url'
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:36.9524592Z [command]/usr/bin/git version
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0066679Z git version 2.56.1
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0082567Z ##[endgroup]
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0096167Z Temporarily overriding HOME='/home/runner/work/_temp/0fd6126b-9509-48b0-a04e-0365899234b7' before making global git config changes
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0099468Z Adding repository directory to the temporary git global config as a safe directory
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0102385Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0389311Z Deleting the contents of '/home/runner/work/short-url/short-url'
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0393903Z ##[group]Initializing the repository
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0396512Z [command]/usr/bin/git init /home/runner/work/short-url/short-url
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0507173Z hint: Using 'master' as the name for the initial branch. This default branch name
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0509986Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0512331Z hint: to use in all of your new repositories, which will suppress this warning,
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0514454Z hint: call:
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0516049Z hint:
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0517809Z hint: 	git config --global init.defaultBranch <name>
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0519744Z hint:
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0521759Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0524316Z hint: 'development'. The just-created branch can be renamed via this command:
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0526809Z hint:
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0528370Z hint: 	git branch -m <name>
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0530047Z hint:
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0531891Z hint: Disable this message with "git config set advice.defaultBranchName false"
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0534776Z Initialized empty Git repository in /home/runner/work/short-url/short-url/.git/
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0540571Z [command]/usr/bin/git remote add origin https://github.com/444112029012/short-url
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0614837Z ##[endgroup]
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0617566Z ##[group]Disabling automatic garbage collection
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0619328Z [command]/usr/bin/git config --local gc.auto 0
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0649768Z ##[endgroup]
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0652614Z ##[group]Setting up auth
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0656291Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.0691832Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.1114711Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.1145082Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.1372874Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.1401292Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.1627498Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.1661762Z ##[endgroup]
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.1663297Z ##[group]Fetching the repository
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.1669926Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +01855fb2d5190a15b0a7f504e958bc6a383a76e0:refs/remotes/pull/38/merge
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.4615882Z From https://github.com/444112029012/short-url
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.4618123Z  * [new ref]         01855fb2d5190a15b0a7f504e958bc6a383a76e0 -> pull/38/merge
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.4623915Z ##[endgroup]
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.4625720Z ##[group]Determining the checkout info
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.4627395Z ##[endgroup]
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.4628718Z [command]/usr/bin/git sparse-checkout disable
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.4680503Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.4706206Z ##[group]Checking out the ref
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.4708279Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/38/merge
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5073185Z Note: switching to 'refs/remotes/pull/38/merge'.
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5074216Z 
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5074946Z You are in 'detached HEAD' state. You can look around, make experimental
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5076857Z changes and commit them, and you can discard any commits you make in this
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5078915Z state without impacting any branches by switching back to a branch.
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5079997Z 
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5080886Z If you want to create a new branch to retain commits you create, you may
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5083003Z do so (now or later) by using -c with the switch command. Example:
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5084265Z 
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5084794Z   git switch -c <new-branch-name>
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5085828Z 
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5086335Z Or undo this operation with:
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5087185Z 
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5087631Z   git switch -
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5088248Z 
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5089298Z Turn off this advice by setting config variable advice.detachedHead to false
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5090875Z 
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5092465Z HEAD is now at 01855fb Merge 9703390518f25e162a9d2a7d17bd62d5b0bea120 into 00fedc2d131b58e23961df6f410776fc39dd280f
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5097463Z ##[endgroup]
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5130761Z [command]/usr/bin/git log -1 --format=%H
+unit-test	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:44:37.5151743Z 01855fb2d5190a15b0a7f504e958bc6a383a76e0
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	﻿2026-12-01T04:44:37.5520280Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.5521581Z with:
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.5522268Z   go-version: 1.27.4
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.5523040Z   check-latest: false
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.5523796Z   cache: true
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.5532150Z   token: ***
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.5532852Z env:
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.5533539Z   GOTOOLCHAIN: local
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.5534302Z ##[endgroup]
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.6623016Z Setup go version spec 1.27.4
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.6639662Z Found in cache @ /opt/hostedtoolcache/go/1.27.4/x64
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.6642536Z (node:2189) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.6645304Z (Use `node --trace-deprecation ...` to show where the warning was created)
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.6647682Z Added go to the path
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.6648958Z Successfully set up Go version 1.27.4
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.7320453Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.7359233Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.7426939Z /home/runner/.cache/go-build
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.7466012Z /home/runner/go/pkg/mod
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.8298809Z Cache is not found
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.8317691Z go version go1.27.4 linux/amd64
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.8318348Z 
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.8319345Z ##[group]go env
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9905908Z AR='ar'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9907215Z CC='gcc'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9908183Z CGO_CFLAGS='-O2 -g'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9909437Z CGO_CPPFLAGS=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9910708Z CGO_CXXFLAGS='-O2 -g'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9912044Z CGO_ENABLED='1'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9913283Z CGO_FFLAGS='-O2 -g'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9914547Z CGO_LDFLAGS='-O2 -g'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9915929Z CXX='g++'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9917037Z GCCGO='gccgo'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9918197Z GO111MODULE=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9919374Z GOAMD64='v1'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9920572Z GOARCH='amd64'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9921780Z GOAUTH='netrc'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9923067Z GOBIN='/home/runner/go/bin'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9924632Z GOCACHE='/home/runner/.cache/go-build'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9926717Z GOCACHEPROG=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9928061Z GODEBUG=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9929384Z GOENV='/home/runner/.config/go/env'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9931014Z GOEXE=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9932221Z GOEXPERIMENT=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9933510Z GOFIPS140='off'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9934761Z GOFLAGS=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9938677Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build937760647=/tmp/go-build -gno-record-gcc-switches'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9942736Z GOHOSTARCH='amd64'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9944323Z GOHOSTOS='linux'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9945812Z GOINSECURE=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9947489Z GOMOD='/home/runner/work/short-url/short-url/go.mod'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9949535Z GOMODCACHE='/home/runner/go/pkg/mod'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9951206Z GONOPROXY=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9952516Z GONOSUMDB=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9954083Z GOOS='linux'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9955561Z GOPACKAGESDRIVER=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9956971Z GOPATH='/home/runner/go'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9958455Z GOPRIVATE=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9959945Z GOPROXY='https://proxy.golang.org,direct'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9962001Z GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9963750Z GOSUMDB='sum.golang.org'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9965157Z GOTELEMETRY='local'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9966877Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9968736Z GOTMPDIR=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9970071Z GOTOOLCHAIN='local'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9971963Z GOTOOLDIR='/opt/hostedtoolcache/go/1.27.4/x64/pkg/tool/linux_amd64'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9974050Z GOVCS=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9975243Z GOVERSION='go1.27.4'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9976681Z GOWORK=''
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9977910Z PKG_CONFIG='pkg-config'
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9978748Z 
+unit-test	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:44:37.9980247Z ##[endgroup]
+unit-test	Assert Go toolchain is go1.27.4 (SCR-053)	﻿2026-12-01T04:44:38.0107326Z ##[group]Run set -euo pipefail
+unit-test	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:38.0108346Z ^[[36;1mset -euo pipefail^[[0m
+unit-test	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:38.0109228Z ^[[36;1mgot="$(go env GOVERSION)"^[[0m
+unit-test	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:38.0110182Z ^[[36;1mecho "go env GOVERSION=${got}"^[[0m
+unit-test	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:38.0111581Z ^[[36;1mif [ "${got}" != "go1.27.4" ]; then echo "::error::expected go1.27.4, got ${got}"; exit 1; fi^[[0m
+unit-test	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:38.0149067Z shell: /usr/bin/bash -e {0}
+unit-test	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:38.0149922Z env:
+unit-test	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:38.0150603Z   GOTOOLCHAIN: local
+unit-test	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:38.0151361Z ##[endgroup]
+unit-test	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T04:44:38.0266767Z go env GOVERSION=go1.27.4
+unit-test	go vet	﻿2026-12-01T04:44:38.0379925Z ##[group]Run go vet ./...
+unit-test	go vet	2026-12-01T04:44:38.0380792Z ^[[36;1mgo vet ./...^[[0m
+unit-test	go vet	2026-12-01T04:44:38.0411703Z shell: /usr/bin/bash -e {0}
+unit-test	go vet	2026-12-01T04:44:38.0412530Z env:
+unit-test	go vet	2026-12-01T04:44:38.0413202Z   GOTOOLCHAIN: local
+unit-test	go vet	2026-12-01T04:44:38.0413942Z ##[endgroup]
+unit-test	go vet	2026-12-01T04:44:38.3225594Z go: downloading modernc.org/sqlite v1.39.1
+unit-test	go vet	2026-12-01T04:44:38.4014918Z go: downloading github.com/go-chi/chi/v5 v5.4.0
+unit-test	go vet	2026-12-01T04:44:40.1625735Z go: downloading modernc.org/libc v1.66.10
+unit-test	go vet	2026-12-01T04:44:40.1632234Z go: downloading golang.org/x/sys v0.44.0
+unit-test	go vet	2026-12-01T04:44:41.1602867Z go: downloading modernc.org/mathutil v1.7.1
+unit-test	go vet	2026-12-01T04:44:41.1603871Z go: downloading golang.org/x/exp v0.0.0-20250620022241-b7579e27df2b
+unit-test	go vet	2026-12-01T04:44:41.1604761Z go: downloading github.com/dustin/go-humanize v1.0.1
+unit-test	go vet	2026-12-01T04:44:41.1606949Z go: downloading github.com/google/uuid v1.6.0
+unit-test	go vet	2026-12-01T04:44:41.1821281Z go: downloading modernc.org/memory v1.11.0
+unit-test	go vet	2026-12-01T04:44:41.1896901Z go: downloading github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec
+unit-test	go test (-race, JSON)	﻿2026-12-01T04:45:04.4362802Z ##[group]Run set -euo pipefail
+unit-test	go test (-race, JSON)	2026-12-01T04:45:04.4363111Z ^[[36;1mset -euo pipefail^[[0m
+unit-test	go test (-race, JSON)	2026-12-01T04:45:04.4363394Z ^[[36;1mgo test -race -json ./... | tee go-test.json > /dev/null^[[0m
+unit-test	go test (-race, JSON)	2026-12-01T04:45:04.4392627Z shell: /usr/bin/bash -e {0}
+unit-test	go test (-race, JSON)	2026-12-01T04:45:04.4392859Z env:
+unit-test	go test (-race, JSON)	2026-12-01T04:45:04.4393043Z   GOTOOLCHAIN: local
+unit-test	go test (-race, JSON)	2026-12-01T04:45:04.4393245Z   CGO_ENABLED: 1
+unit-test	go test (-race, JSON)	2026-12-01T04:45:04.4393462Z ##[endgroup]
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	﻿2026-12-01T04:45:41.0748783Z ##[group]Run set -euo pipefail
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.0749087Z ^[[36;1mset -euo pipefail^[[0m
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.0749536Z ^[[36;1mgo test -race -count=1 -v -run '^TestENG011_PerSourceIsolationByPeerAddress$' ./internal/integration/ | tee eng011.log^[[0m
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.0750143Z ^[[36;1mif ! grep -q -- '--- PASS: TestENG011_PerSourceIsolationByPeerAddress' eng011.log; then^[[0m
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.0750613Z ^[[36;1m  echo "::error::TestENG011_PerSourceIsolationByPeerAddress 未執行或被 SKIP"; exit 1^[[0m
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.0750956Z ^[[36;1mfi^[[0m
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.0779257Z shell: /usr/bin/bash -e {0}
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.0779488Z env:
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.0779662Z   GOTOOLCHAIN: local
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.0779854Z   CGO_ENABLED: 1
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.0780028Z ##[endgroup]
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.6051451Z === RUN   TestENG011_PerSourceIsolationByPeerAddress
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.8612099Z --- PASS: TestENG011_PerSourceIsolationByPeerAddress (0.26s)
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:41.8626770Z PASS
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T04:45:42.8643767Z ok  	github.com/444112029012/short-url/internal/integration	1.270s
+unit-test	Upload test results	﻿2026-12-01T04:45:42.8856198Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+unit-test	Upload test results	2026-12-01T04:45:42.8856548Z with:
+unit-test	Upload test results	2026-12-01T04:45:42.8856728Z   name: go-test-json
+unit-test	Upload test results	2026-12-01T04:45:42.8856920Z   path: go-test.json
+unit-test	Upload test results	2026-12-01T04:45:42.8857095Z   retention-days: 14
+unit-test	Upload test results	2026-12-01T04:45:42.8857278Z   if-no-files-found: warn
+unit-test	Upload test results	2026-12-01T04:45:42.8857478Z   compression-level: 6
+unit-test	Upload test results	2026-12-01T04:45:42.8857674Z   overwrite: false
+unit-test	Upload test results	2026-12-01T04:45:42.8857859Z   include-hidden-files: false
+unit-test	Upload test results	2026-12-01T04:45:42.8858059Z env:
+unit-test	Upload test results	2026-12-01T04:45:42.8858218Z   GOTOOLCHAIN: local
+unit-test	Upload test results	2026-12-01T04:45:42.8858394Z ##[endgroup]
+unit-test	Upload test results	2026-12-01T04:45:43.0195476Z (node:9160) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+unit-test	Upload test results	2026-12-01T04:45:43.0196196Z (Use `node --trace-deprecation ...` to show where the warning was created)
+unit-test	Upload test results	2026-12-01T04:45:43.0231570Z With the provided path, there will be 1 file uploaded
+unit-test	Upload test results	2026-12-01T04:45:43.0250635Z Artifact name is valid!
+unit-test	Upload test results	2026-12-01T04:45:43.0252739Z Root directory input is valid!
+unit-test	Upload test results	2026-12-01T04:45:43.2507732Z Beginning upload of artifact content to blob storage
+unit-test	Upload test results	2026-12-01T04:45:43.2743044Z (node:9160) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+unit-test	Upload test results	2026-12-01T04:45:43.3263876Z Uploaded bytes 16011
+unit-test	Upload test results	2026-12-01T04:45:43.3393498Z Finished uploading artifact content to blob storage!
+unit-test	Upload test results	2026-12-01T04:45:43.3394423Z SHA256 digest of uploaded artifact zip is 6bf9db2baf01d6a367b248276af4b8e1e7c2d33f45bc43afcaf8f2346be096ff
+unit-test	Upload test results	2026-12-01T04:45:43.3396902Z Finalizing artifact upload
+unit-test	Upload test results	2026-12-01T04:45:43.6506733Z Artifact go-test-json.zip successfully finalized. Artifact ID 15453352784
+unit-test	Upload test results	2026-12-01T04:45:43.6507764Z Artifact go-test-json has been successfully uploaded! Final size is 16011 bytes. Artifact ID is 15453352784
+unit-test	Upload test results	2026-12-01T04:45:43.6508799Z Artifact download URL: https://github.com/444112029012/short-url/actions/runs/46577913581/artifacts/15453352784
+unit-test	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	﻿2026-12-01T04:45:43.6677904Z Post job cleanup.
+unit-test	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:43.7644359Z (node:9173) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+unit-test	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:43.7645020Z (Use `node --trace-deprecation ...` to show where the warning was created)
+unit-test	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:43.7708199Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+unit-test	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:43.7748839Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+unit-test	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:43.7782362Z /home/runner/go/pkg/mod
+unit-test	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:43.7802170Z /home/runner/.cache/go-build
+unit-test	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:43.7995885Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/short-url/short-url --files-from manifest.txt --use-compress-program zstdmt
+unit-test	Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-12-01T04:45:45.2273452Z Failed to save: Unable to reserve cache with key setup-go-Linux-x64-ubuntu26-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b, another job may be creating this cache.
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-01T04:45:45.2558239Z Post job cleanup.
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.3263373Z [command]/usr/bin/git version
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.3309865Z git version 2.56.1
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.3335762Z Temporarily overriding HOME='/home/runner/work/_temp/347232b9-3d7c-4b1a-8308-9ee5fda548b4' before making global git config changes
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.3336749Z Adding repository directory to the temporary git global config as a safe directory
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.3340506Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.3375669Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.3407163Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.3874523Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.3881309Z http.https://github.com/.extraheader
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.3951444Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.3988917Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.4264248Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+unit-test	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-01T04:45:45.4301673Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+unit-test	Complete job	﻿2026-12-01T04:45:45.4732306Z Cleaning up orphan processes
+unit-test	Complete job	2026-12-01T04:45:45.5168494Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

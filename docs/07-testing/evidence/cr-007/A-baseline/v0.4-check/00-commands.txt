@@ -1,0 +1,69 @@
+# CR-007 v0.4 品保核對指令輸出（2026-12-01，Asia/Taipei UTC+8；唯讀，未 commit／push／留言）
+產生時間：2026-12-01 10:29:36 (UTC+8)
+
+$ sha256sum cr-007/CR-007-ci-go-1.27.4-v0.{2,3,4}.md cr-007/SHA256SUMS
+487eaebd655020a3daa2e6a0062642f2aa7b69239f264dfdd43c42c766a37121  cr-007/CR-007-ci-go-1.27.4-v0.2.md
+88a5e7c44dda1edad8d69a6d660f56f509759b52e7bf6537940c7dde821c27e1  cr-007/CR-007-ci-go-1.27.4-v0.3.md
+d4f390e9574bba6cbac3dcf6de44ff254ae45f38a92890d891461e1fa47b9ec6  cr-007/CR-007-ci-go-1.27.4-v0.4.md
+d4c7813a7c92e184d2f3cafc46379e79ce9a9edab9c43d4c8735d20dc37622ff  cr-007/SHA256SUMS
+
+$ (cd cr-007 && sha256sum -c SHA256SUMS)  # 摘要
+exit=0
+OK 列數=73；非 OK 列數=0
+SHA256SUMS 總列數=89；# 註解列=16；校驗列=73
+
+$ sed -n 21p cr-007-qa/品保部.md
+- 本評估只適用於上述版本；CR-007 或附件 sha256 改變時須重新確認。
+
+$ git ls-remote origin refs/heads/main
+00fedc2d131b58e23961df6f410776fc39dd280f	refs/heads/main
+$ git rev-list --count 00fedc2d..origin/main
+0
+$ git show origin/main:go.sum | sha256sum
+3965f876d7567bea9d64c956300bdfc6f6a81d54916aafaffe2f7999d5ca8b20  -
+$ python3 sha256(sha256(go.sum) raw digest)
+fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b
+$ git merge-base origin/main <PR#37 head>
+80bac18a9ce721cc6303194bbbd0e7a3b90adebe
+00fedc2d131b58e23961df6f410776fc39dd280f
+$ gh pr view 37 --json state,headRefOid,mergeStateStatus,reviewDecision
+{"headRefOid":"80bac18a9ce721cc6303194bbbd0e7a3b90adebe","mergeStateStatus":"BLOCKED","reviewDecision":"REVIEW_REQUIRED","state":"OPEN"}
+$ gh api .../runs/44481880764/artifacts
+go-test-json expired=false expires_at=2026-12-03T07:45:34Z
+（下載後 sha256 e4e53852…3044，與 cr-007-qa/evidence/06-pr37-go-test-json/go-test.json 相同）
+$ gh api .../runs/41777183872/artifacts -q .total_count
+0
+$ gh run view 41777183872 --job 126400144942 --log | grep Summary 四列
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0743045Z   Files  : 57
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0743370Z   Lines  : 7485
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0743716Z   Nosec  : 0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0744008Z   Issues : 0
+$ gh run view 44481880764 --job 135415843027 --log | sha256sum ; grep 計數
+597972a75ac4a1e4bf074108ef96d6d41b809c088306361a74791e6b6dfcb683  -
+Vulnerability # 列數=1；GO-2026-6859 列數=2
+2026-11-19T07:44:40.6778474Z Your code is affected by 1 vulnerability from the Go standard library.
+2026-11-19T07:44:40.8092073Z ##[error]Process completed with exit code 3.
+
+$ (ops-cr007) git log -1 --format="%H %P"; git status --short | wc -l; git diff --numstat 00fedc2d HEAD
+9703390518f25e162a9d2a7d17bd62d5b0bea120 00fedc2d131b58e23961df6f410776fc39dd280f
+0
+28	4	.github/workflows/ci-devsecops.yml
+1	1	README.en.md
+1	1	README.md
+1	1	go.mod
+$ sha256sum patch / proposed.yml / go.mod.proposed；HEAD 內檔案與 format-patch
+c30369b2c6391b6f6075ff4f7a788012b2aab9896ee169ff54749fec258bbe9e  CR-007-ci-go-1.27.4.patch
+7d37e6d8bb7f9959604c2c2a46fd47584677d84a7a21e3a918393bd97c6d1775  ci-devsecops.proposed.yml
+c2041f9125f0af30796df39a61ea37bee7aa0983f42ee4e18b7c588e4f2f8c77  go.mod.proposed
+7d37e6d8bb7f9959604c2c2a46fd47584677d84a7a21e3a918393bd97c6d1775  -
+c2041f9125f0af30796df39a61ea37bee7aa0983f42ee4e18b7c588e4f2f8c77  -
+3965f876d7567bea9d64c956300bdfc6f6a81d54916aafaffe2f7999d5ca8b20  -
+c30369b2c6391b6f6075ff4f7a788012b2aab9896ee169ff54749fec258bbe9e  -
+
+$ ruleset 24629805／24629854 現值（jq -S del(._links,.current_user_can_bypass)）vs 快照 A
+24629805 cmp 位元組相同
+24629854 cmp 位元組相同
+$ git show HEAD:README.md|sha256sum; README.en.md; rev-list --count 00fedc2d..HEAD
+0ee50f61ed4469ef330bdf8cc1e0ee378b07f2b81a852c7a8ff8348f27e6d0a9  -
+e66f2b20c9a0b81325fb59a3a2b5b3d5c2fed091518073b3ec5d3c88a8784e38  -
+1

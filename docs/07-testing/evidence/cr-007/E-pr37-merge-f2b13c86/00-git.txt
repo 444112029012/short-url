@@ -1,0 +1,21 @@
+# PR #37 合併後 git 唯讀查證（2026-12-01 15:39:23 UTC+8）
+$ git ls-remote origin refs/heads/main
+f2b13c863a25ee9fa6fef813fefea51c789c8e86	refs/heads/main
+$ git cat-file -p <merge> | head -5
+tree 9a1ee6cb54eb6586e5667a401eec8059a6c8076e
+parent 90e55d61aea20d0a6eb021872ae8557a6c6b84ae
+parent 158d22f17be9b9ff813c70ebd96800bbd617c343
+author YSW <144210461+444112029012@users.noreply.github.com> 1796110278 +0800
+committer GitHub <noreply@github.com> 1796110278 +0800
+$ git rev-parse <merge>^{tree} 158d22f1^{tree}
+9a1ee6cb54eb6586e5667a401eec8059a6c8076e
+9a1ee6cb54eb6586e5667a401eec8059a6c8076e
+$ git diff --numstat <merge>^1 <merge>
+69	0	internal/httpapi/method_not_allowed_test.go
+$ git diff --quiet <merge> 158d22f1
+no diff
+$ git show <merge>:internal/httpapi/method_not_allowed_test.go | git hash-object --stdin; wc -l
+914b66e335a825947f78ea7b4e86aa23ae162754
+69
+$ go.sum sha256
+3965f876d7567bea9d64c956300bdfc6f6a81d54916aafaffe2f7999d5ca8b20  -

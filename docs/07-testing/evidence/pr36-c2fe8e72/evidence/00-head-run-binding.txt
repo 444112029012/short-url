@@ -1,0 +1,24 @@
+# 取得時間 2026-11-04 12:01:13 (UTC+8)
+## 未登入 git ls-remote
+36b97c2bd4326858aec74c6a59b78ae583d167a2	refs/heads/main
+c2fe8e728dec1f8a5106207abfa9275a71e44a6b	refs/pull/36/head
+ls-remote exit=0
+## 未登入 API /pulls/36
+head.sha=c2fe8e728dec1f8a5106207abfa9275a71e44a6b
+base.sha=36b97c2bd4326858aec74c6a59b78ae583d167a2
+state=open merged=false changed_files=2
+curl exit=0
+## 未登入 API /actions/runs/41769083734
+head_sha=c2fe8e728dec1f8a5106207abfa9275a71e44a6b event=pull_request status=completed conclusion=success attempt=1
+## 未登入 check-runs（head）
+sast-gosec success run=41769083734
+unit-test success run=41769083734
+sca-govulncheck success run=41769083734
+secrets-gitleaks success run=41769083734
+## 未登入 job log
+job 126374284612 logs HTTP 403
+## required contexts（ruleset 24629805，gh 唯讀）
+sca-govulncheck
+sast-gosec
+secrets-gitleaks
+unit-test

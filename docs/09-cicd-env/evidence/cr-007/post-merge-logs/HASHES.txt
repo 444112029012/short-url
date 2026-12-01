@@ -1,0 +1,121 @@
+# sha256 與 git blob 分開記載（維運部，2026-12-01，Asia/Taipei，UTC+8）
+# git blob = git hash-object <file>（Git blob SHA-1，不是 sha256，兩者不要混用）
+# 本檔列出本次新增的取證／評估／金絲雀本機檔與 SHA256SUMS.v0.4 快照。
+# 本 HASHES.txt 自身不列入（避免循環）；其 sha256／git blob 見更新後 SHA256SUMS 與回報。
+
+sha256  d4c7813a7c92e184d2f3cafc46379e79ce9a9edab9c43d4c8735d20dc37622ff  ./SHA256SUMS.v0.4
+gitblob f45f0a2591654fc5f894c9bfbb4093828a56bb3d  ./SHA256SUMS.v0.4
+
+sha256  d294a7193ce415d22a55039be22235841a639fccb2c1d57cb2f9659d176bbd2b  ./canary-local/00-meta.txt
+gitblob 3c2d19e6ec4a86c7160d09695f9b910f2f6876f5  ./canary-local/00-meta.txt
+
+sha256  09a1680ecc95208db357b3fc2e40eb6d634f8de8904ce23aeaab5b35b148faf6  ./canary-local/canary.go.gitblob
+gitblob 7ab847bd35b5805dce2cc9424ad9bf1721e81f72  ./canary-local/canary.go.gitblob
+
+sha256  849683e0495fda6dde0d24a765e5af09a9abbd70b3b4ea0426025c01d3fc1b14  ./canary-local/canary.go.sha256
+gitblob d3b1acc1bca73cb195f75ffae5a40c046774233c  ./canary-local/canary.go.sha256
+
+sha256  e78014d6ad4847abd4924bba648c0d88533f92b7a54f3ba99f32da3ef42bae42  ./canary-local/commit-parents.txt
+gitblob 0f6bf041bd8bc9ab302a57ed980376ec5af9c78c  ./canary-local/commit-parents.txt
+
+sha256  dced97508b120094bff3acbc8e6c53b11a60e9d78637c9fa37dc7a02addb59dc  ./canary-local/commit-sha.txt
+gitblob 690a38fee77d98dfe2d3815520201c851f88d6a1  ./canary-local/commit-sha.txt
+
+sha256  d1a58181fd40ef495afabf5699b77ee4b2877077bf4fe8b732bcfde4c1ea32e0  ./canary-local/commit-show.txt
+gitblob 45ebb605a4b0aa0d1193bc27f366c14c2e5861b2  ./canary-local/commit-show.txt
+
+sha256  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./canary-local/go-build.exit
+gitblob 573541ac9702dd3969c9bc859d2b91ec1f7e6e56  ./canary-local/go-build.exit
+
+sha256  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./canary-local/go-build.txt
+gitblob e69de29bb2d1d6434b8b29ae775ad8c2e48c5391  ./canary-local/go-build.txt
+
+sha256  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./canary-local/go-vet.exit
+gitblob 573541ac9702dd3969c9bc859d2b91ec1f7e6e56  ./canary-local/go-vet.exit
+
+sha256  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./canary-local/go-vet.txt
+gitblob e69de29bb2d1d6434b8b29ae775ad8c2e48c5391  ./canary-local/go-vet.txt
+
+sha256  4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865  ./canary-local/gosec-run.exit
+gitblob d00491fd7e5bb6fa28c517a0bb32b8b506539d4d  ./canary-local/gosec-run.exit
+
+sha256  391e2ff40aad8f40adf9437f5c2cbe5177cac441c96d70c40f5f895ead43d8a7  ./canary-local/gosec-run.txt
+gitblob dd74213d59ce90209d7ad302f4cfd34bd9a1ff38  ./canary-local/gosec-run.txt
+
+sha256  16b5656ece38b10a7d732e15443fd4714d707cc879f6836997e06535bf2fb024  ./canary-local/gosec-version-m.txt
+gitblob 4cec941696a72e5690c35218e392b3401535a0da  ./canary-local/gosec-version-m.txt
+
+sha256  c61e4d5622fe9449bd0810e944e583a8e330a8b9d0c394513f5f68b64a94e200  ./canary-local/gosec-version.txt
+gitblob f3050b332175bf9e477f184cfc588c42ff1894da  ./canary-local/gosec-version.txt
+
+sha256  e8474dd079d92af27eba53103081a99fbcd41c0900a70cacdca4f1c8189d557e  ./post-merge-evidence-2026-12-01.md
+gitblob fb3c2532bd03baf9444f350943f7b7608a424b5f  ./post-merge-evidence-2026-12-01.md
+
+sha256  f82c1db9c06e12f1e2729ff7eb82383eaa8cf1f37c122facab246239de23a853  ./post-merge-logs/00-extract.txt
+gitblob 28756ba6c779c293fd4e74ee738a51a5d3756358  ./post-merge-logs/00-extract.txt
+
+sha256  5a8c206b957545cf4d88d5ce331ac85ed92a401a9e956a9b32436199e329c099  ./post-merge-logs/extract/sast-gosec-assert.log
+gitblob 776146463aeabc81874a458ae48c47865592b883  ./post-merge-logs/extract/sast-gosec-assert.log
+
+sha256  bf39d1cb0b5e5d554ab0a768977bd3d4b76c62eb566c346675e2ba4674bedd32  ./post-merge-logs/extract/sast-gosec-run.log
+gitblob e3b5ef93ce73cfef87c05ec193c97ea68a5307e3  ./post-merge-logs/extract/sast-gosec-run.log
+
+sha256  3e7e4e2154c21aad5deb7a674f829be9c337adedc90d4773f6eb99929ccf102f  ./post-merge-logs/extract/sast-gosec-setup-job.log
+gitblob 5b522d386bba913e13d5faff65055f3e9771d612  ./post-merge-logs/extract/sast-gosec-setup-job.log
+
+sha256  0277477dd97a2d17503f00bdb9ce96222cebac8a93b642c83ad597fa99c81265  ./post-merge-logs/extract/sast-gosec-verify-h1.log
+gitblob 21468d6db24562a13641056f7731284684067b9a  ./post-merge-logs/extract/sast-gosec-verify-h1.log
+
+sha256  e8b97fdc0d5de0fdce871178657b6b8254c2fb1488a1526cb5dab7c946f56c79  ./post-merge-logs/extract/sca-govulncheck-assert.log
+gitblob ba15396e01e6aeb8d4ae0dcdf1dce63e4bb78c14  ./post-merge-logs/extract/sca-govulncheck-assert.log
+
+sha256  eb220dbb0a2141784a2a618fd439835c263d063f8e1cf9f29038ea825fbab3d7  ./post-merge-logs/extract/sca-govulncheck-run.log
+gitblob f6f1a29a113a7eb8be20935cf32e7f534d565b69  ./post-merge-logs/extract/sca-govulncheck-run.log
+
+sha256  0a4cd2302dd7833db50c77d6cf7abd7377550b58ceb81c3f29b8c8d4616baac6  ./post-merge-logs/extract/sca-govulncheck-setup-job.log
+gitblob c78c75effc8192437b894309367be5424ccae702  ./post-merge-logs/extract/sca-govulncheck-setup-job.log
+
+sha256  6cc4f7992ee655a6e2e5795d4468f6df0e9e6a5288cca25c39cf0fafb07b19e8  ./post-merge-logs/extract/secrets-gitleaks-setup-job.log
+gitblob 66ae35a9e14cfa65c98aaead1f55a8abea02ff76  ./post-merge-logs/extract/secrets-gitleaks-setup-job.log
+
+sha256  17ec17aabd719baab3272531f835a4b316cc5f77de38470b5ca297e28ee3eddb  ./post-merge-logs/extract/unit-test-assert.log
+gitblob 493e60fce79779dac558df4bceb5fbce7cb45595  ./post-merge-logs/extract/unit-test-assert.log
+
+sha256  e8e011a95783a9a0fe5822fb1651e0755509e6979b61281dd7dadda899551061  ./post-merge-logs/extract/unit-test-setup-job.log
+gitblob 43dc1ee16960f8597f286839383f5886f3b7abb6  ./post-merge-logs/extract/unit-test-setup-job.log
+
+sha256  3398b7af9da00c2aa53e07ac9b55f6a0341a43d65af588c250a159a3484d0cfa  ./post-merge-logs/extract/unit-test-test-steps.log
+gitblob ea1841c811879d963a560470fbba040efd337178  ./post-merge-logs/extract/unit-test-test-steps.log
+
+sha256  084942f65387f7dc2a581e2ee702c3411e593f5ca94b1aa9edccf1c3aea0ee14  ./post-merge-logs/go-test-json.zip
+gitblob 1c1db9f0a26da68dc1658ff8993bd8cfb356718a  ./post-merge-logs/go-test-json.zip
+
+sha256  99efed8c354c0d7eab3a6d3e5d590902c2f54d51e68e9a08c0d599053625eeab  ./post-merge-logs/go-test-json/go-test.json
+gitblob 5189ce3de029752d9eb881a868bde7f4beeeebd6  ./post-merge-logs/go-test-json/go-test.json
+
+sha256  fbf1bb17009407486524e1af85ea13dbe32194a810f76c133d04ddb377718b59  ./post-merge-logs/go-test-names.txt
+gitblob a659d1452986993b6efb57936b00aac47db22f93  ./post-merge-logs/go-test-names.txt
+
+sha256  daefada73b2e6bb4da69c290a9753a2f5941213f4e74246525602d3eba6932ee  ./post-merge-logs/job-sast-gosec.log
+gitblob 5d5bb5205ba8fe0962522e616ec5b414a3fbdbb7  ./post-merge-logs/job-sast-gosec.log
+
+sha256  0c60d6eea342eb9f5d57f80806939ea985570e2f5ccbdc430cd62190c47ed32b  ./post-merge-logs/job-sca-govulncheck.log
+gitblob a88f0c42612ca915b7e68a39ad54e5a394f3e9d8  ./post-merge-logs/job-sca-govulncheck.log
+
+sha256  faf8e41f248e5fbc18146762a3b92670c77b51f6d26c6a64a17c16b47dbc3d53  ./post-merge-logs/job-secrets-gitleaks.log
+gitblob 01714b00ea99d3fb9bb02ced744c895f87d36554  ./post-merge-logs/job-secrets-gitleaks.log
+
+sha256  64482a98ddf9b0d670d70ed2e792c7c121f4fd9bc266d68edbed5f2d942674e3  ./post-merge-logs/job-unit-test.log
+gitblob d4f7227fccaab291c37be6d6e82f6dc66ad244fa  ./post-merge-logs/job-unit-test.log
+
+sha256  11e5829a6058187e7473a0e49a91371c946b7788ae022e6cc309c38257de3c22  ./post-merge-logs/run-46582647201-all.log
+gitblob 4e73cd7070ea19cc926ac74dd2db0740c7e08fd0  ./post-merge-logs/run-46582647201-all.log
+
+sha256  58e21dc24189ccaa00fca2a11b8bc22ae820324501d26c499a1a6968535f0594  ./post-merge-logs/run-46582647201-artifacts.json
+gitblob 0860bf5400248822ef935b390193b678f21ff2a4  ./post-merge-logs/run-46582647201-artifacts.json
+
+sha256  5c9b184472efb642b3896aac0ee23186a918e21f9d990fe67d98a1c6b48d8014  ./post-merge-logs/run-46582647201-meta.json
+gitblob cc1c148feb34902918e764399c047d5dfe497937  ./post-merge-logs/run-46582647201-meta.json
+
+sha256  98b21956d6874fa8a102697d7d4740254309d1493983c58d5a9802390d42c368  ./runner-pin-assessment-2026-12-01.md
+gitblob e359492236d3bfa1a9e0bd7fab56518c28628b70  ./runner-pin-assessment-2026-12-01.md

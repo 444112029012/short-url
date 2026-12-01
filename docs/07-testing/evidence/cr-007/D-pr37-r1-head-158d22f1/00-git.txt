@@ -1,0 +1,34 @@
+# PR #37 R1 git 唯讀查證（2026-12-01 14:33:31 UTC+8）
+$ git ls-remote origin main / test/ENG-020-405-allow-header
+90e55d61aea20d0a6eb021872ae8557a6c6b84ae	refs/heads/main
+158d22f17be9b9ff813c70ebd96800bbd617c343	refs/heads/test/ENG-020-405-allow-header
+$ git cat-file -p <head> | head -5
+tree 9a1ee6cb54eb6586e5667a401eec8059a6c8076e
+parent 80bac18a9ce721cc6303194bbbd0e7a3b90adebe
+parent 90e55d61aea20d0a6eb021872ae8557a6c6b84ae
+author YSW <144210461+444112029012@users.noreply.github.com> 1796102842 +0800
+committer YSW <144210461+444112029012@users.noreply.github.com> 1796102842 +0800
+$ git merge-base origin/main <head>
+90e55d61aea20d0a6eb021872ae8557a6c6b84ae
+$ git diff --numstat origin/main <head>
+69	0	internal/httpapi/method_not_allowed_test.go
+$ git diff --numstat 80bac18a <head>（應等於 00fedc2d..90e55d61）
+28	4	.github/workflows/ci-devsecops.yml
+1	1	README.en.md
+1	1	README.md
+1	1	go.mod
+$ git diff --numstat 00fedc2d 90e55d61
+28	4	.github/workflows/ci-devsecops.yml
+1	1	README.en.md
+1	1	README.md
+1	1	go.mod
+$ test file blob @80bac18a / @head
+914b66e335a825947f78ea7b4e86aa23ae162754
+914b66e335a825947f78ea7b4e86aa23ae162754
+$ wc -l test file
+69
+$ git diff --numstat 00fedc2d 80bac18a（#37 原改動）
+69	0	internal/httpapi/method_not_allowed_test.go
+$ go.sum sha256 @head
+3965f876d7567bea9d64c956300bdfc6f6a81d54916aafaffe2f7999d5ca8b20  -
+diff content identical

@@ -1,0 +1,100 @@
+來源：gh run view 46582647201 -R 444112029012/short-url --log
+取回時間：2026-12-01 13:27（Asia/Taipei，UTC+8）
+帳號：444112029012（唯讀取 log 與 artifact；本次未寫入 GitHub、未觸發 workflow、未 push）
+完整合併 log：post-merge-logs/run-46582647201-all.log
+event=push，head_branch=main
+head=90e55d61aea20d0a6eb021872ae8557a6c6b84ae
+conclusion=success，status=completed
+workflow=ci-devsecops
+html_url=https://github.com/444112029012/short-url/actions/runs/46582647201
+created_at=2026-12-01T05:23:53Z ＝ 2026-12-01 13:23:53（Asia/Taipei，UTC+8）
+updated_at=2026-12-01T05:25:57Z ＝ 2026-12-01 13:25:57（Asia/Taipei，UTC+8）
+
+jobs（皆 success）：
+  secrets-gitleaks  142420762965  https://github.com/444112029012/short-url/actions/runs/46582647201/job/142420762965
+    started 2026-12-01T05:23:56Z ＝ 13:23:56（UTC+8）；completed 2026-12-01T05:24:02Z ＝ 13:24:02（UTC+8）
+  sast-gosec        142420763246  https://github.com/444112029012/short-url/actions/runs/46582647201/job/142420763246
+    started 2026-12-01T05:23:56Z ＝ 13:23:56（UTC+8）；completed 2026-12-01T05:25:57Z ＝ 13:25:57（UTC+8）
+  sca-govulncheck   142420763299  https://github.com/444112029012/short-url/actions/runs/46582647201/job/142420763299
+    started 2026-12-01T05:23:57Z ＝ 13:23:57（UTC+8）；completed 2026-12-01T05:24:41Z ＝ 13:24:41（UTC+8）
+  unit-test         142420763324  https://github.com/444112029012/short-url/actions/runs/46582647201/job/142420763324
+    started 2026-12-01T05:23:57Z ＝ 13:23:57（UTC+8）；completed 2026-12-01T05:25:15Z ＝ 13:25:15（UTC+8）
+
+artifact go-test-json id=15454414374，expired=false
+  digest sha256:084942f65387f7dc2a581e2ee702c3411e593f5ca94b1aa9edccf1c3aea0ee14（與下載 zip 的 sha256 相符）
+  expires_at=2026-12-15T05:25:10Z ＝ 2026-12-15 13:25:10（Asia/Taipei，UTC+8）
+  size_in_bytes=16036（zip API）；內含 go-test.json 221809 bytes
+
+四 job Set up job（Runner Image）：
+  Current runner version: '2.338.2'
+  Operating System: Ubuntu 26.04.1 LTS
+  Image: ubuntu-26.04
+  Version: 20261122.9.1
+  Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+  Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+  Runner Image Provisioner Version: 20261111.635
+基準 run 41777183872（main 00fedc2d）：Image ubuntu-24.04、Version 20261025.353.1
+
+L2 快取 key（三個 Go job 雜湊段相同）：
+  setup-go-Linux-x64-ubuntu26-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b
+  前綴為 ubuntu26（L2 原文預期 ubuntu24；依 L2：記錄並轉品保，命中／未命中不作判定）
+  三個 job 皆「Cache is not found」
+  sca-govulncheck：Cache saved with the key: （上列 key）
+  sast-gosec、unit-test：Failed to save: Unable to reserve cache with key （上列 key）
+
+---- 擷取（job 分檔列號；内容來自 gh run view --log）----
+
+# L1／L8 sast-gosec
+job-sast-gosec.log:119 Setup go version spec 1.27.4
+job-sast-gosec.log:130 go version go1.27.4 linux/amd64
+job-sast-gosec.log:169 GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'
+job-sast-gosec.log:174 GOTOOLCHAIN='local'
+job-sast-gosec.log:177 GOVERSION='go1.27.4'
+job-sast-gosec.log:182–191 步驟「Assert Go toolchain is go1.27.4 (SCR-053)」；env GOTOOLCHAIN: local
+job-sast-gosec.log:191 go env GOVERSION=go1.27.4
+
+# L1／L8 sca-govulncheck
+job-sca-govulncheck.log:120 Setup go version spec 1.27.4
+job-sca-govulncheck.log:131 go version go1.27.4 linux/amd64
+job-sca-govulncheck.log:170 GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'
+job-sca-govulncheck.log:175 GOTOOLCHAIN='local'
+job-sca-govulncheck.log:178 GOVERSION='go1.27.4'
+job-sca-govulncheck.log:192 go env GOVERSION=go1.27.4
+
+# L1／L8 unit-test
+job-unit-test.log:120 Setup go version spec 1.27.4
+job-unit-test.log:131 go version go1.27.4 linux/amd64
+job-unit-test.log:170 GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'
+job-unit-test.log:175 GOTOOLCHAIN='local'
+job-unit-test.log:178 GOVERSION='go1.27.4'
+job-unit-test.log:192 go env GOVERSION=go1.27.4
+
+# 負向 1.27.3（QA-S5 縮小字樣）：三個 Go job 皆 0 命中
+# secrets-gitleaks checkout 出現分支名 origin/ci/CR-006-go-1.27.3（非 Go job、非 setup-go；不列入 L1）
+# L3：三個 Go job 與 secrets-gitleaks 的 grep -cE 'switching to go|downloading go1\.' 皆為 0
+# secrets-gitleaks 無「Assert Go toolchain is go1.27.4 (SCR-053)」步驟，亦無 setup-go
+
+# L4
+job-sast-gosec.log:261 \tmod\tgithub.com/securego/gosec/v2\tv2.30.0\th1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0=
+job-sast-gosec.log:262 gosec h1 OK
+
+# L5
+job-sast-gosec.log:267 命令列（步驟 script）："$(go env GOPATH)/bin/gosec" -fmt=text -no-fail=false -severity=high -tests ./...
+job-sast-gosec.log:381–384 Summary：Files 57／Lines 7485／Nosec 0／Issues 0
+步驟 conclusion=success（exit 0）
+
+# L6（只看 Run govulncheck 步驟）
+grep -c 'No vulnerabilities found\.' ＝ 1（該步驟輸出恰好一行 No vulnerabilities found.）
+grep -c 'This scan also found' ＝ 0
+grep GO-2026-6859 ＝無
+步驟 conclusion=success（exit 0）
+
+# L7
+unit-test 步驟「go test (-race, JSON)」script：go test -race -json ./... | tee go-test.json > /dev/null
+步驟「ENG-011 …」log：--- PASS: TestENG011_PerSourceIsolationByPeerAddress (0.06s)
+artifact jq：named pass=181、fail=0、skip=0；套件層 fail=0
+套件層 skip=1（github.com/444112029012/short-url/internal/ports，無測試；不計入 L7 的 0 skip）
+TestCT_* pass=14、fail=0
+名稱集合（Package＋Test，LC_ALL=C sort）sha256＝fbf1bb17009407486524e1af85ea13dbe32194a810f76c133d04ddb377718b59
+與品保本機基準／PR #38 head 名稱檔 cmp 相同
+DATA RACE：job log 與 JSON 皆 0
