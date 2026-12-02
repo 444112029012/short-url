@@ -1,0 +1,118 @@
+{
+  "sha": "00fedc2d131b58e23961df6f410776fc39dd280f",
+  "node_id": "C_kwDOU--etdoAKDAwZmVkYzJkMTMxYjU4ZTIzOTYxZGY2ZjQxMDc3NmZjMzlkZDI4MGY",
+  "commit": {
+    "author": {
+      "name": "YSW",
+      "email": "144210461+444112029012@users.noreply.github.com",
+      "date": "2026-11-04T05:06:16Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-11-04T05:06:16Z"
+    },
+    "message": "Merge pull request #36 from 444112029012/fix/ENG-020-chi-v5.4.0\n\nfix: 升級 chi v5.4.0 修正 GHSA-j6qf-3m9c-vwj3 (ENG-020)",
+    "tree": {
+      "sha": "f0cbdbc5203e91ffe25d939ff2caa79d7921e081",
+      "url": "https://api.github.com/repos/444112029012/short-url/git/trees/f0cbdbc5203e91ffe25d939ff2caa79d7921e081"
+    },
+    "url": "https://api.github.com/repos/444112029012/short-url/git/commits/00fedc2d131b58e23961df6f410776fc39dd280f",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6r1JCRC1aQ7uu5UhlAAAw3oQAGKoYsjJM/x1QUqERZD6ah1k\ntHIc32Y0LARUntw2ssMfs+8VHkla3vl+Q0vfaJjZOw1Mg6gkrMc7ZpCpy6IS5S+S\nYR7qkGzBWEHdk0nVa8IwSGuHWnQCFhYOyk8sgFFZaPLP2GxdgVtujIwpsT0acble\ndSrRw2weK3+meQ+gFFn7thUn3Q96gcR6CdzlnypEVsWvFOk2xxYJ8le5e4x/Vfov\nyMiTgKCrVZHONCnvkZO0bs+0VQC8GXmL51ZJ9QC37/Sle5eY+aGVcZLXNb/6Oc87\nikqxWRIkbFgZF38rJUt1lWgTPuVGKmKIhE+BM3o1QXvoQGwZX1h1xdk6wI/2T95/\nESv2wQMMlFe2XGayUS1xlcZtyTBy+ib1TOqh8Q2O6cu9ZxBnLfx4yDBVWiIfY7hy\n0m96t5UFhU45cgJqAxx+hlwItSscSuqlh/nojy61nCzZHxFIPczmKN7CJBqR3SWm\njATu5UuTVTcvikJ4CUF3TkHlFdj5ouxabVh19pLTa8qcdMzrnZRIxx1pIiWZX04D\ngyebPQuAdQEgVL5QZFZb/zwfgU/sZZOFZiHvo9VhpjJqTfms0HrDdF9M/fn+gPE+\nFnAfmh0v3VlkgEjT8xm9ZSIDIjlHDLpHVGN7KO+bnJ420MPqzfKCk4Xsb+nZXkE5\nAMYm0V8xo/wj+D/2Drap\n=iDZT\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree f0cbdbc5203e91ffe25d939ff2caa79d7921e081\nparent 36b97c2bd4326858aec74c6a59b78ae583d167a2\nparent c2fe8e728dec1f8a5106207abfa9275a71e44a6b\nauthor YSW <144210461+444112029012@users.noreply.github.com> 1793768776 +0800\ncommitter GitHub <noreply@github.com> 1793768776 +0800\n\nMerge pull request #36 from 444112029012/fix/ENG-020-chi-v5.4.0\n\nfix: 升級 chi v5.4.0 修正 GHSA-j6qf-3m9c-vwj3 (ENG-020)",
+      "verified_at": "2026-11-04T05:06:17Z"
+    }
+  },
+  "url": "https://api.github.com/repos/444112029012/short-url/commits/00fedc2d131b58e23961df6f410776fc39dd280f",
+  "html_url": "https://github.com/444112029012/short-url/commit/00fedc2d131b58e23961df6f410776fc39dd280f",
+  "comments_url": "https://api.github.com/repos/444112029012/short-url/commits/00fedc2d131b58e23961df6f410776fc39dd280f/comments",
+  "author": {
+    "login": "444112029012",
+    "id": 144210461,
+    "node_id": "U_kgDOCJh6HQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/444112029012",
+    "html_url": "https://github.com/444112029012",
+    "followers_url": "https://api.github.com/users/444112029012/followers",
+    "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+    "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+    "organizations_url": "https://api.github.com/users/444112029012/orgs",
+    "repos_url": "https://api.github.com/users/444112029012/repos",
+    "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/444112029012/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "36b97c2bd4326858aec74c6a59b78ae583d167a2",
+      "url": "https://api.github.com/repos/444112029012/short-url/commits/36b97c2bd4326858aec74c6a59b78ae583d167a2",
+      "html_url": "https://github.com/444112029012/short-url/commit/36b97c2bd4326858aec74c6a59b78ae583d167a2"
+    },
+    {
+      "sha": "c2fe8e728dec1f8a5106207abfa9275a71e44a6b",
+      "url": "https://api.github.com/repos/444112029012/short-url/commits/c2fe8e728dec1f8a5106207abfa9275a71e44a6b",
+      "html_url": "https://github.com/444112029012/short-url/commit/c2fe8e728dec1f8a5106207abfa9275a71e44a6b"
+    }
+  ],
+  "stats": {
+    "total": 6,
+    "additions": 3,
+    "deletions": 3
+  },
+  "files": [
+    {
+      "sha": "9fea0268558eec774e66936392a09d61828a904a",
+      "filename": "go.mod",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/444112029012/short-url/blob/00fedc2d131b58e23961df6f410776fc39dd280f/go.mod",
+      "raw_url": "https://github.com/444112029012/short-url/raw/00fedc2d131b58e23961df6f410776fc39dd280f/go.mod",
+      "contents_url": "https://api.github.com/repos/444112029012/short-url/contents/go.mod?ref=00fedc2d131b58e23961df6f410776fc39dd280f",
+      "patch": "@@ -3,7 +3,7 @@ module github.com/444112029012/short-url\n go 1.27.3\n \n require (\n-\tgithub.com/go-chi/chi/v5 v5.3.0\n+\tgithub.com/go-chi/chi/v5 v5.4.0\n \tmodernc.org/sqlite v1.39.1\n )\n "
+    },
+    {
+      "sha": "d5e2ca495f41ee48b86575d21d3efba204f03584",
+      "filename": "go.sum",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "blob_url": "https://github.com/444112029012/short-url/blob/00fedc2d131b58e23961df6f410776fc39dd280f/go.sum",
+      "raw_url": "https://github.com/444112029012/short-url/raw/00fedc2d131b58e23961df6f410776fc39dd280f/go.sum",
+      "contents_url": "https://api.github.com/repos/444112029012/short-url/contents/go.sum?ref=00fedc2d131b58e23961df6f410776fc39dd280f",
+      "patch": "@@ -1,7 +1,7 @@\n github.com/dustin/go-humanize v1.0.1 h1:GzkhY7T5VNhEkwH0PVJgjz+fX1rhBrR7pRT3mDkpeCY=\n github.com/dustin/go-humanize v1.0.1/go.mod h1:Mu1zIs6XwVuF/gI1OepvI0qD18qycQx+mFykh5fBlto=\n-github.com/go-chi/chi/v5 v5.3.0 h1:halUjDxhshgXHMrao5bB8eNBXo/rnzwr8m5m36glehM=\n-github.com/go-chi/chi/v5 v5.3.0/go.mod h1:R+tYY2hNuVUUjxoPtqUdgBqevM9s9njzkTLutVsOCto=\n+github.com/go-chi/chi/v5 v5.4.0 h1:+ufzvFTGKyin26Or5DLrlIDq4ygIDBVcj7oVNeeaYFE=\n+github.com/go-chi/chi/v5 v5.4.0/go.mod h1:d1IG7GtKPSjPyBP365PH8sAGVHk3qfB/IhjFNRH1wWM=\n github.com/google/pprof v0.0.0-20250317173921-a4b03ec1a45e h1:ijClszYn+mADRFY17kjQEVQ1XRhq2/JR1M3sGqeJoxs=\n github.com/google/pprof v0.0.0-20250317173921-a4b03ec1a45e/go.mod h1:boTsfXsheKC2y+lKOCMpSfarhxDeIzfZG1jqGcPl3cA=\n github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0="
+    }
+  ]
+}

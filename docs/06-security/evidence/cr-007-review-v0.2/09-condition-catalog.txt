@@ -1,0 +1,315 @@
+v0.1 lines 378 sha 2e367133b3ec0544cca3efad192eb25af785899db3808c9d2d7f8b6acb20f2de
+v0.2 lines 461 sha 487eaebd655020a3daa2e6a0062642f2aa7b69239f264dfdd43c42c766a37121
+
+===== CHANGE BLOCKS =====
+
+--- replace v0.1 L3-4 | v0.2 L3-4 | sec~ (preamble) ---
+  -3: 版本：v0.1
+  -4: 狀態：草稿，待安全部與審查部評估
+  +3: 版本：v0.2
+  +4: 狀態：草稿，待審查部複審（CR007-R1 已處理）
+
+--- replace v0.1 L7-7 | v0.2 L7-7 | sec~ (preamble) ---
+  -7: 對應需求：SEC-009、SEC-010、NFR-004、SI-05；SCR-053；06-security/13 C8；06-security/03 §2／§4／§5；06-security/35（SCR-053 出處）；06-security/39（v0.1）S1～S9、§9、§10
+  +7: 對應需求：SEC-009、SEC-010、NFR-004、SI-05；SCR-053；06-security/13 C8；06-security/03 §2／§4／§5；06-security/35（SCR-053 出處）；06-security/39（v0.2；v0.1 快照仍在）S1～S9、§9、§10、§11
+
+--- replace v0.1 L9-9 | v0.2 L9-9 | sec~ (preamble) ---
+  -9: 變更紀錄：v0.1｜2026-11-19｜維運部｜初稿
+  +9: 變更紀錄：v0.1｜2026-11-19｜維運部｜初稿；v0.2｜2026-11-19｜維運部｜處理審查部 CR007-R1 與各部門評估（詳 §10）
+
+--- replace v0.1 L18-18 | v0.2 L18-22 | sec~ (preamble) ---
+  -18: > 安全部意見：`docs/06-security/39-cr-007-go-1274-toolchain-security-opinion-v0.1.md`（本機路徑 `/workspace/projects/short-url/docs/06-security/39-cr-007-go-1274-toolchain-security-opinion-v0.1.md`；**不在** origin/main）。sha256 `94fd2f88f98667d1cf7254311
+  +18: > 安全部意見：**現行是 39 號 v0.2**（依 D-25，同一檔名放最新版）：`docs/06-security/39-cr-007-go-1274-toolchain-security-opinion-v0.1.md`（本機路徑 `/workspace/projects/short-url/docs/06-security/39-cr-007-go-1274-toolchain-security-opinion-v0.1.md`；**不在** origin/main
+  +19: > v0.1 原文另存快照 `39-cr-007-go-1274-toolchain-security-opinion-v0.1-snapshot.md`，sha256 `94fd2f88f98667d1cf725431172f8baf12cd36eea83da84e1613fb603f18d579`，git blob `40542325aa0641e27bd767b06d6e00c6c31a8420`（與本目錄既有複本 `39-cr-007-go-1274-toolchai
+  +20: >
+  +21: > **簽核呈報須寫明：審查對照的是本機雜湊**（審查部 S4）。39 號（含 v0.2 與 v0.1 快照）、`docs/06-security/evidence/go-2026-6859/`、`docs/06-security/evidence/cr-007-review/`、本 CR 目錄目前都只在本機，尚未入 origin/main。
+  +22: > **授權：** 39 號 §7 所載使用者決定 t432s1679（2026-11-19 16:01，台北時間）是 Grok Bot 轉述，安全部與審查部都沒有原話。**不得**把該轉述當作推送、開 PR 或金絲雀的核准。實際授權以使用者在維運部聊天室、綁定當時完整 SHA 的原話為準；原話尚未取得（審查部 S5）。
+
+--- replace v0.1 L78-78 | v0.2 L82-82 | sec~ ## 1. 變更內容（現況 → 期望） ---
+  -78: 三處 setup-go、go.mod、job 層級 `GOTOOLCHAIN: local`、三個斷言步驟，**放在同一個 commit**（39 號 S1 第 151 行；§10 第 7 項第 196 行）。
+  +82: 三處 setup-go、go.mod、job 層級 `GOTOOLCHAIN: local`、三個斷言步驟，**放在同一個 commit**（39 號 S1：v0.2 第 152 行，v0.1 為第 151 行；39 號 §10 第 7 項（v0.2 第 216 行；v0.1 為第 196 行））。
+
+--- replace v0.1 L106-106 | v0.2 L110-110 | sec~ ## 1. 變更內容（現況 → 期望） ---
+  -106: - 納入**同一 commit**，理由：Grok Bot 原清單有這兩檔；CR-006 把 README 留到後續曾被審查部 PR33-R1 退回。39 號 S5（第 155 行）時點寫「S4 之後」；S1 第 161 行允許同一 PR 附帶與本 CR 直接對應、且不放寬門檻的說明文字。維運建議維持同一 commit，請安全部／審查部依 §9.5 確認。
+  +110: - 納入**同一 commit**，理由：Grok Bot 原清單有這兩檔；CR-006 把 README 留到後續曾被審查部 PR33-R1 退回。39 號 S5（第 155 行）時點寫「S4 之後」；S1 第 161 行允許同一 PR 附帶與本 CR 直接對應、且不放寬門檻的說明文字。維運維持同一 commit。安全部 39 號 v0.2 S5 已書面接受；審查部 S1 傾向接受。
+
+--- replace v0.1 L161-161 | v0.2 L165-167 | sec~ ## 4. 影響分析 ---
+  -161: 各部門評估欄留空待填。安全部 39 號已對「同意開 CR-007（附條件）」出具草稿，效力不及於其尚未依 §10 核對的本 CR 正文（39 號第 18 行）。
+  +165: 本節處理審查部必改 **CR007-R1**。各列逐字引入該部門綁定 CR-007 v0.1 正文 sha256 `2e367133b3ec0544cca3efad192eb25af785899db3808c9d2d7f8b6acb20f2de` 的評估（例外：維運自填、審查列指向審查紀錄）。因 v0.2 正文已改，各部門須對 v0.2 重新確認的項目見 §4.1。
+  +167: **範圍說明（研發部建議，與 §1.3／§1.4 一致）：** 擬議 patch／本機 commit `97033905` 並非只改三處 setup-go 與 go.mod 的 `go` 行。同一 commit 還包含：兩個根目錄 README 第 16 行釘版句、workflow 檔頭註解、三個 Go job 的 job 層級 `GOTOOLCHAIN: local`、三個 SCR-053 斷言步驟。`secrets-gitleaks` 不加 env 或斷言。本 v0.2 
+
+--- replace v0.1 L165-175 | v0.2 L171-194 | sec~ ## 4. 影響分析 ---
+  -165: | 範圍與時程 | 待填 | 待填 | 待填 | 企劃 |
+  -166: | 架構／資料／API／UI | 待填 | 待填 | 待填 | 設計 |
+  -167: | 實作 | 待填（本機 1.27.3＋`GOTOOLCHAIN=local` 將無法建置，需改用 1.27.4 或 auto） | 待填 | 待填 | 研發 |
+  -168: | 資安 | 見 39 號。門檻不放寬 | 03 號 §2（S5，S4 之後，安全部） | 待填 | 安全 |
+  -169: | 環境／部署／監控 | CI 釘 1.27.4；本機 `env-go1274.sh` 草稿；G5 清單改 1.27.4（S6） | 01-ci-pipeline v0.2.6 草稿（本目錄，不改 repo 原檔）；G5 清單（S6，G5 前） | 本 CR 起草＋後續 ⑭ | 維運 |
+  -170: | 測試與追溯矩陣 | 待填 | 待填 | 待填 | 品保 |
+  -172: 影響分析清單（維運初判，待各部門確認）：
+  -174: - [ ] 需求規格：不預期新增／作廢需求編號
+  -175: - [ ] 範圍、時程：標準變更，無正式環境事故
+  +171: | 範圍與時程 | **範圍**：無影響。CR-007 把 CI 與 `go.mod` 的 Go 從 1.27.3 升到 1.27.4，同時併入 SCR-053（三個 Go job 設 `GOTOOLCHAIN: local` 並加斷言步驟），並改兩個 README 第 16 行的釘版句（CR §1.1～1.3；39 號 S1）。不新增或刪除功能，不改門檻，不改 job 名稱；`docs/01-requirements/03-scope-v0.1.md` 的 IN-01～IN
+  +172: | 架構／資料／API／UI | 無影響。設計文件（docs/02-architecture、03-data、04-api、05-ui-ux）都沒有寫 Go 版本；ADR-001A 只定「Go＋chi」，沒有釘版本。設計所依賴的標頭上限（`MaxHeaderBytes`＋4096 B 緩衝、`DefaultMaxHeaderValueCount`＝500、431）在 1.27.3 與 1.27.4 的 net/http 原始碼中相同；1.27.4 對 `net/http/se
+  +173: | 實作 | **低影響，不必改 .go。** 在 main 00fedc2d 的 detached worktree 套用 patch 後，以官方 Go 1.27.4（tarball sha256 已對照 go.dev 核對）執行 `go mod verify`／`go build`／`go vet`／`gofmt -l`／`go test -race`／`go test -count=1 -json` 全部 exit 0：10 個套件 pass、1 個無測試檔（inter
+  +174: | 資安 | **同意進入 PR 階段，附既有條件 S1～S9，必改項無。** 39 號 v0.2 §10 第 1～11 項：第 1～4、6～11 項 PASS；第 5 項設計與本機模擬 PASS、CI 實測部分待 L8。風險仍判定為低，屬標準變更，非緊急。本機驗證不能代替 CI（尤其不能代替 L8）。推送、開 PR、合併都要使用者核准，不是安全部決定。03 號 §2 改版由安全部依 S5 辦理（v0.2 建議於 S3 之後即可，不必等 S4；等 S4 亦接受，見 §9.5）
+  +175: | 環境／部署／監控 | CI 釘 1.27.4；本機 `env-go1274.sh` 草稿；G5 清單改 1.27.4（S6）。patch 範圍含兩個 README、workflow 註解、`GOTOOLCHAIN: local`、SCR-053 斷言（§1.4），本體同一 commit。G404 金絲雀樣本已在本機備妥（路徑與 sha256 見 §9.4 ⑬），**尚未**建分支、尚未推送。 | 01-ci-pipeline v0.2.6 草稿（本目錄，不改 repo 原
+  +176: | 測試與追溯矩陣 | **CR PR 內無影響**：不改 `.go` 檔與測試；矩陣 02 號沒有任何列把 Go 修補版號當成判定內容（`git grep -nE '1\.27\.3' 00fedc2d -- docs/07-testing` 命中的只有 box 環境說明、G4 階段的歷史紀錄、矩陣的 CR-006 列與 21 號 CR-006 驗收結論，皆為當時事實，不改）。SEC-009、SEC-010、NFR-004、SI-05 的判定不變，但 **G5 舉證須改引用
+  +177: | 測試策略（06）／測試案例（07）／DoD（08）／任務對照（09） | 無影響：不依賴 Go 修補版號，層級、工具類別、門檻不變 | 無 | 0 | 品保 |
+  +178: | 審查（複審） | 見審查紀錄 `/workspace/review-CR007-v0.1-2026-11-19.md`（sha256 `52f9f3722216a78beb0db366da5125e00e686e78e94e5e428a8ae62b15eb01ab`，git blob `b7842add53042dbb5bcd4395f52f3be49b888a6f`）。該紀錄對 v0.1 結論為退回（CR007-R1）。**v0.2 待複審。** 審查通過也只代表可送使
+  +180: 各部門評估原件（維運只讀，未改他部門檔案）：
+  +182: | 角色 | 路徑 | 檔案 sha256 | 綁定的 CR 正文 sha256 |
+  +183: |---|---|---|---|
+  +184: | 企劃部 | `/workspace/rebuild/cr-007/impact/企劃部.md`（v0.1） | `2e9b69883c974a427674acecb347e986fc0b346957a2e2ed02d4ace9a50c1f7b` | `2e367133b3ec0544cca3efad192eb25af785899db3808c9d2d7f8b6acb20f2de`（企劃自算相符；SHA256SUMS 自身 `a31ada44…20e6` 企劃未另行核對） 
+  +185: | 設計部 | `/workspace/rebuild/cr-007/impact/設計部.md` | `40775d22782bb9dda1a17a1a94efdc04a89519bff6015aa1ba5b72b5f64fa7de` | `2e367133…f2de`（設計自算相符）＋patch `c30369b2c6391b6f6075ff4f7a788012b2aab9896ee169ff54749fec258bbe9e` |
+  +186: | 研發部 | `/workspace/rebuild/cr-007/impact/研發部.md` | `d2037a5335fe2e513cdc4740cb6e0e9b574341d1eb1f7ac9c51b83b6f88b8a6d` | `2e367133…f2de` 與目錄 SHA256SUMS `a31ada44…20e6`（研發已核對）；證據目錄 SUMS `ea39fed04c93f11d7e4aafd9290ad2864d24cb3c20f1ed91b5f251
+  +187: | 品保部 | `/workspace/rebuild/cr-007-qa/品保部.md`（v0.1） | `7bc05b0b2d266be6bbea7dd7cbf52623c387a805e696f52fb63b5c68e960f81d` | `2e367133…f2de`（品保自算相符）；其證據目錄 SHA256SUMS sha256 `6e69f2f05b4dd29532ce5f79ceb5675e7084a14c34c2a1a4eb633a58ac80641a`（24
+  +188: | 安全部 | 正式書面：`/workspace/projects/short-url/docs/06-security/39-cr-007-go-1274-toolchain-security-opinion-v0.1.md`（檔內版本 **v0.2**，依 D-25 同一檔名放最新版；本目錄唯讀複本 `39-cr-007-go-1274-toolchain-security-opinion-v0.2.md`） | `03ec986f4cab377a90b83fa71146
+  +189: | 審查部 | `/workspace/review-CR007-v0.1-2026-11-19.md` | `52f9f3722216a78beb0db366da5125e00e686e78e94e5e428a8ae62b15eb01ab` | 綁定 v0.1 正文 `2e367133…f2de`；v0.2 待複審 |
+  +191: 影響分析清單（維運更新，已對照各部門書面）：
+  +193: - [x] 需求規格：不預期新增／作廢需求編號（企劃部同意；SEC-009、SEC-010 由安全部定義，企劃不評）
+  +194: - [x] 範圍、時程：標準變更，無正式環境事故（企劃：範圍無影響；時程只列文件已寫明的時點與相依，不填估算）
+
+--- replace v0.1 L177-177 | v0.2 L196-196 | sec~ ## 4. 影響分析 ---
+  -177: - [x] 使用者文件：根目錄 README 釘版句（§1.3）
+  +196: - [x] 使用者文件：根目錄 README 釘版句（§1.3；安全部 39 號 v0.2 S5 接受同一 commit）
+
+--- replace v0.1 L179-180 | v0.2 L198-213 | sec~ ## 4. 影響分析 ---
+  -179: - [ ] 威脅模型、API、資料模型、UI：不預期
+  -180: - [x] 資安需求／殘餘風險：39 號不開新 RR；GO-2026-6859 以本 CR 關閉（39 號 §11）
+  +198: - [x] 威脅模型、API、資料模型、UI：設計部結論無影響
+  +199: - [x] 資安需求／殘餘風險：39 號 v0.2 不開新 RR；GO-2026-6859 以本 CR 關閉（39 號 §11／§12）
+  +200: - [x] 測試與追溯矩陣：品保結論為 CR PR 內無影響；G5 舉證改引用合併後 run；矩陣下一版加列非阻擋
+  +202: ### 4.1 各部門需對 v0.2 重新確認的項目
+  +204: 各部門綁定的是 v0.1 正文 sha256 `2e367133b3ec0544cca3efad192eb25af785899db3808c9d2d7f8b6acb20f2de`。v0.2 未改擬議 commit／patch／proposed.yml／go.mod.proposed。依逐項 diff 判斷：
+  +206: | 角色 | 是否須重新確認 | 項目 |
+  +207: |---|---|---|
+  +208: | 企劃部 | **請確認** | 範圍未改（IN／OUT、需求編號不變）。未改已列的金絲雀 7 日期限、S6（G5 前）時點，也未新訂合併日期。有兩處請企劃部知悉並確認是否需重核：（1）金絲雀計畫**補上樣本具體路徑與本機樣本 sha256**（分支名仍為 `canary/cr007-g404-red`，時點仍為合併後 7 日內）；（2）39 號 v0.2 S5 **建議** 03 號 §2 與 01-ci-pipeline §2.1 在 S3 之後即可改、不必等 S4（等
+  +209: | 設計部 | **請確認（程式碼面未變）** | patch／97033905 未改；設計列係逐字引入。另：設計部提醒其比對用的 1.27.4 原始碼來自安全部本機工具鏈，來源與雜湊先前未驗證。維運已以公開來源核對官方 tarball sha256 `7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840`，與 `env-go1274.sh` 及安全部 `10-go1.27.4-tarball-sha
+  +210: | 研發部 | **請確認（程式碼面未變）** | patch／97033905 未改。已採納：（1）「§10 第 7 項第 196 行」改寫為「39 號 §10 第 7 項（……行）」，並更新為 39 號 **v0.2** 第 216 行（v0.1 為第 196 行）；（2）§4／§6 敘明 patch 範圍含 README 兩檔、workflow 註解、`GOTOOLCHAIN: local`、SCR-053 斷言。請確認引入的「實作」列仍逐字一致。 |
+  +211: | 品保部 | **請複核** | 請複核 M1、M2 與引入段落是否逐字一致：L2 雜湊段已改為 `fa608eb4…685b`（M1）；L1 末句與 L8 已改為判定 `GOTOOLCHAIN='local'`（M2，對齊 QA-CR007-16(b)）；§4「測試與追溯矩陣」列（含「測試策略……」列）與 §9.3 QA-CR007-1～17 為逐字引入。另已採納不阻擋建議：寫入 L5 57／7485、L7 基準 181（artifact 過期說明）、L6 變更前用 PR
+  +212: | 安全部 | **請確認** | 請確認：（1）本 v0.2 對 39 號 v0.2 S5 時點建議的處理（README 同一 commit 已依其書面接受；03／01 建議 S3 之後列為待確認，未逕行定案）；（2）§10 核對結論已引入，且 L1／L8 依品保 M2 把 `GOTOOLCHAIN='local'` 升為判定（39 號 v0.2 §11 對 L1 仍寫「記錄 `GOTOOLCHAIN`」，此為 CR 判準對齊，請安全部表示是否接受）；（3）L5 Files
+
+--- replace v0.1 L186-186 | v0.2 L219-225 | sec~ ## 5. 驗證 ---
+  -186: **比較基準**：PR merge-base 那個 main commit 的 push run。目前 merge-base 預期為 `00fedc2d`，其綠燈 run 41777183872 完成於漏洞公告之前，L6 的「變更前」很可能尚未出現 GO-2026-6859；變更後 L6 仍以「無 GO-2026-6859、`No vulnerabilities found.`」為準。gosec Files／Lines 與 unit-test pass 數，以當時 merge
+  +219: **比較基準**：PR merge-base 那個 main commit 的 push run。目前 merge-base 預期為 `00fedc2d`，其 push run 41777183872（event=push，conclusion=success，完成 2026-11-04 13:08:38（UTC+8））四項皆 success。該 run 完成於漏洞公告（2026-11-10／11）之前，**不得**當 L6 的「變更前」。變更後 L6 仍以「無 GO-202
+  +221: L5 Files／Lines 基準：維運於 2026-11-19 以已登入帳號 `gh run view 41777183872 -R 444112029012/short-url --log` 取到該 run 的 sast-gosec「Run gosec」Summary，為 **Files 57／Lines 7485／Nosec 0／Issues 0**（證據 `evidence-v0.2/02-run-41777183872.log` 與 extract）。此為記錄用基準
+  +223: L7 基準：同 run 的 `go-test-json` artifact **已過期**（`gh api …/runs/41777183872/artifacts` 的 `total_count=0`，維運 2026-11-19 再查仍為 0）。pass 數基準改以品保本機全新 clone 重跑為準：**181 pass／0 fail／0 skip**，名稱集合指紋 `fbf1bb17…8b59`，CT 14、ENG-011 PASS（品保部 §1 第 3、5 項）。本機 
+  +225: **推送前若 main 已前進，必須自當時 merge-base 的 main run 再取一次 L5／L7 基準**（審查部 S3）。不得用本機測試數代替當時 CI artifact（L7 本次因 artifact 過期為已標明的例外）。
+
+--- replace v0.1 L190-191 | v0.2 L229-230 | sec~ ## 5. 驗證 ---
+  -190: | L1 | sast-gosec、sca-govulncheck、unit-test 三個 job | 各 job 都有 `Setup go version spec 1.27.4`、`go version go1.27.4 linux/amd64`、`GOVERSION='go1.27.4'`、`GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'`。任一 job 的 log 以 `grep -E 'go1\.27\.3\|go-1\.2
+  -191: | L2 | 同上三個 job | 快取 key 以前綴 **`setup-go-Linux-x64-ubuntu24-go-1.27.4-`** 開頭；雜湊段在 go.sum 不變時預期仍為 `cf6b0d429736099b597565b998fd2f9b82c99c65d9cffc4d8c9270df02c0a025`。命中或未命中**只記錄，不作判定**。若 runner image 使 `ubuntu24` 段不同，記錄並轉品保 |
+  +229: | L1 | sast-gosec、sca-govulncheck、unit-test 三個 job | 各 job 都有 `Setup go version spec 1.27.4`、`go version go1.27.4 linux/amd64`、`GOVERSION='go1.27.4'`、`GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'`。任一 job 的 log 以 `grep -E 'go1\.27\.3\|go-1\.2
+  +230: | L2 | 同上三個 job | 快取 key 以前綴 **`setup-go-Linux-x64-ubuntu24-go-1.27.4-`** 開頭；雜湊段在 go.sum 不變時預期仍為 `fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b`（品保 M1：v0.1 所寫 `cf6b0d42…a025` 是 chi 升版前舊 go.sum 的值，沿自 CR-006，已更正；維運以 `sha256
+
+--- replace v0.1 L194-199 | v0.2 L233-238 | sec~ ## 5. 驗證 ---
+  -194: | L5 | sast-gosec「Run gosec」 | 命令列仍為 `"$(go env GOPATH)/bin/gosec" -fmt=text -no-fail=false -severity=high -tests ./...`；**Issues 0、Nosec 0、exit 0 為硬條件**；Files／Lines 必須與 merge-base 基準相同（本 CR 不改 `.go` 檔）。任何差異記錄並轉安全部 |
+  -195: | L6 | **只看** sca-govulncheck「Run govulncheck」步驟的 log，**不是** dependency-review | `grep -c 'No vulnerabilities found\.'` ＝ **1**（出現一次）；`grep -c 'This scan also found'` ＝ **0**（**不加 `^` 錨點**，沿用 QA-M10）；exit 0；同 job L1 為 go1.27.4。不得出現 GO-2026-
+  -196: | L7 | unit-test | 同 job L1 為 `go1.27.4`；artifact `go-test-json`：**0 fail、0 skip，pass 數＝merge-base 基準**；TestCT_* 與 ENG-011 須 PASS；指令仍含 `-race` |
+  -197: | L8 | 同上三個 job（本 CR 新增，SCR-053 斷言） | 各 job 皆有步驟名稱「Assert Go toolchain is go1.27.4 (SCR-053)」；該步驟 log 有 `go env GOVERSION=go1.27.4`；步驟成功。**待 PR 實測**，本機未跑過此 CI 步驟 |
+  -199: **L1 與 L3 必須合併判讀**（沿用 QA-S6）：L3 偵測有訊息的切換；無訊息切換由 L1 的 GOROOT／`go version` 捕捉。兩者任一不符即不通過。L8 是把「執行中的 Go 必須是 go1.27.4」寫成 CI 步驟，不能取代 L1＋L3。
+  +233: | L5 | sast-gosec「Run gosec」 | 命令列仍為 `"$(go env GOPATH)/bin/gosec" -fmt=text -no-fail=false -severity=high -tests ./...`；**Issues 0、Nosec 0、exit 0 為硬條件**；Files／Lines 必須與 merge-base 基準相同（本 CR 不改 `.go` 檔）；目前基準為 run 41777183872 的 **57／7485**（維
+  +234: | L6 | **只看** sca-govulncheck「Run govulncheck」步驟的 log，**不是** dependency-review | `grep -c 'No vulnerabilities found\.'` ＝ **1**（出現一次）；`grep -c 'This scan also found'` ＝ **0**（**不加 `^` 錨點**，沿用 QA-M10）；exit 0；同 job L1 為 go1.27.4。不得出現 GO-2026-
+  +235: | L7 | unit-test | 同 job L1 為 `go1.27.4`；artifact `go-test-json`：**0 fail、0 skip，pass 數＝基準 181**（含子測試；名稱集合指紋 `fbf1bb17…8b59`）。因 run 41777183872 的 artifact 已過期，此 181 以品保本機重跑為準（品保 S1／§1 第 5 項）；PR 與合併後的兩個 run 仍須下載 CI artifact 核對，不得用本機數代替當次 CI。
+  +236: | L8 | 同上三個 job（本 CR 新增，SCR-053 斷言） | 各 job 皆有步驟名稱「Assert Go toolchain is go1.27.4 (SCR-053)」，位於 setup-go 之後，結果 success；該步驟 log 有 `go env GOVERSION=go1.27.4`。另：三個 Go job 的 setup-go 步驟環境輸出必須是 `GOTOOLCHAIN='local'`（與 L1、QA-CR007-16(b) 對齊；基準為 
+  +238: **L1 與 L3 必須合併判讀**（沿用 QA-S6）：L3 偵測有訊息的切換；無訊息切換由 L1 的 GOROOT／`go version` 捕捉。兩者任一不符即不通過。L8 是把「執行中的 Go 必須是 go1.27.4」寫成 CI 步驟，並與 L1 一併判定 `GOTOOLCHAIN='local'` 已生效；不能取代 L1＋L3。
+
+--- insert v0.1 L223-222 | v0.2 L262-263 | sec~ ## 6. 風險評估 ---
+  +263: 範圍與 §1.3／§1.4、研發部建議一致：本體同一 commit 包含 go.mod、workflow（第 6 行註解、三處 go-version、job 層級 `GOTOOLCHAIN: local`、SCR-053 斷言）以及兩個 README 釘版句。下列風險表未改技術範圍。
+
+--- replace v0.1 L255-255 | v0.2 L296-299 | sec~ ## 8. 附件／參考 ---
+  -255: | CR-007-ci-go-1.27.4-v0.1.md | 本檔 |
+  +296: | CR-007-ci-go-1.27.4-v0.2.md | 本檔 |
+  +297: | CR-007-ci-go-1.27.4-v0.1.md | v0.1 原檔（未改；sha256 `2e367133…f2de`） |
+  +298: | CR-007-ci-go-1.27.4-v0.1.bak.md | v0.1 備份（與原檔位元組相同） |
+  +299: | CR-007-ci-go-1.27.4-v0.1-to-v0.2.diff | v0.1→v0.2 完整 diff |
+
+--- replace v0.1 L262-263 | v0.2 L306-311 | sec~ ## 8. 附件／參考 ---
+  -262: | 39-cr-007-go-1274-toolchain-security-opinion-v0.1.md | 安全部 39 號唯讀複本（與來源 sha256 相同） |
+  -263: | evidence-local/ | 本機 V1～V7 |
+  +306: | 39-cr-007-go-1274-toolchain-security-opinion-v0.1.md | 安全部 39 號 **v0.1** 唯讀複本（sha256 `94fd2f88…d579`，與快照相同） |
+  +307: | 39-cr-007-go-1274-toolchain-security-opinion-v0.2.md | 安全部 39 號 **v0.2** 唯讀複本（sha256 `03ec986f…4f9e`，與現行檔相同） |
+  +308: | evidence-local/ | 本機 V1～V7（v0.1 既有，未改） |
+  +309: | evidence-v0.2/ | v0.2 新增：官方 tarball 核對、run 41777183872 全 log、PR #37 sca log、快取雜湊計算、39 號 v0.2 定位 |
+  +310: | evidence-canary-g404-sample/ | G404 本機樣本（`internal/cr007canary/canary.go` sha256 `85a5477ceda79813088f1470727f4d1ff2fce241bc145a689892f8d4779126a4`）；未建分支、未推送 |
+  +311: | SHA256SUMS.v0.1 | v0.1 的 SHA256SUMS 備份（sha256 `a31ada44…20e6`，已被現行 SHA256SUMS 取代） |
+
+--- replace v0.1 L272-272 | v0.2 L320-323 | sec~ ## 8. 附件／參考 ---
+  -272: | 06-security/39-…（本機，非 origin/main） | `94fd2f88f98667d1cf725431172f8baf12cd36eea83da84e1613fb603f18d579` | 見開頭；blob `40542325…` |
+  +320: | 06-security/39-… 現行 v0.2（本機，非 origin/main） | `03ec986f4cab377a90b83fa7114624d03702485177568e8299cb29d456474f9e` | 見開頭；blob `d553c6e2…` |
+  +321: | 06-security/39-… v0.1 快照（本機） | `94fd2f88f98667d1cf725431172f8baf12cd36eea83da84e1613fb603f18d579` | blob `40542325…` |
+  +322: | 06-security/evidence/cr-007-review/SHA256SUMS | `b15d78d4d12235d380e611a2718d1074a951375923e4a2638336cc598a399bf5` | 66 列，`-c` 全 OK |
+  +323: | review-CR007-v0.1-2026-11-19.md | `52f9f3722216a78beb0db366da5125e00e686e78e94e5e428a8ae62b15eb01ab` | 審查部退回紀錄；blob `b7842add…` |
+
+--- replace v0.1 L287-291 | v0.2 L338-342 | sec~ ## 9. 建議與核准 ---
+  -287: - 核准者／日期／結論：待填（安全部依 §10 核對本草稿 → 各部門評估 → 審查部 → 使用者拍板）
+  -289: ### 9.1 安全部條件 S1～S9（逐字引用 39 號 §8，第 151～159 行）與落實
+  -291: 引用原則：下面「條件」欄為 39 號原文；「本 CR 怎麼滿足」是維運對照，**不是**安全部已核對通過（39 號 §10 不得預先打勾）。
+  +338: - 核准者／日期／結論：待審查部對本 v0.2 複審後，再送使用者拍板。安全部已依 39 號 v0.2 出具對 v0.1 草稿「同意進入 PR 階段（附條件 S1～S9，必改項無）」的書面結果；各部門 v0.1 影響分析已填，對 v0.2 的重新確認見 §4.1。
+  +340: ### 9.1 安全部條件 S1～S9（引用 39 號 **v0.2** §8，第 152～160 行；v0.1 為第 151～159 行）與落實
+  +342: 引用原則：下面「條件」欄以 39 號 **v0.2** 為準（S2、S5 的文字相對 v0.1 有更新，已在該列註明）；「本 CR 怎麼滿足」是維運對照。39 號 v0.2 已完成對 CR v0.1 的 §10 核對；對本 v0.2 的重新確認見 §4.1。
+
+--- replace v0.1 L295-303 | v0.2 L346-354 | sec~ ## 9. 建議與核准 ---
+  -295: | **S1**（第 151 行）：單一 commit（CR-007 本體；因 D-10 同步 main 而多出來的 merge commit 不計入「夾帶改動」）只處理 CR-007：`go.mod` 改 `go 1.27.4`、**不加** toolchain 行；`.github/workflows/ci-devsecops.yml` 三處 `go-version: "1.27.4"`，`check-latest: false` 與 setup-go action SH
+  -296: | **S2**（第 152 行）：PR 最新 head 的四項 required checks 都要綠。三個 Go job 的 log 須為 `go1.27.4`；`govulncheck` exit 0；不得出現把工具鏈切到非 1.27.4 的 `switching to go`。CR-006 曾把「建置用 Go 版本的斷言步驟」留到 SCR-053；本次既已併案，草稿宜補上斷言（執行中的 Go 必須是 go1.27.4，否則失敗）。安全部對該 head 出具書面確認；h
+  -297: | **S3**（第 153 行）：合併後 main push run 四項全綠，log 印出 `go1.27.4`，且 `GOTOOLCHAIN=local` 生效（沒有默默下載其他工具鏈） | §9.4 ⑫；L1、L3、L8 | 合併後取證 |
+  -298: | **S4**（第 154 行）：G404 金絲雀：比照 CR-006 S4／CR-005 K4（workflow_dispatch 或不合併的分支，樣本沿用既有金絲雀）。合併後 7 日內完成。**推金絲雀分支前須經使用者核准**（不得以本檔或轉述取代）。預期 `sast-gosec` 紅燈（G404 HIGH、Issues 1、exit 1），取 run 與 log 後刪除分支並留證 | 分支名 `canary/cr007-g404-red`。推送與金絲雀分支都須**使用
+  -299: | **S5**（第 155 行）：S3、S4 完成後，安全部改版 03 號 §2 的 Go 列為 1.27.4，並註明 SCR-053 已由 CR-007 執行。維運同步 01-ci-pipeline §2.1 現行工具鏈列。根目錄 README.md／README.en.md 的 1.27.3 釘版句一併改 | 01-ci-pipeline v0.2.6 草稿已備，入庫走 ⑭（S4 之後）。README 釘版句已納入本體 commit（§1.3），是否接受此時點請安全部／
+  -300: | **S6**（第 156 行）：關閉 CR-006 留下的 S6：G5 部署清單改為「正式建置用的 Go 版本與 CI 相同（1.27.4）」，並附證據。不得繼續只寫 1.27.3 | 列入 G5 前工作，不放進本體 commit | §9.4 後續 |
+  -301: | **S7**（第 157 行）：若回滾：CI 與 go.mod 回到 1.27.3，GOTOOLCHAIN 相關改動一併回滾；安全部 7 日內重訂期限。禁止放寬門檻、關閉 required check、或無核准單先合併 | §7 已列回滾 sha256，含 GOTOOLCHAIN／斷言／README | §7 |
+  -302: | **S8**（第 158 行）：PR #37 等 CR-007 進 main 後再合。同步 main 用一般 merge，不 rebase（D-10；轉述第 2 項）。同步後須重取四綠；舊 run 44481880764 不得用於合併。若新 head 相對「main＋原測試改動」還有別的差異，須先送安全部重核 | 見 §9.1.1。同步後四個 check 要重綠，並請安全部與品保部重驗新 head | §9.1.1 |
+  -303: | **S9**（第 159 行）：SCR-053 須在 S2、S3 都證實 `GOTOOLCHAIN: local` 已生效後，才可在後續文件結案。不得只改註解、不設環境變數 | 三個 Go job 已設 job 層級 env，不是只改註解。結案時點在 S2、S3 取證之後 | §1.1、L1 記錄項、L8 |
+  +346: | **S1**（v0.2 第 152 行；v0.1 為第 151 行）：單一 commit（CR-007 本體；因 D-10 同步 main 而多出來的 merge commit 不計入「夾帶改動」）只處理 CR-007：`go.mod` 改 `go 1.27.4`、**不加** toolchain 行；`.github/workflows/ci-devsecops.yml` 三處 `go-version: "1.27.4"`，`check-latest: false` 與
+  +347: | **S2**（v0.2 第 153 行；v0.1 為第 152 行）：PR 最新 head 的四項 required checks 都要綠。三個 Go job 的 log 須為 `go1.27.4`；`govulncheck` exit 0；不得出現把工具鏈切到非 1.27.4 的 `switching to go`／`downloading go1.`。三個 Go job 須在 setup-go 之後加入斷言步驟「Assert Go toolchain is go1.2
+  +348: | **S3**（v0.2 第 154 行；v0.1 為第 153 行）：合併後 main push run 四項全綠，log 印出 `go1.27.4`，且 `GOTOOLCHAIN=local` 生效（沒有默默下載其他工具鏈） | §9.4 ⑫；L1、L3、L8 | 合併後取證 |
+  +349: | **S4**（v0.2 第 155 行；v0.1 為第 154 行）：G404 金絲雀：比照 CR-006 S4／CR-005 K4（workflow_dispatch 或不合併的分支，樣本沿用既有金絲雀）。合併後 7 日內完成。**推金絲雀分支前須經使用者核准**（不得以本檔或轉述取代）。預期 `sast-gosec` 紅燈（G404 HIGH、Issues 1、exit 1），取 run 與 log 後刪除分支並留證 | 分支名 `canary/cr007-g404-
+  +350: | **S5**（v0.2 第 156 行；v0.1 為第 155 行）：**（v0.2 建議拆分，標為安全部建議，非政策改寫。）** v0.1 原文：S3、S4 完成後改 03 號 §2、同步 01-ci-pipeline §2.1、根目錄 README 釘版句一併改（時點「S4 之後」）。**建議：** README 釘版句可隨本體 commit（符合 S1 允許的附帶文件；v0.1 已納入）。03 號 §2 與 01-ci-pipeline §2.1 在 **S3**（
+  +351: | **S6**（v0.2 第 157 行；v0.1 為第 156 行）：關閉 CR-006 留下的 S6：G5 部署清單改為「正式建置用的 Go 版本與 CI 相同（1.27.4）」，並附證據。不得繼續只寫 1.27.3 | 列入 G5 前工作，不放進本體 commit | §9.4 後續 |
+  +352: | **S7**（v0.2 第 158 行；v0.1 為第 157 行）：若回滾：CI 與 go.mod 回到 1.27.3，GOTOOLCHAIN 相關改動一併回滾；安全部 7 日內重訂期限。禁止放寬門檻、關閉 required check、或無核准單先合併 | §7 已列回滾 sha256，含 GOTOOLCHAIN／斷言／README | §7 |
+  +353: | **S8**（v0.2 第 159 行；v0.1 為第 158 行）：PR #37 等 CR-007 進 main 後再合。同步 main 用一般 merge，不 rebase（D-10；轉述第 2 項）。同步後須重取四綠；舊 run 44481880764 不得用於合併。若新 head 相對「main＋原測試改動」還有別的差異，須先送安全部重核 | 見 §9.1.1。同步後四個 check 要重綠，並請安全部與品保部重驗新 head | §9.1.1 |
+  +354: | **S9**（v0.2 第 160 行；v0.1 為第 159 行）：SCR-053 須在 S2、S3 都證實 `GOTOOLCHAIN: local` 已生效後，才可在後續文件結案。不得只改註解、不設環境變數 | 三個 Go job 已設 job 層級 env，不是只改註解。結案時點在 S2、S3 取證之後 | §1.1、L1／L8 判定項（品保 M2） |
+
+--- replace v0.1 L319-333 | v0.2 L370-386 | sec~ ## 9. 建議與核准 ---
+  -319: ### 9.2 對 39 號 §10 檢查清單的維運對照（第 188～200 行；安全部結果欄仍全部待填）
+  -321: | # | 39 號檢查項 | 維運對照（供安全部核對，不代打勾） |
+  -322: |---|---|---|
+  -323: | 1 | 草稿使用編號 CR-007；類型為標準變更 | 是；§檔頭與類型列 |
+  -324: | 2 | 擬議 go.mod 僅將 `go` 行改為 `1.27.4`，無 toolchain 行，模組圖無夾帶升級 | 是；`go mod tidy` 後 go.sum 不變 |
+  -325: | 3 | 擬議 workflow：三處 `go-version: "1.27.4"`；`check-latest: false`；setup-go SHA 未改；gosec 安裝與 h1 比對未改 | 是；§1.1 |
+  -326: | 4 | 三個 Go job 皆設 `GOTOOLCHAIN: local`（或等價、且覆蓋相同範圍） | 是：job 層級，不是 workflow 層級；secrets-gitleaks 未設 |
+  -327: | 5 | 是否補上 Go 版本斷言步驟；若有，失敗條件是否足夠（不是 go1.27.4 即失敗） | 已依安全部補充的 YAML 寫入；失敗條件為 `go env GOVERSION` 不等於 `go1.27.4`。**待 PR 實測** |
+  -328: | 6 | 未放寬 §4 門檻、未改 job 名、未把 required check 改為可略過、未改 ruleset | 是；本機未改 ruleset |
+  -329: | 7 | 範圍符合 S1；同一 commit 包含 go.mod 與三處 setup-go（及 GOTOOLCHAIN） | 本機 commit `97033905` 符合；另含兩個 README（§1.3） |
+  -330: | 8 | 回滾說明清楚（含 GOTOOLCHAIN） | §7 |
+  -331: | 9 | G404 金絲雀計畫符合 S4（含「推分支前須使用者核准」） | §9.4 ⑬ |
+  -332: | 10 | 文件影響清單含 03 號、01-ci-pipeline、根目錄 README、G5 清單（S5／S6），且不改寫歷史 evidence | 已列；01 草稿已備；未改歷史 evidence、未改 06-security 原檔 |
+  -333: | 11 | 安全部對擬議檔做 `sha256sum` 核對，並把草稿 SHA256SUMS 寫入後續確認檔 | 本目錄有 SHA256SUMS，供安全部核對 |
+  +370: ### 9.2 對 39 號 §10 檢查清單的核對結果（39 號 **v0.2** 第 210～220 行；v0.1 為第 188～200 行）
+  +372: 安全部已依 39 號 v0.2 出具書面結果（檔案與 sha256 見 §4）。下列「安全部結果」逐項引自該檔 §10，不是維運代打勾。本機驗證不能代替 CI。
+  +374: | # | 39 號檢查項 | 維運對照 | 安全部結果（39 號 v0.2） |
+  +375: |---|---|---|---|
+  +376: | 1 | 草稿使用編號 CR-007；類型為標準變更 | 是；§檔頭與類型列 | **PASS** |
+  +377: | 2 | 擬議 go.mod 僅將 `go` 行改為 `1.27.4`，無 toolchain 行，模組圖無夾帶升級 | 是；`go mod tidy` 後 go.sum 不變 | **PASS** |
+  +378: | 3 | 擬議 workflow：三處 `go-version: "1.27.4"`；`check-latest: false`；setup-go SHA 未改；gosec 安裝與 h1 比對未改 | 是；§1.1 | **PASS** |
+  +379: | 4 | 三個 Go job 皆設 `GOTOOLCHAIN: local`（或等價、且覆蓋相同範圍） | 是：job 層級，不是 workflow 層級；secrets-gitleaks 未設 | **PASS** |
+  +380: | 5 | 是否補上 Go 版本斷言步驟；若有，失敗條件是否足夠（不是 go1.27.4 即失敗） | 已依安全部補充的 YAML 寫入；失敗條件為 `go env GOVERSION` 不等於 `go1.27.4`。**待 PR 實測** | **PASS**（設計與本機模擬）；**待實測**（CI／L8） |
+  +381: | 6 | 未放寬 §4 門檻、未改 job 名、未把 required check 改為可略過、未改 ruleset | 是；本機未改 ruleset | **PASS**（就本機 commit／草稿而言） |
+  +382: | 7 | 範圍符合 S1；同一 commit 包含 go.mod 與三處 setup-go（及 GOTOOLCHAIN） | 本機 commit `97033905` 符合；另含兩個 README（§1.3） | **PASS**（附說明：4 檔含兩份 README 第 16 行，符合 S1 允許的附帶文件） |
+  +383: | 8 | 回滾說明清楚（含 GOTOOLCHAIN） | §7 | **PASS** |
+  +384: | 9 | G404 金絲雀計畫符合 S4（含「推分支前須使用者核准」） | §9.4 ⑬（v0.2 已補樣本路徑） | **PASS**（對 v0.1 計畫；樣本路徑為本 v0.2 增補） |
+  +385: | 10 | 文件影響清單含 03 號、01-ci-pipeline、根目錄 README、G5 清單（S5／S6），且不改寫歷史 evidence | 已列；01 草稿已備；未改歷史 evidence、未改 06-security 原檔 | **PASS**（附建議：README 時點見 S5） |
+  +386: | 11 | 安全部對擬議檔做 `sha256sum` 核對，並把草稿 SHA256SUMS 寫入後續確認檔 | v0.1 目錄 SHA256SUMS `a31ada44…20e6` 已由安全部核對全部 OK。本 v0.2 另有新 SUMS（取代該檔，備份為 SHA256SUMS.v0.1） | **PASS**（對 v0.1 SUMS） |
+
+--- replace v0.1 L337-337 | v0.2 L390-416 | sec~ ## 9. 建議與核准 ---
+  -337: 以 39 號 §9（第 165～182 行）為準，並加上本 CR 的 L1～L8。品保部詳細驗收條件待品保評估後補入。
+  +390: 以品保部 `/workspace/rebuild/cr-007-qa/品保部.md`（sha256 `7bc05b0b2d266be6bbea7dd7cbf52623c387a805e696f52fb63b5c68e960f81d`）**§2** 為準，並對照 39 號 v0.2 §9 與本 CR 的 L1～L8。下列 QA-CR007-1～17 與共通規則為逐字引入（品保 S4）。
+  +392: 39 號 §9 第 4 項（`go version -m`）：repo 的 CI 沒有 build 步驟，**CI 不適用**（品保建議 S3、QA-CR007-10 已寫）。若安全部另做本機建置，品保只核對其輸出為 go1.27.4。
+  +394: 共通規則（與 QA-CR006 相同）：每一條都要在 **PR 最新 head 的 run** 與 **合併後 main push run** 各取證一次（下稱「兩個 run」）；head 一變就重取（D-10）。本機結果不得替代 CI 結果。PR 的 `go-test-json` artifact 約 14 天到期，**品保在 run 完成當天下載並存證**（本次 §1 第 3 項就是因為過期而無法取得）。
+  +396: | ID | 對應 | 條件 | 證據 | 通過標準 |
+  +397: |---|---|---|---|---|
+  +398: | QA-CR007-1 | L1 | 三個有 setup-go 的 job（sast-gosec、sca-govulncheck、unit-test）都跑在 Go 1.27.4 | 兩個 run 三個 job 的 log 片段 | 每個 job 都有 `Setup go version spec 1.27.4`、`go version go1.27.4 linux/amd64`、`GOVERSION='go1.27.4'`、`GOROOT='/opt/hostedtoolc
+  +399: | QA-CR007-2 | L2 | 快取 key 改為 1.27.4 且 go.sum 雜湊不變 | 三個 job 的 `Cache hit for:`／`Cache is not found`／`Cache saved with key:` 行 | key 為 `setup-go-Linux-x64-ubuntu24-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b`；命
+  +400: | QA-CR007-3 | L3 | 沒有工具鏈自動切換或下載 | 兩個 run 三個 job **全 log** 以 `grep -cE 'switching to go\|downloading go1\.'` 計數 | 每個 job 都是 **0**（基準亦為 0） |
+  +401: | QA-CR007-4 | L4 | gosec 原始碼仍是 v2.30.0 | sast-gosec「Verify gosec module hash (CR-002)」步驟 | `mod	github.com/securego/gosec/v2	v2.30.0	h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0=` 與 `gosec h1 OK` 皆在；**不以 `gosec -version` 為證**，也**不以 h1 證明
+  +402: | QA-CR007-5 | L5 | gosec 指令與發現前後對照 | 變更前（merge-base main run）與變更後（兩個 run）的命令列與 Summary 並列 | 命令列仍為 `"$(go env GOPATH)/bin/gosec" -fmt=text -no-fail=false -severity=high -tests ./...`；**Issues 0、Nosec 0、exit 0**；Files／Lines 與基準相同（`00fedc2d` 
+  +403: | QA-CR007-6 | NFR-004 | 四個必要檢查全綠，名稱不變 | `gh pr checks <PR>`、`gh run view <run> --json jobs`（兩個 run） | secrets-gitleaks、sast-gosec、sca-govulncheck、unit-test 四項 success；名稱與 ruleset 24629805 的 required contexts 完全相同；不得有 `continue-on-error` 或新
+  +404: | QA-CR007-7 | L7 | 全部單元測試（含 -race）結果不變 | 兩個 run 的 artifact `go-test-json`（`gh run download -n go-test-json`），以 `jq` 統計；unit-test log 的 ENG-011 步驟 | 0 fail、0 skip；pass 數＝基準 **181**（含子測試；§1 第 5 項，名稱集合指紋 `fbf1bb17…8b59`；若 main 期間有新測試，以當時 merg
+  +405: | QA-CR007-8 | L7 | 14 個 CT 測試全過 | 同上 artifact 以 `jq` 篩 `^TestCT` 的 pass 事件 | TestCT_* pass **14**，0 fail |
+  +406: | QA-CR007-9 | — | 覆蓋率不低於現值 | CI 不產生覆蓋率，由品保在 PR head 與 merge commit 以 Go 1.27.4、`GOTOOLCHAIN=local` 實跑 `go test ./... -count=1 -coverpkg=./... -coverprofile=cov.out && go tool cover -func=cov.out \| tail -1` | 合計 ≥ **80.9%**（同一算法，不得拿不加 `-co
+  +407: | QA-CR007-10 | L6＋39 號 §9 | govulncheck 不再報 GO-2026-6859 | (a) 兩個 run 的 sca-govulncheck「Run govulncheck」步驟 log；(b)(c) 安全部依 39 號 §9 對同一 head 的獨立重跑，品保核對其輸出與 exit code | (a) **只看該步驟**，不是 dependency-review：`grep -c 'No vulnerabilities found\.'
+  +408: | QA-CR007-11 | L6 | SCA findings 前後對照 | 基準（§1 第 4 項，PR #37 的 run 44481880764 sca job）與兩個 run 的 govulncheck Symbol／package／module 三層計數並列；PR 上 dependency-review 結果 | 預期由「1／0／0」變「0／0／0」；**除 GO-2026-6859 消失以外的任何差異**都記錄並轉安全部。**不得以 main 的 run 41
+  +409: | QA-CR007-12 | SI-05 | go.mod、workflow 與 CR §1 一致 | PR head 與 merge commit 的 `go.mod`、workflow、README 兩檔；`git ls-tree -r --name-only` | go.mod 第 3 行 `go 1.27.4`、**無** `toolchain` 行；三處 `go-version: "1.27.4"`、`check-latest: false` 不變、setup-g
+  +410: | QA-CR007-13 | NFR-004 | ruleset 未變 | 推送前與合併後各取一次 `gh api repos/444112029012/short-url/rulesets/{24629805,24629854} \| jq -S 'del(._links, .current_user_can_bypass)'`，與快照 A（`/workspace/rebuild/cr-006/impact/qa-evidence-acceptance/pre-push-
+  +411: | QA-CR007-14 | S1 | diff 範圍與 CR 一致（單一 commit，**允許**後續一般 merge 同步） | `git diff --numstat <merge-base> <head>`；`git show --stat <commit>`；四檔 sha256；合併後 `git diff --numstat <merge^1> <merge>` | (i) 初次推送必須正好**一個** commit（擬議 `97033905`；若重做則綁新 S
+  +412: | QA-CR007-15 | — | 合併事實可追溯 | `gh pr view <PR> --json state,mergedAt,mergeCommit,mergedBy`；merge commit parent；合併那次 push 的 rule suite（`gh api …/rulesets/rule-suites?ref=refs/heads/main` 找 after_sha＝merge sha，再查 `…/rule-suites/{id}`） | merge
+  +413: | QA-CR007-16 | L8＋S3／S9 | 斷言步驟與 `GOTOOLCHAIN: local` 在 CI 生效（**待 PR 實測**） | 兩個 run 三個 job 的完整 log | (a) 三個 Go job 各有步驟「Assert Go toolchain is go1.27.4 (SCR-053)」，位於 setup-go 之後，結果 success；log 有 `go env GOVERSION=go1.27.4`；secrets-gitleaks 
+  +414: | QA-CR007-17 | S8 | PR #37 在本 CR 進 main 後的同步重驗 | PR #37 同步後新 head 的 run、`gh pr diff`、`go-test-json` | 同步用一般 merge（不 rebase、不 force push）；新 head 相對「main＋#37 原改動」**沒有別的差異**（原改動＝只新增 `internal/httpapi/method_not_allowed_test.go`，+69；若 head 又有新
+  +416: 取證時點見品保部 §2.3。本機結果不得替代 CI 結果。
+
+--- replace v0.1 L343-344 | v0.2 L422-423 | sec~ ## 9. 建議與核准 ---
+  -343: | ① | 各部門對本 v0.1 做影響分析 | 企劃／設計／研發／安全／品保 | 本 CR v0.1 送出 | 綁定本檔 sha256 的評估 |
+  -344: | ② | 安全部依 39 號 §10 核對本草稿，必要時小版修訂 39 號 | 安全部 | ① | 39 號核對結果或修訂 |
+  +422: | ① | 各部門對本 CR 做影響分析（v0.1 已完成；v0.2 之重新確認見 §4.1） | 企劃／設計／研發／安全／品保 | 本 CR 送出 | 綁定當時正文 sha256 的評估 |
+  +423: | ② | 安全部依 39 號 §10 核對草稿（對 v0.1 已出具 39 號 v0.2；對 v0.2 之確認見 §4.1） | 安全部 | ① | 39 號核對結果或修訂 |
+
+--- replace v0.1 L355-356 | v0.2 L434-435 | sec~ ## 9. 建議與核准 ---
+  -355: | ⑬ | G404 金絲雀（S4）：合併後 7 日內；分支 `canary/cr007-g404-red`；**推分支前**使用者在維運部聊天核准並綁定 SHA；紅燈（G404 HIGH、Issues 1、exit 1）後刪分支；記載 `ls-remote` 確認不存在的時間（與刪除操作時間分開） | 維運（執行）、安全（覆核）、使用者（核准推分支） | ⑫＋使用者核准 | 紅燈 run／log、分支已刪證明 |
+  -356: | ⑭ | 更新 `docs/09-cicd-env/01-ci-pipeline-v0.2.md` §2.1（以 v0.2.6 草稿為底補合併 SHA／run）、證據 `docs/09-cicd-env/evidence/cr-007/` 入庫（文件 PR，推送須使用者核准）；本機新增 `env-go1274.sh`。03 號改版由安全部依 S5 辦理，維運不改 `docs/06-security` 原檔 | 維運部 | ⑫（S5 文件在 S4 之後） | 文件 PR；環境
+  +434: | ⑬ | G404 金絲雀（S4）：合併後 7 日內；分支 `canary/cr007-g404-red`（**尚未建立、尚未推送**）；樣本在該分支上的路徑為 `internal/cr007canary/canary.go`。本機已先產生樣本：`/workspace/rebuild/cr-007/evidence-canary-g404-sample/internal/cr007canary/canary.go`，sha256 `85a5477ceda79813088f1
+  +435: | ⑭ | 更新 `docs/09-cicd-env/01-ci-pipeline-v0.2.md` §2.1（以 v0.2.6 草稿為底補合併 SHA／run）、證據 `docs/09-cicd-env/evidence/cr-007/` 入庫（文件 PR，推送須使用者核准）；本機新增 `env-go1274.sh`。03 號改版由安全部依 S5 辦理，維運不改 `docs/06-security` 原檔。39 號 v0.2 S5 **建議** 03／01 在 S3 之後即
+
+--- replace v0.1 L364-372 | v0.2 L443-454 | sec~ ## 9. 建議與核准 ---
+  -364: | 項 | 內容 | v0.1 狀態 |
+  -365: |---|---|---|
+  -366: | 1 | 安全部依 39 號 §10 核對本 v0.1（含 SHA256SUMS） | **待確認** |
+  -367: | 2 | 各部門影響分析 | **待確認** |
+  -368: | 3 | README 釘版句納入本體同一 commit，與 S5「S4 之後」時點是否接受 | **待確認**（維運建議維持同一 commit，見 §1.3） |
+  -369: | 4 | 斷言步驟在 CI 的實跑結果（L8） | **待 PR 實測** |
+  -370: | 5 | 使用者拍板與推送／金絲雀核准（維運部聊天、綁定 SHA） | **待確認** |
+  -371: | 6 | 39 號與證據目錄尚未入 origin/main | **維持**（入庫由總協調／安全部安排；維運不改 06-security 原檔） |
+  -372: | 7 | L5 Files／Lines、L7 CI pass 數的 merge-base 基準，於推送前自當時 main run 重取 | **待取證**（本機測試數不得代替） |
+  +443: | 項 | 內容 | v0.2 狀態 |
+  +444: |---|---|---|
+  +445: | 1 | 安全部依 39 號 §10 核對 CR v0.1（含當時 SHA256SUMS） | **已完成**：39 號 v0.2（sha256 `03ec986f…4f9e`）書面同意進入 PR 階段，必改項無；§10 第 1～11 項結果見 §9.2。對本 v0.2 的重新確認見 §4.1 |
+  +446: | 2 | 各部門對 v0.1 的影響分析 | **已完成**（路徑與 sha256 見 §4）。對 v0.2 須重新確認的項目見 §4.1 |
+  +447: | 3 | README 釘版句納入本體同一 commit | **安全部已接受**（39 號 v0.2 S5）；審查部 S1 傾向接受。維持同一 commit |
+  +448: | 4 | 斷言步驟在 CI 的實跑結果（L8）與 `GOTOOLCHAIN: local` 在 Actions 是否生效 | **待 PR 實測**（維持安全部 (a)；本機不能代替） |
+  +449: | 5 | 使用者拍板，以及推送／開 PR／金絲雀核准 | **待確認**。t432s1679（2026-11-19 16:01）只是 Grok Bot 轉述，不得當作核准；須使用者在維運部聊天室以自己的話、綁定當時完整 SHA 的原話。原話尚未取得 |
+  +450: | 6 | 39 號、go-2026-6859 證據、cr-007-review 證據、本 CR 目錄尚未入 origin/main | **維持**（入庫由總協調／安全部安排；維運不改 06-security 原檔）。**簽核呈報須寫明審查對照的是本機雜湊**（審查部 S4） |
+  +451: | 7 | L5 Files／Lines、L7 pass 數的 merge-base 基準 | **L5 已取證**：run 41777183872 log 為 57／7485（維運 `gh run view --log`）。**L7 CI artifact 已過期**（total_count=0），基準以品保本機重跑 181 為準，PR 時再取 CI artifact。**推送前若 main 前進，須再取**（審查部 S3） |
+  +452: | 8 | 39 號 v0.2 S5 建議：03 號 §2 與 01-ci-pipeline §2.1 在 S3 之後即可改，不必等 S4（等 S4 亦接受） | **待確認**（需企劃部知悉、審查部表示；維運尚未把 ⑭ 改成已定案的新時點） |
+  +453: | 9 | 預先核准清單：CR-007 結案後建議把「Go 修補版精確釘版升級」寫進該清單 | **待確認**。建立清單屬流程變更，須使用者拍板（審查部 S6）。清單目前不存在 |
+  +454: | 10 | G404 樣本具體路徑（審查部 S7） | **本 v0.2 已寫明**（§9.4 ⑬）；本機樣本已產生並計算 sha256；未建分支、未推送 |
+
+--- insert v0.1 L379-378 | v0.2 L461-461 | sec~ ## 10. 修訂紀錄 ---
+  +461: | v0.2 | 2026-11-19 | 維運部 | 處理審查部退回 CR007-R1 與各部門評估。v0.1 原檔與既有證據未覆蓋；另存 `CR-007-ci-go-1.27.4-v0.1.bak.md`（sha256 仍為 `2e367133…f2de`）與 `SHA256SUMS.v0.1`（`a31ada44…20e6`）。主要改動：（1）§4 填入企劃／設計／研發／品保逐字列與安全部 39 號 v0.2 書面結論，並加審查列；新增 §4.1 各部門對 v0.2 須
+
+===== L1-L8 SIDE BY SIDE =====
+======================================== L1
+v0.1 None
+MISSING
+v0.2 None
+MISSING
+SAME
+======================================== L2
+v0.1 None
+MISSING
+v0.2 None
+MISSING
+SAME
+======================================== L3
+v0.1 None
+MISSING
+v0.2 None
+MISSING
+SAME
+======================================== L4
+v0.1 None
+MISSING
+v0.2 None
+MISSING
+SAME
+======================================== L5
+v0.1 None
+MISSING
+v0.2 None
+MISSING
+SAME
+======================================== L6
+v0.1 None
+MISSING
+v0.2 None
+MISSING
+SAME
+======================================== L7
+v0.1 None
+MISSING
+v0.2 None
+MISSING
+SAME
+======================================== L8
+v0.1 None
+MISSING
+v0.2 None
+MISSING
+SAME

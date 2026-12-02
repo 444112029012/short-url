@@ -1,0 +1,23 @@
+# head c2fe8e72 *.go 檢索（不使用 ^ 錨定）
+\.Mount\( => 0 筆
+middleware\. => 0 筆
+go-chi/chi/v5/middleware => 0 筆
+Compress => 0 筆
+NewCompressor => 0 筆
+MethodNotAllowed\( => 0 筆
+\.Query\( => 2 筆
+"QUERY" => 0 筆
+Header\(\)\.(Get|Values)\("Allow"\) => 0 筆
+Header\.(Get|Values)\("Allow"\) => 0 筆
+ClientIPFrom => 0 筆
+chi\. => 4 筆
+# chi 符號使用
+internal/httpapi/adapter.go:125:chi.URLParam
+internal/httpapi/adapter.go:132:chi.URLParam
+internal/httpapi/adapter.go:140:chi.URLParam
+internal/httpapi/router.go:27:chi.NewRouter
+# 405 相關測試斷言
+internal/integration/security_headers_test.go:191:	add("DELETE create route 405", http.StatusMethodNotAllowed, "", cacheAbsent, res, body)
+internal/httpapi/security_headers_test.go:68:	if method.Code != http.StatusMethodNotAllowed {
+internal/infra/sqlite/store_test.go:80:	rows, err := store.db.Query(`SELECT name FROM pragma_table_info('url_mapping')`)
+internal/integration/api_test.go:238:	rows, err := db.Query(`SELECT name FROM pragma_table_info('url_mapping')`)

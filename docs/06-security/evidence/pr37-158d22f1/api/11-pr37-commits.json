@@ -1,0 +1,253 @@
+[
+  {
+    "sha": "2921d698328a7fd4b5f589f98f251d61a99ae3b5",
+    "node_id": "C_kwDOU--etdoAKDI5MjFkNjk4MzI4YTdmZDRiNWY1ODlmOThmMjUxZDYxYTk5YWUzYjU",
+    "commit": {
+      "author": {
+        "name": "YSW",
+        "email": "144210461+444112029012@users.noreply.github.com",
+        "date": "2026-11-04T05:07:44Z"
+      },
+      "committer": {
+        "name": "YSW",
+        "email": "144210461+444112029012@users.noreply.github.com",
+        "date": "2026-11-04T05:07:44Z"
+      },
+      "message": "test: 新增 UT-HR-405-ALLOW 驗證 405 Allow 標頭 (ENG-020)\n\n對已註冊路由以不允許方法請求時須回 405，且 Allow 標頭只列實際註冊的\n方法、數量正確且無重複。chi v5.3.0 在 /health 同時命中靜態與\n/{shortCode} 參數路由時回 \"Allow: GET\" 兩次；v5.4.0 已去重。\n\nSEC-010 ENG-020",
+      "tree": {
+        "sha": "96b9b9d85923f1623be41af5caa26491f61378fa",
+        "url": "https://api.github.com/repos/444112029012/short-url/git/trees/96b9b9d85923f1623be41af5caa26491f61378fa"
+      },
+      "url": "https://api.github.com/repos/444112029012/short-url/git/commits/2921d698328a7fd4b5f589f98f251d61a99ae3b5",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/444112029012/short-url/commits/2921d698328a7fd4b5f589f98f251d61a99ae3b5",
+    "html_url": "https://github.com/444112029012/short-url/commit/2921d698328a7fd4b5f589f98f251d61a99ae3b5",
+    "comments_url": "https://api.github.com/repos/444112029012/short-url/commits/2921d698328a7fd4b5f589f98f251d61a99ae3b5/comments",
+    "author": {
+      "login": "444112029012",
+      "id": 144210461,
+      "node_id": "U_kgDOCJh6HQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/444112029012",
+      "html_url": "https://github.com/444112029012",
+      "followers_url": "https://api.github.com/users/444112029012/followers",
+      "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+      "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+      "organizations_url": "https://api.github.com/users/444112029012/orgs",
+      "repos_url": "https://api.github.com/users/444112029012/repos",
+      "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/444112029012/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "444112029012",
+      "id": 144210461,
+      "node_id": "U_kgDOCJh6HQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/444112029012",
+      "html_url": "https://github.com/444112029012",
+      "followers_url": "https://api.github.com/users/444112029012/followers",
+      "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+      "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+      "organizations_url": "https://api.github.com/users/444112029012/orgs",
+      "repos_url": "https://api.github.com/users/444112029012/repos",
+      "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/444112029012/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "00fedc2d131b58e23961df6f410776fc39dd280f",
+        "url": "https://api.github.com/repos/444112029012/short-url/commits/00fedc2d131b58e23961df6f410776fc39dd280f",
+        "html_url": "https://github.com/444112029012/short-url/commit/00fedc2d131b58e23961df6f410776fc39dd280f"
+      }
+    ]
+  },
+  {
+    "sha": "80bac18a9ce721cc6303194bbbd0e7a3b90adebe",
+    "node_id": "C_kwDOU--etdoAKDgwYmFjMThhOWNlNzIxY2M2MzAzMTk0YmJiZDBlN2EzYjkwYWRlYmU",
+    "commit": {
+      "author": {
+        "name": "YSW",
+        "email": "144210461+444112029012@users.noreply.github.com",
+        "date": "2026-11-04T05:26:08Z"
+      },
+      "committer": {
+        "name": "YSW",
+        "email": "144210461+444112029012@users.noreply.github.com",
+        "date": "2026-11-04T05:26:08Z"
+      },
+      "message": "test: UT-HR-405-ALLOW 補 QUERY 與空主體斷言 (ENG-020)\n\n依 PR37-R2 (a)：新增 QUERY /health 案例（期望 Allow: GET，涵蓋 v5.3.0\nAllow 缺漏情境），斷言 405 主體為空、無 Content-Type（README 第 68 行）。\n依 S1：斷言 Allow 標頭只有一行。\n\nSEC-010 ENG-020",
+      "tree": {
+        "sha": "4082a6dac486952998af28d94111440b0d564f64",
+        "url": "https://api.github.com/repos/444112029012/short-url/git/trees/4082a6dac486952998af28d94111440b0d564f64"
+      },
+      "url": "https://api.github.com/repos/444112029012/short-url/git/commits/80bac18a9ce721cc6303194bbbd0e7a3b90adebe",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/444112029012/short-url/commits/80bac18a9ce721cc6303194bbbd0e7a3b90adebe",
+    "html_url": "https://github.com/444112029012/short-url/commit/80bac18a9ce721cc6303194bbbd0e7a3b90adebe",
+    "comments_url": "https://api.github.com/repos/444112029012/short-url/commits/80bac18a9ce721cc6303194bbbd0e7a3b90adebe/comments",
+    "author": {
+      "login": "444112029012",
+      "id": 144210461,
+      "node_id": "U_kgDOCJh6HQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/444112029012",
+      "html_url": "https://github.com/444112029012",
+      "followers_url": "https://api.github.com/users/444112029012/followers",
+      "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+      "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+      "organizations_url": "https://api.github.com/users/444112029012/orgs",
+      "repos_url": "https://api.github.com/users/444112029012/repos",
+      "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/444112029012/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "444112029012",
+      "id": 144210461,
+      "node_id": "U_kgDOCJh6HQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/444112029012",
+      "html_url": "https://github.com/444112029012",
+      "followers_url": "https://api.github.com/users/444112029012/followers",
+      "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+      "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+      "organizations_url": "https://api.github.com/users/444112029012/orgs",
+      "repos_url": "https://api.github.com/users/444112029012/repos",
+      "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/444112029012/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2921d698328a7fd4b5f589f98f251d61a99ae3b5",
+        "url": "https://api.github.com/repos/444112029012/short-url/commits/2921d698328a7fd4b5f589f98f251d61a99ae3b5",
+        "html_url": "https://github.com/444112029012/short-url/commit/2921d698328a7fd4b5f589f98f251d61a99ae3b5"
+      }
+    ]
+  },
+  {
+    "sha": "158d22f17be9b9ff813c70ebd96800bbd617c343",
+    "node_id": "C_kwDOU--etdoAKDE1OGQyMmYxN2JlOWI5ZmY4MTNjNzBlYmQ5NjgwMGJiZDYxN2MzNDM",
+    "commit": {
+      "author": {
+        "name": "YSW",
+        "email": "144210461+444112029012@users.noreply.github.com",
+        "date": "2026-12-01T05:27:22Z"
+      },
+      "committer": {
+        "name": "YSW",
+        "email": "144210461+444112029012@users.noreply.github.com",
+        "date": "2026-12-01T05:27:22Z"
+      },
+      "message": "Merge branch 'main' into test/ENG-020-405-allow-header\n\nSEC-010 ENG-020",
+      "tree": {
+        "sha": "9a1ee6cb54eb6586e5667a401eec8059a6c8076e",
+        "url": "https://api.github.com/repos/444112029012/short-url/git/trees/9a1ee6cb54eb6586e5667a401eec8059a6c8076e"
+      },
+      "url": "https://api.github.com/repos/444112029012/short-url/git/commits/158d22f17be9b9ff813c70ebd96800bbd617c343",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/444112029012/short-url/commits/158d22f17be9b9ff813c70ebd96800bbd617c343",
+    "html_url": "https://github.com/444112029012/short-url/commit/158d22f17be9b9ff813c70ebd96800bbd617c343",
+    "comments_url": "https://api.github.com/repos/444112029012/short-url/commits/158d22f17be9b9ff813c70ebd96800bbd617c343/comments",
+    "author": {
+      "login": "444112029012",
+      "id": 144210461,
+      "node_id": "U_kgDOCJh6HQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/444112029012",
+      "html_url": "https://github.com/444112029012",
+      "followers_url": "https://api.github.com/users/444112029012/followers",
+      "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+      "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+      "organizations_url": "https://api.github.com/users/444112029012/orgs",
+      "repos_url": "https://api.github.com/users/444112029012/repos",
+      "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/444112029012/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "444112029012",
+      "id": 144210461,
+      "node_id": "U_kgDOCJh6HQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/444112029012",
+      "html_url": "https://github.com/444112029012",
+      "followers_url": "https://api.github.com/users/444112029012/followers",
+      "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+      "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+      "organizations_url": "https://api.github.com/users/444112029012/orgs",
+      "repos_url": "https://api.github.com/users/444112029012/repos",
+      "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/444112029012/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "80bac18a9ce721cc6303194bbbd0e7a3b90adebe",
+        "url": "https://api.github.com/repos/444112029012/short-url/commits/80bac18a9ce721cc6303194bbbd0e7a3b90adebe",
+        "html_url": "https://github.com/444112029012/short-url/commit/80bac18a9ce721cc6303194bbbd0e7a3b90adebe"
+      },
+      {
+        "sha": "90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+        "url": "https://api.github.com/repos/444112029012/short-url/commits/90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+        "html_url": "https://github.com/444112029012/short-url/commit/90e55d61aea20d0a6eb021872ae8557a6c6b84ae"
+      }
+    ]
+  }
+]

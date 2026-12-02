@@ -1,0 +1,5 @@
+ecd80bd01a002c489acd1b177feb665d330db9defb3b4290dd2b5ab6730464f4  24-security-gitleaks-h1-ruling-and-gotxt-rename.md
+acf1d8396d376cb35fdbc77e1e68d66edbb8e8b30c27c76488c18e468ca80711  01-h1-public-compare.txt
+72e3e650ddb0b30da99e8d28cf74607edf2c44cfa1c0cc9e08a1c551aef722a0  02-local-only-exclude-list.txt
+9d092a007b6af09b6ecb78e6189e9d9940d955a34b88e90a0d722ce252386ce2  03-gitleaks-before.txt
+c9167de2f27f9dd6377e57fac48a274c9f72a066e5a6c3fd68a77dc6a0c78532  04-gitleaks-after.txt

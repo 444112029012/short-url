@@ -1,0 +1,30 @@
+# Chapter-level closeout manifest for docs/06-security/ — written by evidence 24 號 follow-up (CR-007 docs closeout)
+# Original docs/06-security/SHA256SUMS (main f2b13c86, 7 lines) sha256 (unchanged, not modified): 7b1b6c3dbfe5287a9ccf877355627a154f75f90cd829b687ea13c3d274a4f01d
+# This file does not replace the original SHA256SUMS and is not listed in it. No document cites the original's sha256 (rg over docs/ and read-only trees, 2026-12-02).
+# The original's last line (README.md) still carries main's value fd7a597a… and no longer matches the current index; that line is superseded by section A below. The other 6 original lines are unchanged and still verify.
+# Verify (run inside docs/06-security/): sha256sum -c SHA256SUMS.closeout-24
+# Not listed on purpose: the 5 local-only files (evidence/pr39-b0da9eda/02-local-only-exclude-list.txt) so that -c passes inside the repo; the three .go -> .go.txt evidence files (covered by evidence/*/SHA256SUMS.rename-24; the original chapter SUMS never listed them); evidence/ (own SUMS per directory).
+# Created: 2026-12-02 10:17:17 Asia/Taipei (UTC+8, from date)
+
+# A. The 7 files listed in the original SHA256SUMS, current sha (README.md changed: fd7a597a… -> current)
+2936baec4ff6d20474a4b31a30e9820e8a3a1177de17544518dd20179d58d598  36-cr-006-pr31-m5-s2-confirmation-v0.1.1.md
+2b7ade2fa8d929ffb5a242c1794605f5b4471c5a9db69ac912168d1f7b2e4b4e  36-cr-006-pr31-m5-s2-confirmation-v0.1.2.md
+b7472dbd9cb3e957a06a2b4584dc693a63556ad11e50fded5e22f443d4ca8c57  36-cr-006-pr31-m5-s2-confirmation-v0.1.md
+9cacd4682464d8e5e3e87e72e9e047919da012826acbb13d6de5a2f093b2d4e4  37-cr-006-post-merge-confirmation-v0.1.2.md
+b1c17b03b6b296ff8160d5c3fe1e86059d7c7cc7b7cb218a30b17dda760e9c8e  37-cr-006-post-merge-confirmation-v0.1.md
+db9300847fb2fecd06e868bc85f71a8d4c46ae855c7ced913fd1e0f4b7c19652  38-cr-006-m5-gitleaks-false-positive-ruling-v0.1.md
+d683b461644531043ae0a0fac7d57f9391c8f8d9a58904697506adb16afe198f  README.md
+
+# B. Snapshots added by this closeout (frozen under D-25; same convention as the 36/37 snapshots listed in the original)
+8e953005347c5146d12fae6d2fb267b143642137128deaf595b3581e667d4640  03-ci-security-gates-v0.3.11-snapshot.md
+b43b03f2e25c417097f5cc40c274051cf698af71aeed07f5dcf78ce34fe8d666  03-ci-security-gates-v0.3.12-snapshot.md
+a207a86d67bf834eabb006660705a6684698cb85e8a15fed22feab3918dee30b  05-residual-risk-register-v0.1.15-snapshot.md
+94fd2f88f98667d1cf725431172f8baf12cd36eea83da84e1613fb603f18d579  39-cr-007-go-1274-toolchain-security-opinion-v0.1-snapshot.md
+03ec986f4cab377a90b83fa7114624d03702485177568e8299cb29d456474f9e  39-cr-007-go-1274-toolchain-security-opinion-v0.2-snapshot.md
+35766d4afc3f9d16535b68176ceb4ad44b04eeeb04cc5b58b1d7e517a75b740a  39-cr-007-go-1274-toolchain-security-opinion-v0.3-snapshot.md
+8dc4334effe4ffe9cbe6241dcc7b8ef9d504f2e9b09bec4a52b0dddf5c4a3d00  README-v0.41-snapshot.md
+
+# C. Living documents revised by this closeout (point-in-time; later versions need their own manifest)
+8999506c2f2f9f5e66a49f047a3a5e57c3fc36157bd1d3d2969416952303a787  03-ci-security-gates-v0.3.md
+0e222b6c0b5687179384402c6a29c49666f38ad790b68d77c66a46a11d3d7b91  05-residual-risk-register-v0.1.md
+72f1e10fe3b9376518fb9bd63c70dec4829135060c7e4b14e220b107c5902b0f  39-cr-007-go-1274-toolchain-security-opinion-v0.1.md

@@ -1,0 +1,8 @@
+time=2026-11-19 16:53:14 CST (Asia/Taipei, UTC+8)
+binary=/tmp/cr007-clean-gopath/gopath/bin/gosec
+built_with=go1.27.4
+mod=github.com/securego/gosec/v2 v2.30.0
+h1=h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0=
+h1_expected=h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0=
+result=OK
+not_used=/home/box/go/bin/gosec (v2.21.4, go1.24.4) — wrong version, ignored

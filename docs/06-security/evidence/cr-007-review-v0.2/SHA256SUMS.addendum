@@ -1,0 +1,7 @@
+# Addendum to evidence/cr-007-review-v0.2/ — new files after the original SHA256SUMS
+# Original SHA256SUMS sha256 (unchanged, not modified):
+# ca4519488389c252546a18220931cecced55a511f840f04a918c9955efc5722b
+# This addendum does not replace the original SHA256SUMS and is not listed in it.
+# Created: 2026-11-19 17:03:54 CST (Asia/Taipei, UTC+8, from date)
+
+2c8fe9993ce1694898d51030b4bc74eb6c8ed2c5d05ee6dec502c9d2413d6bf3  12-security-written-confirmation-CR-007-v0.2.md

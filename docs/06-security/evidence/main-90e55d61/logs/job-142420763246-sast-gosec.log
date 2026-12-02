@@ -1,0 +1,413 @@
+2026-12-01T05:23:57.6763880Z Current runner version: '2.338.2'
+2026-12-01T05:23:57.6790305Z ##[group]Runner Image Provisioner
+2026-12-01T05:23:57.6791262Z Hosted Compute Agent
+2026-12-01T05:23:57.6791861Z Version: 20261111.635
+2026-12-01T05:23:57.6792465Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-01T05:23:57.6793198Z Build Date: 2026-11-11T01:49:01Z
+2026-12-01T05:23:57.6793846Z Worker ID: {39ffbb41-afaa-4a80-b7e6-8ae560c9bedd}
+2026-12-01T05:23:57.6794567Z Region: eastus2
+2026-12-01T05:23:57.6795164Z Cloud: Azure
+2026-12-01T05:23:57.6795671Z ##[endgroup]
+2026-12-01T05:23:57.6797364Z ##[group]Operating System
+2026-12-01T05:23:57.6798029Z Ubuntu
+2026-12-01T05:23:57.6798513Z 26.04.1
+2026-12-01T05:23:57.6799051Z LTS
+2026-12-01T05:23:57.6799542Z ##[endgroup]
+2026-12-01T05:23:57.6800092Z ##[group]Runner Image
+2026-12-01T05:23:57.6800663Z Image: ubuntu-26.04
+2026-12-01T05:23:57.6801187Z Version: 20261122.9.1
+2026-12-01T05:23:57.6802448Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-01T05:23:57.6804446Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-01T05:23:57.6805352Z ##[endgroup]
+2026-12-01T05:23:57.6806571Z ##[group]GITHUB_TOKEN Permissions
+2026-12-01T05:23:57.6809046Z Contents: read
+2026-12-01T05:23:57.6809590Z Metadata: read
+2026-12-01T05:23:57.6810183Z PullRequests: read
+2026-12-01T05:23:57.6810761Z ##[endgroup]
+2026-12-01T05:23:57.6813259Z Secret source: Actions
+2026-12-01T05:23:57.6814124Z Cache mode: write
+2026-12-01T05:23:57.6815083Z Prepare workflow directory
+2026-12-01T05:23:57.7178170Z Prepare all required actions
+2026-12-01T05:23:57.7247417Z Getting action download info
+2026-12-01T05:23:57.9785677Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-01T05:23:58.0618313Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+2026-12-01T05:23:58.3664485Z Complete job name: sast-gosec
+2026-12-01T05:23:58.4463233Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-01T05:23:58.4464309Z with:
+2026-12-01T05:23:58.4464892Z   repository: 444112029012/short-url
+2026-12-01T05:23:58.4469251Z   token: ***
+2026-12-01T05:23:58.4469863Z   ssh-strict: true
+2026-12-01T05:23:58.4470362Z   ssh-user: git
+2026-12-01T05:23:58.4470853Z   persist-credentials: true
+2026-12-01T05:23:58.4471431Z   clean: true
+2026-12-01T05:23:58.4471969Z   sparse-checkout-cone-mode: true
+2026-12-01T05:23:58.4472548Z   fetch-depth: 1
+2026-12-01T05:23:58.4473053Z   fetch-tags: false
+2026-12-01T05:23:58.4473563Z   show-progress: true
+2026-12-01T05:23:58.4474082Z   lfs: false
+2026-12-01T05:23:58.4474554Z   submodules: false
+2026-12-01T05:23:58.4475125Z   set-safe-directory: true
+2026-12-01T05:23:58.4475696Z   allow-unsafe-pr-checkout: false
+2026-12-01T05:23:58.4476476Z env:
+2026-12-01T05:23:58.4477092Z   GOTOOLCHAIN: local
+2026-12-01T05:23:58.4477677Z ##[endgroup]
+2026-12-01T05:23:58.7141336Z Syncing repository: 444112029012/short-url
+2026-12-01T05:23:58.7145088Z ##[group]Getting Git version info
+2026-12-01T05:23:58.7146473Z Working directory is '/home/runner/work/short-url/short-url'
+2026-12-01T05:23:58.7148917Z [command]/usr/bin/git version
+2026-12-01T05:23:58.7176336Z git version 2.56.1
+2026-12-01T05:23:58.7195602Z ##[endgroup]
+2026-12-01T05:23:58.7222618Z Temporarily overriding HOME='/home/runner/work/_temp/8d8a18d8-e2af-4fa6-bfcd-a97a3edd6f62' before making global git config changes
+2026-12-01T05:23:58.7225705Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T05:23:58.7228335Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+2026-12-01T05:23:58.7307541Z Deleting the contents of '/home/runner/work/short-url/short-url'
+2026-12-01T05:23:58.7323266Z ##[group]Initializing the repository
+2026-12-01T05:23:58.7330333Z [command]/usr/bin/git init /home/runner/work/short-url/short-url
+2026-12-01T05:23:58.7467018Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-01T05:23:58.7469283Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-01T05:23:58.7470937Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-01T05:23:58.7472260Z hint: call:
+2026-12-01T05:23:58.7474319Z hint:
+2026-12-01T05:23:58.7475872Z hint: 	git config --global init.defaultBranch <name>
+2026-12-01T05:23:58.7477902Z hint:
+2026-12-01T05:23:58.7479836Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-01T05:23:58.7482758Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-01T05:23:58.7484087Z hint:
+2026-12-01T05:23:58.7484910Z hint: 	git branch -m <name>
+2026-12-01T05:23:58.7485898Z hint:
+2026-12-01T05:23:58.7487145Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-01T05:23:58.7488702Z Initialized empty Git repository in /home/runner/work/short-url/short-url/.git/
+2026-12-01T05:23:58.7497579Z [command]/usr/bin/git remote add origin https://github.com/444112029012/short-url
+2026-12-01T05:23:58.7553945Z ##[endgroup]
+2026-12-01T05:23:58.7558862Z ##[group]Disabling automatic garbage collection
+2026-12-01T05:23:58.7559795Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-01T05:23:58.7649993Z ##[endgroup]
+2026-12-01T05:23:58.7651715Z ##[group]Setting up auth
+2026-12-01T05:23:58.7653099Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T05:23:58.7691794Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T05:23:58.8241557Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T05:23:58.8280654Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T05:23:58.8496622Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T05:23:58.8527272Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T05:23:58.8750951Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-01T05:23:58.8791980Z ##[endgroup]
+2026-12-01T05:23:58.8793590Z ##[group]Fetching the repository
+2026-12-01T05:23:58.8801450Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +90e55d61aea20d0a6eb021872ae8557a6c6b84ae:refs/remotes/origin/main
+2026-12-01T05:23:59.2202107Z From https://github.com/444112029012/short-url
+2026-12-01T05:23:59.2204860Z  * [new ref]         90e55d61aea20d0a6eb021872ae8557a6c6b84ae -> origin/main
+2026-12-01T05:23:59.2210742Z ##[endgroup]
+2026-12-01T05:23:59.2212661Z ##[group]Determining the checkout info
+2026-12-01T05:23:59.2215155Z ##[endgroup]
+2026-12-01T05:23:59.2216532Z [command]/usr/bin/git sparse-checkout disable
+2026-12-01T05:23:59.2267004Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-01T05:23:59.2300331Z ##[group]Checking out the ref
+2026-12-01T05:23:59.2303355Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-01T05:23:59.2725477Z Switched to a new branch 'main'
+2026-12-01T05:23:59.2729246Z branch 'main' set up to track 'origin/main'.
+2026-12-01T05:23:59.2738473Z ##[endgroup]
+2026-12-01T05:23:59.2783398Z [command]/usr/bin/git log -1 --format=%H
+2026-12-01T05:23:59.2805159Z 90e55d61aea20d0a6eb021872ae8557a6c6b84ae
+2026-12-01T05:23:59.3173624Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+2026-12-01T05:23:59.3175605Z with:
+2026-12-01T05:23:59.3176737Z   go-version: 1.27.4
+2026-12-01T05:23:59.3178222Z   check-latest: false
+2026-12-01T05:23:59.3188924Z   token: ***
+2026-12-01T05:23:59.3189935Z   cache: true
+2026-12-01T05:23:59.3190977Z env:
+2026-12-01T05:23:59.3191968Z   GOTOOLCHAIN: local
+2026-12-01T05:23:59.3193045Z ##[endgroup]
+2026-12-01T05:23:59.4587088Z Setup go version spec 1.27.4
+2026-12-01T05:23:59.4609765Z Found in cache @ /opt/hostedtoolcache/go/1.27.4/x64
+2026-12-01T05:23:59.4613234Z (node:2397) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T05:23:59.4617259Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T05:23:59.4619662Z Added go to the path
+2026-12-01T05:23:59.4620881Z Successfully set up Go version 1.27.4
+2026-12-01T05:23:59.5307934Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+2026-12-01T05:23:59.5364049Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+2026-12-01T05:23:59.5461864Z /home/runner/go/pkg/mod
+2026-12-01T05:23:59.5478938Z /home/runner/.cache/go-build
+2026-12-01T05:23:59.6508763Z Cache is not found
+2026-12-01T05:23:59.6544862Z go version go1.27.4 linux/amd64
+2026-12-01T05:23:59.6546558Z 
+2026-12-01T05:23:59.6548371Z ##[group]go env
+2026-12-01T05:23:59.7819603Z AR='ar'
+2026-12-01T05:23:59.7820943Z CC='gcc'
+2026-12-01T05:23:59.7822329Z CGO_CFLAGS='-O2 -g'
+2026-12-01T05:23:59.7823716Z CGO_CPPFLAGS=''
+2026-12-01T05:23:59.7824795Z CGO_CXXFLAGS='-O2 -g'
+2026-12-01T05:23:59.7825898Z CGO_ENABLED='1'
+2026-12-01T05:23:59.7827146Z CGO_FFLAGS='-O2 -g'
+2026-12-01T05:23:59.7828243Z CGO_LDFLAGS='-O2 -g'
+2026-12-01T05:23:59.7829250Z CXX='g++'
+2026-12-01T05:23:59.7830224Z GCCGO='gccgo'
+2026-12-01T05:23:59.7831206Z GO111MODULE=''
+2026-12-01T05:23:59.7832308Z GOAMD64='v1'
+2026-12-01T05:23:59.7833365Z GOARCH='amd64'
+2026-12-01T05:23:59.7834444Z GOAUTH='netrc'
+2026-12-01T05:23:59.7835558Z GOBIN='/home/runner/go/bin'
+2026-12-01T05:23:59.7837147Z GOCACHE='/home/runner/.cache/go-build'
+2026-12-01T05:23:59.7838782Z GOCACHEPROG=''
+2026-12-01T05:23:59.7839990Z GODEBUG=''
+2026-12-01T05:23:59.7841145Z GOENV='/home/runner/.config/go/env'
+2026-12-01T05:23:59.7842424Z GOEXE=''
+2026-12-01T05:23:59.7843931Z GOEXPERIMENT=''
+2026-12-01T05:23:59.7845251Z GOFIPS140='off'
+2026-12-01T05:23:59.7846716Z GOFLAGS=''
+2026-12-01T05:23:59.7850092Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build966597892=/tmp/go-build -gno-record-gcc-switches'
+2026-12-01T05:23:59.7853458Z GOHOSTARCH='amd64'
+2026-12-01T05:23:59.7854791Z GOHOSTOS='linux'
+2026-12-01T05:23:59.7856136Z GOINSECURE=''
+2026-12-01T05:23:59.7857630Z GOMOD='/home/runner/work/short-url/short-url/go.mod'
+2026-12-01T05:23:59.7859286Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-12-01T05:23:59.7860875Z GONOPROXY=''
+2026-12-01T05:23:59.7862646Z GONOSUMDB=''
+2026-12-01T05:23:59.7863659Z GOOS='linux'
+2026-12-01T05:23:59.7864609Z GOPACKAGESDRIVER=''
+2026-12-01T05:23:59.7865721Z GOPATH='/home/runner/go'
+2026-12-01T05:23:59.7867160Z GOPRIVATE=''
+2026-12-01T05:23:59.7868890Z GOPROXY='https://proxy.golang.org,direct'
+2026-12-01T05:23:59.7870374Z GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'
+2026-12-01T05:23:59.7871778Z GOSUMDB='sum.golang.org'
+2026-12-01T05:23:59.7873235Z GOTELEMETRY='local'
+2026-12-01T05:23:59.7874489Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+2026-12-01T05:23:59.7875869Z GOTMPDIR=''
+2026-12-01T05:23:59.7876949Z GOTOOLCHAIN='local'
+2026-12-01T05:23:59.7878569Z GOTOOLDIR='/opt/hostedtoolcache/go/1.27.4/x64/pkg/tool/linux_amd64'
+2026-12-01T05:23:59.7880175Z GOVCS=''
+2026-12-01T05:23:59.7881138Z GOVERSION='go1.27.4'
+2026-12-01T05:23:59.7882108Z GOWORK=''
+2026-12-01T05:23:59.7883102Z PKG_CONFIG='pkg-config'
+2026-12-01T05:23:59.7883725Z 
+2026-12-01T05:23:59.7885161Z ##[endgroup]
+2026-12-01T05:23:59.8013967Z ##[group]Run set -euo pipefail
+2026-12-01T05:23:59.8015329Z [36;1mset -euo pipefail[0m
+2026-12-01T05:23:59.8016624Z [36;1mgot="$(go env GOVERSION)"[0m
+2026-12-01T05:23:59.8018264Z [36;1mecho "go env GOVERSION=${got}"[0m
+2026-12-01T05:23:59.8020350Z [36;1mif [ "${got}" != "go1.27.4" ]; then echo "::error::expected go1.27.4, got ${got}"; exit 1; fi[0m
+2026-12-01T05:23:59.8051636Z shell: /usr/bin/bash -e {0}
+2026-12-01T05:23:59.8052786Z env:
+2026-12-01T05:23:59.8053694Z   GOTOOLCHAIN: local
+2026-12-01T05:23:59.8054733Z ##[endgroup]
+2026-12-01T05:23:59.8186708Z go env GOVERSION=go1.27.4
+2026-12-01T05:23:59.8266547Z ##[group]Run go install github.com/securego/gosec/v2/cmd/gosec@v2.30.0
+2026-12-01T05:23:59.8268815Z [36;1mgo install github.com/securego/gosec/v2/cmd/gosec@v2.30.0[0m
+2026-12-01T05:23:59.8292718Z shell: /usr/bin/bash -e {0}
+2026-12-01T05:23:59.8293806Z env:
+2026-12-01T05:23:59.8294845Z   GOTOOLCHAIN: local
+2026-12-01T05:23:59.8295831Z ##[endgroup]
+2026-12-01T05:23:59.9266419Z go: downloading github.com/securego/gosec/v2 v2.30.0
+2026-12-01T05:24:00.4145248Z go: downloading golang.org/x/sync v0.24.0
+2026-12-01T05:24:00.4390841Z go: downloading golang.org/x/tools v0.52.0
+2026-12-01T05:24:00.8177785Z go: downloading github.com/anthropics/anthropic-sdk-go v1.82.0
+2026-12-01T05:24:00.8224809Z go: downloading github.com/openai/openai-go/v3 v3.82.0
+2026-12-01T05:24:01.0744874Z go: downloading google.golang.org/genai v1.75.0
+2026-12-01T05:24:01.0957204Z go: downloading github.com/ccojocar/zxcvbn-go v1.0.4
+2026-12-01T05:24:01.3447948Z go: downloading github.com/tidwall/sjson v1.2.5
+2026-12-01T05:24:01.3514589Z go: downloading go.opentelemetry.io/otel/trace v1.47.0
+2026-12-01T05:24:01.3743466Z go: downloading github.com/invopop/jsonschema v0.14.0
+2026-12-01T05:24:01.3921043Z go: downloading github.com/pb33f/ordered-map/v2 v2.3.2
+2026-12-01T05:24:01.3945054Z go: downloading go.opentelemetry.io/otel v1.47.0
+2026-12-01T05:24:01.4065545Z go: downloading github.com/standard-webhooks/standard-webhooks/libraries v0.0.1
+2026-12-01T05:24:01.4252176Z go: downloading github.com/tidwall/gjson v1.20.0
+2026-12-01T05:24:01.5145962Z go: downloading github.com/google/uuid v1.6.0
+2026-12-01T05:24:01.5520745Z go: downloading github.com/gookit/color v1.6.3
+2026-12-01T05:24:01.6022843Z go: downloading go.yaml.in/yaml/v3 v3.0.5
+2026-12-01T05:24:01.6849774Z go: downloading cloud.google.com/go/auth v0.24.1
+2026-12-01T05:24:01.7299057Z go: downloading cloud.google.com/go v0.123.0
+2026-12-01T05:24:01.7910012Z go: downloading github.com/google/go-cmp v0.7.0
+2026-12-01T05:24:01.7911627Z go: downloading github.com/gorilla/websocket v1.5.3
+2026-12-01T05:24:01.8310042Z go: downloading golang.org/x/mod v0.42.0
+2026-12-01T05:24:01.9363466Z go: downloading github.com/bahlo/generic-list-go v0.2.0
+2026-12-01T05:24:01.9364301Z go: downloading github.com/buger/jsonparser v1.6.1
+2026-12-01T05:24:01.9365326Z go: downloading github.com/pb33f/go-yaml v0.1.1
+2026-12-01T05:24:01.9654422Z go: downloading github.com/tidwall/match v1.2.0
+2026-12-01T05:24:01.9693571Z go: downloading github.com/tidwall/pretty v1.2.2
+2026-12-01T05:24:02.0069090Z go: downloading github.com/coder/websocket v1.8.15
+2026-12-01T05:24:02.0168015Z go: downloading github.com/xo/terminfo v1.2.0
+2026-12-01T05:24:02.0272516Z go: downloading github.com/googleapis/gax-go/v2 v2.26.2
+2026-12-01T05:24:02.0276784Z go: downloading cloud.google.com/go/compute/metadata v0.10.0
+2026-12-01T05:24:02.0878164Z go: downloading go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
+2026-12-01T05:24:02.0906354Z go: downloading golang.org/x/net v0.61.0
+2026-12-01T05:24:02.0907782Z go: downloading google.golang.org/api v0.304.0
+2026-12-01T05:24:02.1448152Z go: downloading github.com/go-logr/logr v1.4.4
+2026-12-01T05:24:02.1478864Z go: downloading go.opentelemetry.io/otel/log v1.47.0
+2026-12-01T05:24:02.1840904Z go: downloading go.opentelemetry.io/otel/metric v1.47.0
+2026-12-01T05:24:02.2358058Z go: downloading github.com/cespare/xxhash/v2 v2.3.0
+2026-12-01T05:24:02.2568882Z go: downloading github.com/googleapis/enterprise-certificate-proxy v0.3.23
+2026-12-01T05:24:02.2791528Z go: downloading github.com/google/s2a-go v0.1.11
+2026-12-01T05:24:02.3077791Z go: downloading google.golang.org/grpc v1.84.0
+2026-12-01T05:24:02.6066271Z go: downloading google.golang.org/protobuf v1.36.12
+2026-12-01T05:24:02.8178143Z go: downloading github.com/felixge/httpsnoop v1.1.0
+2026-12-01T05:24:02.8183651Z go: downloading github.com/go-logr/stdr v1.2.2
+2026-12-01T05:24:02.8184534Z go: downloading go.opentelemetry.io/auto/sdk v1.2.1
+2026-12-01T05:24:02.8597939Z go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261012220534-4341edf3f941
+2026-12-01T05:24:02.9959429Z go: downloading golang.org/x/text v0.43.0
+2026-12-01T05:24:03.3997571Z go: downloading golang.org/x/sys v0.49.0
+2026-12-01T05:24:03.3998532Z go: downloading golang.org/x/crypto v0.58.0
+2026-12-01T05:25:17.5784205Z ##[group]Run set -euo pipefail
+2026-12-01T05:25:17.5784694Z [36;1mset -euo pipefail[0m
+2026-12-01T05:25:17.5785153Z [36;1mexpected='h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0='[0m
+2026-12-01T05:25:17.5785632Z [36;1mbin="$(go env GOPATH)/bin/gosec"[0m
+2026-12-01T05:25:17.5786147Z [36;1mline="$(go version -m "$bin" | awk '$1=="mod" && $2=="github.com/securego/gosec/v2"')" || true[0m
+2026-12-01T05:25:17.5787201Z [36;1mif [ -z "$line" ]; then echo "::error::mod github.com/securego/gosec/v2 line missing"; exit 1; fi[0m
+2026-12-01T05:25:17.5787920Z [36;1mecho "$line"[0m
+2026-12-01T05:25:17.5788455Z [36;1mactual="$(echo "$line" | awk '{print $4}')"[0m
+2026-12-01T05:25:17.5789088Z [36;1mif [ "$actual" != "$expected" ]; then echo "::error::gosec h1 mismatch: $actual != $expected"; exit 1; fi[0m
+2026-12-01T05:25:17.5789621Z [36;1mecho "gosec h1 OK"[0m
+2026-12-01T05:25:17.5814989Z shell: /usr/bin/bash -e {0}
+2026-12-01T05:25:17.5815398Z env:
+2026-12-01T05:25:17.5816388Z   GOTOOLCHAIN: local
+2026-12-01T05:25:17.5816727Z ##[endgroup]
+2026-12-01T05:25:17.5960329Z 	mod	github.com/securego/gosec/v2	v2.30.0	h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0=
+2026-12-01T05:25:17.5983339Z gosec h1 OK
+2026-12-01T05:25:17.6023072Z ##[group]Run set -euo pipefail
+2026-12-01T05:25:17.6023537Z [36;1mset -euo pipefail[0m
+2026-12-01T05:25:17.6023989Z [36;1m# -severity=high：僅 high/critical 導致非零；對齊 SEC-009[0m
+2026-12-01T05:25:17.6024553Z [36;1m# -tests：測試檔一併掃描（SCR-032）；以絕對路徑呼叫，不依賴 PATH（SCR-019）[0m
+2026-12-01T05:25:17.6025177Z [36;1m"$(go env GOPATH)/bin/gosec" -fmt=text -no-fail=false -severity=high -tests ./...[0m
+2026-12-01T05:25:17.6049563Z shell: /usr/bin/bash -e {0}
+2026-12-01T05:25:17.6049979Z env:
+2026-12-01T05:25:17.6050360Z   GOTOOLCHAIN: local
+2026-12-01T05:25:17.6050682Z ##[endgroup]
+2026-12-01T05:25:17.6643850Z [gosec] 2026/12/01 05:25:17 Including rules: default
+2026-12-01T05:25:17.6644946Z [gosec] 2026/12/01 05:25:17 Excluding rules: default
+2026-12-01T05:25:17.6645568Z [gosec] 2026/12/01 05:25:17 Including analyzers: default
+2026-12-01T05:25:17.6646269Z [gosec] 2026/12/01 05:25:17 Excluding analyzers: default
+2026-12-01T05:25:17.6677104Z [gosec] 2026/12/01 05:25:17 Import directory: /home/runner/work/short-url/short-url/internal/health
+2026-12-01T05:25:17.6678700Z [gosec] 2026/12/01 05:25:17 Import directory: /home/runner/work/short-url/short-url/internal/httpapi
+2026-12-01T05:25:17.6680174Z [gosec] 2026/12/01 05:25:17 Import directory: /home/runner/work/short-url/short-url/internal/integration
+2026-12-01T05:25:17.6681490Z [gosec] 2026/12/01 05:25:17 Import directory: /home/runner/work/short-url/short-url/internal/observability
+2026-12-01T05:25:18.6708467Z [gosec] 2026/12/01 05:25:18 Checking package: health
+2026-12-01T05:25:18.6738611Z [gosec] 2026/12/01 05:25:18 Checking file: /home/runner/work/short-url/short-url/internal/health/health.go
+2026-12-01T05:25:18.6758224Z [gosec] 2026/12/01 05:25:18 Checking package: health
+2026-12-01T05:25:18.6759493Z [gosec] 2026/12/01 05:25:18 Checking file: /home/runner/work/short-url/short-url/internal/health/health.go
+2026-12-01T05:25:18.6761008Z [gosec] 2026/12/01 05:25:18 Checking file: /home/runner/work/short-url/short-url/internal/health/health_test.go
+2026-12-01T05:25:18.6762182Z [gosec] 2026/12/01 05:25:18 Checking package: main
+2026-12-01T05:25:18.6763518Z [gosec] 2026/12/01 05:25:18 Checking package: observability
+2026-12-01T05:25:18.6766385Z [gosec] 2026/12/01 05:25:18 Checking file: /home/runner/work/short-url/short-url/internal/observability/hooks.go
+2026-12-01T05:25:18.6794460Z [gosec] 2026/12/01 05:25:18 Import directory: /home/runner/work/short-url/short-url/internal/ports
+2026-12-01T05:25:18.6998469Z [gosec] 2026/12/01 05:25:18 Checking package: observability
+2026-12-01T05:25:18.7023652Z [gosec] 2026/12/01 05:25:18 Checking file: /home/runner/work/short-url/short-url/internal/observability/hooks.go
+2026-12-01T05:25:18.7056231Z [gosec] 2026/12/01 05:25:18 Checking file: /home/runner/work/short-url/short-url/internal/observability/hooks_test.go
+2026-12-01T05:25:18.7137773Z [gosec] 2026/12/01 05:25:18 Checking package: main
+2026-12-01T05:25:18.7139647Z [gosec] 2026/12/01 05:25:18 Import directory: /home/runner/work/short-url/short-url/internal/application
+2026-12-01T05:25:18.8828334Z [gosec] 2026/12/01 05:25:18 Checking package: ports
+2026-12-01T05:25:18.8835258Z [gosec] 2026/12/01 05:25:18 Checking file: /home/runner/work/short-url/short-url/internal/ports/store.go
+2026-12-01T05:25:18.8837656Z [gosec] 2026/12/01 05:25:18 Import directory: /home/runner/work/short-url/short-url/internal/config
+2026-12-01T05:25:19.0113738Z [gosec] 2026/12/01 05:25:19 Checking package: application
+2026-12-01T05:25:19.0168226Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/application/redirect.go
+2026-12-01T05:25:19.0169846Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/application/service.go
+2026-12-01T05:25:19.0170872Z [gosec] 2026/12/01 05:25:19 Checking package: application_test
+2026-12-01T05:25:19.0171890Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/application/create_retry_test.go
+2026-12-01T05:25:19.0173510Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/application/redirect_test.go
+2026-12-01T05:25:19.0174853Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/application/service_test.go
+2026-12-01T05:25:19.0200641Z [gosec] 2026/12/01 05:25:19 Checking package: main
+2026-12-01T05:25:19.0209649Z [gosec] 2026/12/01 05:25:19 Import directory: /home/runner/work/short-url/short-url/internal/domain
+2026-12-01T05:25:19.1308592Z [gosec] 2026/12/01 05:25:19 Checking package: config
+2026-12-01T05:25:19.1339116Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/config/config.go
+2026-12-01T05:25:19.1397806Z [gosec] 2026/12/01 05:25:19 Checking package: config
+2026-12-01T05:25:19.1498215Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/config/config.go
+2026-12-01T05:25:19.1528905Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/config/config_test.go
+2026-12-01T05:25:19.1579389Z [gosec] 2026/12/01 05:25:19 Checking package: main
+2026-12-01T05:25:19.1580567Z [gosec] 2026/12/01 05:25:19 Import directory: /home/runner/work/short-url/short-url/internal/infra/sqlite
+2026-12-01T05:25:19.2298777Z [gosec] 2026/12/01 05:25:19 Checking package: domain
+2026-12-01T05:25:19.2299952Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/domain/errors.go
+2026-12-01T05:25:19.2311950Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/domain/generator.go
+2026-12-01T05:25:19.2327013Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/domain/types.go
+2026-12-01T05:25:19.2328196Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/domain/validator.go
+2026-12-01T05:25:19.2338512Z [gosec] 2026/12/01 05:25:19 Checking package: domain
+2026-12-01T05:25:19.2340171Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/domain/errors.go
+2026-12-01T05:25:19.2342213Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/domain/generator.go
+2026-12-01T05:25:19.2344002Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/domain/types.go
+2026-12-01T05:25:19.2345108Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/domain/validator.go
+2026-12-01T05:25:19.2357968Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/domain/generator_test.go
+2026-12-01T05:25:19.2388018Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/domain/validator_test.go
+2026-12-01T05:25:19.2408438Z [gosec] 2026/12/01 05:25:19 Checking package: main
+2026-12-01T05:25:19.2409287Z [gosec] 2026/12/01 05:25:19 Import directory: /home/runner/work/short-url/short-url/internal/ratelimit
+2026-12-01T05:25:19.5807166Z [gosec] 2026/12/01 05:25:19 Checking package: ratelimit
+2026-12-01T05:25:19.5808510Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/guard.go
+2026-12-01T05:25:19.5815768Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/source.go
+2026-12-01T05:25:19.5847705Z [gosec] 2026/12/01 05:25:19 Checking package: ratelimit
+2026-12-01T05:25:19.5848932Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/guard.go
+2026-12-01T05:25:19.5850470Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/source.go
+2026-12-01T05:25:19.5851779Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/guard_test.go
+2026-12-01T05:25:19.5862595Z [gosec] 2026/12/01 05:25:19 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/source_test.go
+2026-12-01T05:25:19.6048812Z [gosec] 2026/12/01 05:25:19 Checking package: main
+2026-12-01T05:25:19.6053083Z [gosec] 2026/12/01 05:25:19 Import directory: /home/runner/work/short-url/short-url/cmd/shorturl
+2026-12-01T05:25:52.0888320Z [gosec] 2026/12/01 05:25:52 Checking package: sqlite
+2026-12-01T05:25:52.0918442Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/infra/sqlite/store.go
+2026-12-01T05:25:52.1028117Z [gosec] 2026/12/01 05:25:52 Checking package: sqlite
+2026-12-01T05:25:52.1058604Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/infra/sqlite/store.go
+2026-12-01T05:25:52.1060066Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/infra/sqlite/store_test.go
+2026-12-01T05:25:52.1148087Z [gosec] 2026/12/01 05:25:52 Checking package: main
+2026-12-01T05:25:52.1598516Z [gosec] 2026/12/01 05:25:52 Checking package: main
+2026-12-01T05:25:52.1645244Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/cmd/shorturl/main.go
+2026-12-01T05:25:52.1988126Z [gosec] 2026/12/01 05:25:52 Checking package: main
+2026-12-01T05:25:52.1989324Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/cmd/shorturl/main.go
+2026-12-01T05:25:52.1997321Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/cmd/shorturl/main_test.go
+2026-12-01T05:25:52.2469482Z [gosec] 2026/12/01 05:25:52 Checking package: main
+2026-12-01T05:25:52.2628395Z [gosec] 2026/12/01 05:25:52 Checking package: integration
+2026-12-01T05:25:52.2629914Z [gosec] 2026/12/01 05:25:52 Checking package: integration
+2026-12-01T05:25:52.2631340Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/integration/api_test.go
+2026-12-01T05:25:52.2650717Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/integration/ratelimit_e2e_test.go
+2026-12-01T05:25:52.2749762Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/integration/security_headers_test.go
+2026-12-01T05:25:52.3174662Z [gosec] 2026/12/01 05:25:52 Checking package: main
+2026-12-01T05:25:52.3295975Z [gosec] 2026/12/01 05:25:52 Checking package: httpapi
+2026-12-01T05:25:52.3297525Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/adapter.go
+2026-12-01T05:25:52.3304949Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/mapper.go
+2026-12-01T05:25:52.3306487Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/response.go
+2026-12-01T05:25:52.3307746Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/router.go
+2026-12-01T05:25:52.3308772Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/security_headers.go
+2026-12-01T05:25:52.3388705Z [gosec] 2026/12/01 05:25:52 Checking package: httpapi
+2026-12-01T05:25:52.3390238Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/adapter.go
+2026-12-01T05:25:52.3398054Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/mapper.go
+2026-12-01T05:25:52.3399726Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/response.go
+2026-12-01T05:25:52.3401555Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/router.go
+2026-12-01T05:25:52.3403126Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/security_headers.go
+2026-12-01T05:25:52.3404459Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/mapper_test.go
+2026-12-01T05:25:52.3483945Z [gosec] 2026/12/01 05:25:52 Checking package: httpapi_test
+2026-12-01T05:25:52.3485144Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/bodylimit_test.go
+2026-12-01T05:25:52.3506163Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/contract_test.go
+2026-12-01T05:25:52.3521730Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/observability_test.go
+2026-12-01T05:25:52.3547380Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/ratelimit_test.go
+2026-12-01T05:25:52.3554133Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/router_test.go
+2026-12-01T05:25:52.3567043Z [gosec] 2026/12/01 05:25:52 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/security_headers_test.go
+2026-12-01T05:25:52.3795161Z [gosec] 2026/12/01 05:25:52 Checking package: main
+2026-12-01T05:25:52.3804367Z Results:
+2026-12-01T05:25:52.3804666Z 
+2026-12-01T05:25:52.3804673Z 
+2026-12-01T05:25:52.3804819Z Summary:
+2026-12-01T05:25:52.3805276Z   Gosec  : dev
+2026-12-01T05:25:52.3805671Z   Files  : 57
+2026-12-01T05:25:52.3806113Z   Lines  : 7485
+2026-12-01T05:25:52.3806499Z   Nosec  : 0
+2026-12-01T05:25:52.3807010Z   Issues : 0
+2026-12-01T05:25:52.3807191Z 
+2026-12-01T05:25:52.4014550Z Post job cleanup.
+2026-12-01T05:25:52.5319720Z (node:7460) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T05:25:52.5320606Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T05:25:52.5391490Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+2026-12-01T05:25:52.5439996Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+2026-12-01T05:25:52.5471956Z /home/runner/go/pkg/mod
+2026-12-01T05:25:52.5491854Z /home/runner/.cache/go-build
+2026-12-01T05:25:52.5690178Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/short-url/short-url --files-from manifest.txt --use-compress-program zstdmt
+2026-12-01T05:25:55.9199914Z Failed to save: Unable to reserve cache with key setup-go-Linux-x64-ubuntu26-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b, another job may be creating this cache.
+2026-12-01T05:25:55.9599431Z Post job cleanup.
+2026-12-01T05:25:56.0458251Z [command]/usr/bin/git version
+2026-12-01T05:25:56.0505767Z git version 2.56.1
+2026-12-01T05:25:56.0547825Z Temporarily overriding HOME='/home/runner/work/_temp/207afc50-cc05-45f5-9840-9e978f8feac0' before making global git config changes
+2026-12-01T05:25:56.0548783Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T05:25:56.0554327Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+2026-12-01T05:25:56.0596282Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T05:25:56.0631786Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T05:25:56.0906332Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T05:25:56.0947003Z http.https://github.com/.extraheader
+2026-12-01T05:25:56.0958681Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-01T05:25:56.0990488Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T05:25:56.1274858Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T05:25:56.1321760Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T05:25:56.1734553Z Cleaning up orphan processes
+2026-12-01T05:25:56.2036318Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+
+
+</cursor_untrusted_data_1337>

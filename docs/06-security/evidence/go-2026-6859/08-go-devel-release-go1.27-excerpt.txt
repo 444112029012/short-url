@@ -1,0 +1,15 @@
+## go1.27.0 (released 2026-08-19)
+
+ Go 1.27.0 is a major release of Go. Read the Go 1.27 Release Notes for more information. 
+
+### Minor revisions
+
+ go1.27.1 (released 2026-09-01) includes fixes to cgo, the compiler, the runtime, the `go fix` command, and the `database/sql`, `debug/elf`, `encoding/json`, `net/http`, `os`, `simd`, and `simd/archsimd` packages. See the Go 1.27.1 milestone on our issue tracker for details. 
+
+ go1.27.2 (released 2026-10-08) includes security fixes to the `go` command, and the `crypto/tls`, `html/template`, `net/http`, `net/textproto`, and `os` packages, as well as bug fixes to the compiler, the linker, the runtime, the `cover` tool, the `go fix` command, vet, and the `compress/flate`, `crypto/mlkem`, `encoding/json`, `encoding/json/v2`, `net/http`, and `os` packages. See the Go 1.27.2 milestone on our issue tracker for details. 
+
+ go1.27.3 (released 2026-10-19) includes security fixes to the `crypto/x509` package. See the Go 1.27.3 milestone on our issue tracker for details. 
+
+ go1.27.4 (released 2026-11-10) includes security fixes to cgo, the `go` command, the compiler, the linker, and the `net/http` package, as well as bug fixes to the assembler, the compiler, the runtime, toolchain bootstrapping, and the `crypto/fips140`, `crypto/hkdf`, `crypto/rsa`, `crypto/tls`, and `net` packages. See the Go 1.27.4 milestone on our issue tracker for details. 
+
+## go1.26.0 (released 2026-02-10)

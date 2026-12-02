@@ -1,0 +1,14 @@
+	github.com/go-chi/chi/v5 v5.4.0
+=== RUN   TestQAProbe405Allow
+    zz_qa_probe_test.go:21: OURS POST /health -> 405 Allow="GET"
+    zz_qa_probe_test.go:21: OURS DELETE /api/v1/urls -> 405 Allow="POST"
+    zz_qa_probe_test.go:21: OURS PUT /api/v1/urls/abcd1234/stats -> 405 Allow="GET"
+    zz_qa_probe_test.go:21: OURS POST /abcd1234 -> 405 Allow="GET"
+    zz_qa_probe_test.go:21: OURS QUERY /health -> 405 Allow="GET"
+    zz_qa_probe_test.go:21: OURS QUERY /abcd1234 -> 405 Allow="GET"
+    zz_qa_probe_test.go:21: OURS HEAD /health -> 405 Allow="GET"
+    zz_qa_probe_test.go:21: OURS FOO /health -> 405 Allow=""
+    zz_qa_probe_test.go:31: PURECHI POST /a/1 -> 405 Allow="GET"
+--- PASS: TestQAProbe405Allow (0.00s)
+PASS
+ok  	github.com/444112029012/short-url/internal/httpapi	0.003s

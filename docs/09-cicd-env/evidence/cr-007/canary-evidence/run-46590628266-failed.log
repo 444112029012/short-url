@@ -1,0 +1,134 @@
+sast-gosec	Run gosec (block HIGH/CRITICAL)	﻿2026-12-01T06:28:44.9737680Z ##[group]Run set -euo pipefail
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:44.9737865Z ^[[36;1mset -euo pipefail^[[0m
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:44.9738069Z ^[[36;1m# -severity=high：僅 high/critical 導致非零；對齊 SEC-009^[[0m
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:44.9738324Z ^[[36;1m# -tests：測試檔一併掃描（SCR-032）；以絕對路徑呼叫，不依賴 PATH（SCR-019）^[[0m
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:44.9738617Z ^[[36;1m"$(go env GOPATH)/bin/gosec" -fmt=text -no-fail=false -severity=high -tests ./...^[[0m
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:44.9760436Z shell: /usr/bin/bash -e {0}
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:44.9760589Z env:
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:44.9760701Z   GOTOOLCHAIN: local
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:44.9760824Z ##[endgroup]
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:45.0093822Z [gosec] 2026/12/01 06:28:45 Including rules: default
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:45.0094090Z [gosec] 2026/12/01 06:28:45 Excluding rules: default
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:45.0094291Z [gosec] 2026/12/01 06:28:45 Including analyzers: default
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:45.0094501Z [gosec] 2026/12/01 06:28:45 Excluding analyzers: default
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:45.0124126Z [gosec] 2026/12/01 06:28:45 Import directory: /home/runner/work/short-url/short-url/internal/application
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:45.0124878Z [gosec] 2026/12/01 06:28:45 Import directory: /home/runner/work/short-url/short-url/internal/infra/sqlite
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:45.0125698Z [gosec] 2026/12/01 06:28:45 Import directory: /home/runner/work/short-url/short-url/internal/httpapi
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:45.0126397Z [gosec] 2026/12/01 06:28:45 Import directory: /home/runner/work/short-url/short-url/internal/integration
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:46.6727344Z [gosec] 2026/12/01 06:28:46 Checking package: application
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:46.6787299Z [gosec] 2026/12/01 06:28:46 Checking file: /home/runner/work/short-url/short-url/internal/application/redirect.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:46.6816915Z [gosec] 2026/12/01 06:28:46 Checking file: /home/runner/work/short-url/short-url/internal/application/service.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:46.6837031Z [gosec] 2026/12/01 06:28:46 Checking package: application_test
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:46.6876852Z [gosec] 2026/12/01 06:28:46 Checking file: /home/runner/work/short-url/short-url/internal/application/create_retry_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:46.6936919Z [gosec] 2026/12/01 06:28:46 Checking file: /home/runner/work/short-url/short-url/internal/application/redirect_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:46.6954330Z [gosec] 2026/12/01 06:28:46 Checking file: /home/runner/work/short-url/short-url/internal/application/service_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:46.7009742Z [gosec] 2026/12/01 06:28:46 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:46.7073042Z [gosec] 2026/12/01 06:28:46 Import directory: /home/runner/work/short-url/short-url/internal/observability
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.0790140Z [gosec] 2026/12/01 06:28:47 Checking package: observability
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.0841996Z [gosec] 2026/12/01 06:28:47 Checking file: /home/runner/work/short-url/short-url/internal/observability/hooks.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.0860062Z [gosec] 2026/12/01 06:28:47 Checking package: observability
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.0887202Z [gosec] 2026/12/01 06:28:47 Checking file: /home/runner/work/short-url/short-url/internal/observability/hooks.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.0947503Z [gosec] 2026/12/01 06:28:47 Checking file: /home/runner/work/short-url/short-url/internal/observability/hooks_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.0961273Z [gosec] 2026/12/01 06:28:47 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.0997223Z [gosec] 2026/12/01 06:28:47 Import directory: /home/runner/work/short-url/short-url/internal/ratelimit
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.4464349Z [gosec] 2026/12/01 06:28:47 Checking package: ratelimit
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.4487067Z [gosec] 2026/12/01 06:28:47 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/guard.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.4516848Z [gosec] 2026/12/01 06:28:47 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/source.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.4536666Z [gosec] 2026/12/01 06:28:47 Checking package: ratelimit
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.4566755Z [gosec] 2026/12/01 06:28:47 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/guard.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.4576780Z [gosec] 2026/12/01 06:28:47 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/source.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.4606722Z [gosec] 2026/12/01 06:28:47 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/guard_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.4627920Z [gosec] 2026/12/01 06:28:47 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/source_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.4726599Z [gosec] 2026/12/01 06:28:47 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:28:47.4756755Z [gosec] 2026/12/01 06:28:47 Import directory: /home/runner/work/short-url/short-url/cmd/shorturl
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:04.7634899Z [gosec] 2026/12/01 06:29:04 Checking package: sqlite
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:04.7657145Z [gosec] 2026/12/01 06:29:04 Checking file: /home/runner/work/short-url/short-url/internal/infra/sqlite/store.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:04.7902377Z [gosec] 2026/12/01 06:29:04 Checking package: sqlite
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:04.7905351Z [gosec] 2026/12/01 06:29:04 Checking file: /home/runner/work/short-url/short-url/internal/infra/sqlite/store.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:04.7908139Z [gosec] 2026/12/01 06:29:04 Checking file: /home/runner/work/short-url/short-url/internal/infra/sqlite/store_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:04.7925739Z [gosec] 2026/12/01 06:29:04 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:04.7940026Z [gosec] 2026/12/01 06:29:04 Import directory: /home/runner/work/short-url/short-url/internal/config
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.0793673Z [gosec] 2026/12/01 06:29:05 Checking package: httpapi
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.0799754Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/adapter.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.0813450Z [gosec] 2026/12/01 06:29:05 Checking package: config
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.0814437Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/config/config.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.0822327Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/mapper.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.0823510Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/response.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.0824252Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/router.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.0825141Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/security_headers.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.0883395Z [gosec] 2026/12/01 06:29:05 Checking package: config
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.0884751Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/config/config.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.0885605Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/config/config_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.0946098Z [gosec] 2026/12/01 06:29:05 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1003581Z [gosec] 2026/12/01 06:29:05 Import directory: /home/runner/work/short-url/short-url/internal/cr007canary
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1036704Z [gosec] 2026/12/01 06:29:05 Checking package: httpapi
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1037275Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/adapter.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1037950Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/mapper.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1038602Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/response.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1039230Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/router.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1039875Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/security_headers.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1040564Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/mapper_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1156976Z [gosec] 2026/12/01 06:29:05 Checking package: httpapi_test
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1194570Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/bodylimit_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1206837Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/contract_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1236981Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/observability_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1245523Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/ratelimit_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1246814Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/router_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1247510Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/security_headers_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1251950Z [gosec] 2026/12/01 06:29:05 Checking package: integration
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1260331Z [gosec] 2026/12/01 06:29:05 Checking package: integration
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1260986Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/integration/api_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1286687Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/integration/ratelimit_e2e_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1384172Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/integration/security_headers_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1577499Z [gosec] 2026/12/01 06:29:05 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1578458Z [gosec] 2026/12/01 06:29:05 Import directory: /home/runner/work/short-url/short-url/internal/domain
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1730049Z [gosec] 2026/12/01 06:29:05 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1747086Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/cmd/shorturl/main.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1773360Z [gosec] 2026/12/01 06:29:05 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1776688Z [gosec] 2026/12/01 06:29:05 Import directory: /home/runner/work/short-url/short-url/internal/health
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1917071Z [gosec] 2026/12/01 06:29:05 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1958297Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/cmd/shorturl/main.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1959435Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/cmd/shorturl/main_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1960292Z [gosec] 2026/12/01 06:29:05 Checking package: cr007canary
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1962891Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/cr007canary/canary.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.1996876Z [gosec] 2026/12/01 06:29:05 Import directory: /home/runner/work/short-url/short-url/internal/ports
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.2269344Z [gosec] 2026/12/01 06:29:05 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3143224Z [gosec] 2026/12/01 06:29:05 Checking package: ports
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3144107Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/ports/store.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3277912Z [gosec] 2026/12/01 06:29:05 Checking package: health
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3278784Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/health/health.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3285967Z [gosec] 2026/12/01 06:29:05 Checking package: health
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3286544Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/health/health.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3287139Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/health/health_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3287582Z [gosec] 2026/12/01 06:29:05 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3417092Z [gosec] 2026/12/01 06:29:05 Checking package: domain
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3432970Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/domain/errors.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3433544Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/domain/generator.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3434139Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/domain/types.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3435060Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/domain/validator.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3443935Z [gosec] 2026/12/01 06:29:05 Checking package: domain
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3444908Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/domain/errors.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3446144Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/domain/generator.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3447516Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/domain/types.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3448107Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/domain/validator.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3449833Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/domain/generator_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3450936Z [gosec] 2026/12/01 06:29:05 Checking file: /home/runner/work/short-url/short-url/internal/domain/validator_test.go
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3471581Z [gosec] 2026/12/01 06:29:05 Checking package: main
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3475665Z Results:
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3475934Z 
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3475940Z 
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3477476Z [/home/runner/work/short-url/short-url/internal/cr007canary/canary.go:12] - G404 (CWE-338): Use of weak random number generator (math/rand or math/rand/v2 instead of crypto/rand) (Confidence: MEDIUM, Severity: HIGH)
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3478076Z     11: 	for i := range b {
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3478258Z   > 12: 		b[i] = alphabet[rand.Intn(len(alphabet))]
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3478433Z     13: 	}
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3478498Z 
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3478548Z Autofix: 
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3478606Z 
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3478654Z Summary:
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3478762Z   Gosec  : dev
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3478880Z   Files  : 58
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3478996Z   Lines  : 7500
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3479110Z   Nosec  : 0
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3479219Z   Issues : 1
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3479281Z 
+sast-gosec	Run gosec (block HIGH/CRITICAL)	2026-12-01T06:29:05.3573017Z ##[error]Process completed with exit code 1.

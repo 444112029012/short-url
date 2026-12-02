@@ -1,0 +1,27 @@
+24 號附件 05：章節層級 SHA256SUMS 收尾（SHA256SUMS.closeout-24）
+產生時間：2026-12-02 10:17:44 Asia/Taipei（取自 date）；來源：2026-12-02 10:15 Grok Bot 轉達（relayed）
+
+## 1. 現況
+- main（f2b13c86）的 docs/06-security/SHA256SUMS：7 列（PR #33 所出，commit d523291），sha256 7b1b6c3dbfe5287a9ccf877355627a154f75f90cd829b687ea13c3d274a4f01d。本機 docs/06-security/ 沒有這個檔，內容取自 git（git show f2b13c8:docs/06-security/SHA256SUMS，唯讀）；與維運整合工作樹 HEAD 的該檔位元組相同。
+- 7 列中 6 列（36 號 3 檔、37 號 2 檔、38 號）與現況相符；只有 README.md 列仍是 main 時點的 fd7a597a…，現行 README 已不同。03、05、39 號本來就不在這份 SUMS 內，沒有落差。
+
+## 2. 是否有文件引用原 SUMS 的 sha256：沒有
+- 以 rg 搜 7b1b6c3d、06-security/SHA256SUMS（範圍：projects/short-url/docs、docs-pr-cr007/short-url/docs、ops-cr007/docs、qa-pr38-cov、qa-v04-clone、tmp-qa-cr007、rebuild）。
+- 沒有任何文件引用其 sha256。只有以路徑提到該檔：審查部 docs/gates/review-PR33-2026-11-03-recheck-01.md（§3 表列該檔為已查項目，結果欄『無』）、維運 rebuild/docs-pr-cr007-manifest.md（記錄 README 列不符）。
+- 審查部書面以路徑列為『已查』項目；為免與其紀錄衝突，採保守做法：原檔不改，另出新檔。
+
+## 3. 處理
+- 新檔：docs/06-security/SHA256SUMS.closeout-24（sha256 a3badb6edb7dbcd1dd145b09d4428dbece00e6f56e6ce4dd4090dacd8c246bbe，17 列）。
+  - A 區：原 7 列的現況 sha（README.md 為本索引現行檔 d683b461644531043ae0a0fac7d57f9391c8f8d9a58904697506adb16afe198f）。
+  - B 區：本次新增、已凍結的 7 個快照（03 v0.3.11／v0.3.12、05 v0.1.15、39 v0.1／v0.2／v0.3、README v0.41）。依慣例列入：原 SUMS 也列了 36、37 號的快照。
+  - C 區：本次改版的 03、05、39 號現行檔（時點紀錄；日後再改版須另出清單）。
+- 原 SHA256SUMS 未改動。副作用：在 repo 內對原檔執行 sha256sum -c，README.md 那一列會 FAILED（其餘 6 列 OK），這是預期且已被新檔取代；請以 SHA256SUMS.closeout-24 為準。若使用者希望直接更新原檔，需另行決定（它會使審查部紀錄所指的檔案內容改變）。
+- 不列入新檔：5 個只留本機的檔（evidence/pr39-b0da9eda/02-local-only-exclude-list.txt）；三個改名的 .go.txt（原章節 SUMS 本來就沒列，由各目錄 SHA256SUMS.rename-24 涵蓋）；evidence/ 下各檔（各目錄自有 SUMS）。
+- README 補正：只就地補一項說明（不升版、不另存快照），README 現行 sha256 d683b461644531043ae0a0fac7d57f9391c8f8d9a58904697506adb16afe198f，補正前 22445d82… 已備份。README 沒有自嵌新 SUMS 的 sha（會循環）。pr39-b0da9eda/SHA256SUMS 沒有列 README，不受影響；本目錄原 SHA256SUMS（389b05d2…）未改，本附件由同目錄新增的 SHA256SUMS.addendum 列入。
+
+## 4. 驗證（模擬 repo 狀態：複製本機 docs/06-security/，刪除 02 清單的 5 檔，再放入 main 的原 SHA256SUMS）
+- sha256sum -c SHA256SUMS.closeout-24：17／17 OK、0 FAILED
+- sha256sum -c SHA256SUMS（原檔）：6 列 OK、README.md 1 列 FAILED（預期）
+- evidence/ 各目錄 SUMS／addendum／rename-24（--ignore-missing）：全部 0 FAILED
+- gitleaks 8.21.2 預設規則：見回報（入庫樹 0 筆）
+- 備份：/workspace/tmp/sec-gitleaks-h1-2026-12-02-095956/closeout-24-sums-2026-12-02-101658（orig/ 含原章節 SHA256SUMS、補正前 README、補正前 pr39-b0da9eda；06-security-full/ 為本次改前完整複本）

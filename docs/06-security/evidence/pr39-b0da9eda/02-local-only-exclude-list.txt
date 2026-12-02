@@ -1,0 +1,9 @@
+# 24 號附件 02：本機保存、不進 repo 的檔案（gitleaks generic-api-key 命中；已確認為誤判）
+# 產生時間：2026-12-02 10:03:15 Asia/Taipei（取自 date）
+# 欄位：sha256<TAB>路徑（相對 docs/06-security/）<TAB>命中行<TAB>依據
+# 用途：整合者以本表作為「複製進 repo 時排除」清單；不得以 .gitleaksignore 或任何方式放寬 CI
+adc72e7afbb4d8d97a93293a971934fe563d1bf3efdd01ddb453cc1d82832649	evidence/cr-007-review/install/gosec-h1-verify.txt	50	24 號（本檔）
+c5dfa778c59f01fe756b53def816d8f172255270e12d5cdd62edc4c4605ffb61	evidence/cr-006-m5/474756381bd170beb3a5d723b63f1b8ba48b2add/01-m5-1-head.txt	17	38 號 §1
+69acfee0637f3cdbc3349e513fa2931b7072712151abf678292d9f2988b76896	evidence/cr-006-m5/474756381bd170beb3a5d723b63f1b8ba48b2add/04-m5-4-gosec-buildinfo.txt	49	38 號 §1
+d6b4b696034e2f97afc1872b9ead8cbb85bcfea7bb11dba52f1008714a9f9114	evidence/cr-006-m5/826d5d34d676e11f52e204e155ea271c7d811581/01-m5-1-head.txt	19	38 號 §1
+1f3e60b7f3b2b4877a33c2ac41916c073ffd37ea9fb75786090816868d77e668	evidence/cr-006-m5/826d5d34d676e11f52e204e155ea271c7d811581/04-m5-4-gosec-buildinfo.txt	49	38 號 §1

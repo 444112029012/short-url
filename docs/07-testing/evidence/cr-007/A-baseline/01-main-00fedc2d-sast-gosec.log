@@ -1,0 +1,397 @@
+sast-gosec	UNKNOWN STEP	﻿2026-11-04T05:06:24.9684031Z Current runner version: '2.338.2'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9709073Z ##[group]Runner Image Provisioner
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9709960Z Hosted Compute Agent
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9710609Z Version: 20261021.618
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9711370Z Commit: 21505ad2541d5be6135ed84fc33697146cf75b8e
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9712134Z Build Date: 2026-10-21T00:45:21Z
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9712824Z Worker ID: {1936f52a-245a-4c95-b322-50b168231513}
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9713647Z Region: northcentralus
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9714329Z Cloud: Azure
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9715000Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9717096Z ##[group]Operating System
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9717828Z Ubuntu
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9718553Z 24.04.5
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9719150Z LTS
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9719759Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9720336Z ##[group]Runner Image
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9720940Z Image: ubuntu-24.04
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9721558Z Version: 20261025.353.1
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9722903Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261025.353/images/ubuntu/Ubuntu2404-Readme.md
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9724503Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261025.353
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9725485Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9727719Z ##[group]GITHUB_TOKEN Permissions
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9729942Z Contents: read
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9730713Z Metadata: read
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9731308Z PullRequests: read
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9731925Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9734078Z Secret source: Actions
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9735045Z Cache mode: write
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:24.9736187Z Prepare workflow directory
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.0082941Z Prepare all required actions
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.0132526Z Getting action download info
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.2691732Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.3850577Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.8315720Z Complete job name: sast-gosec
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9177055Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9178212Z with:
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9178709Z   repository: 444112029012/short-url
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9182448Z   token: ***
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9182905Z   ssh-strict: true
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9183365Z   ssh-user: git
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9183845Z   persist-credentials: true
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9184343Z   clean: true
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9184799Z   sparse-checkout-cone-mode: true
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9185333Z   fetch-depth: 1
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9185788Z   fetch-tags: false
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9186264Z   show-progress: true
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9186932Z   lfs: false
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9187429Z   submodules: false
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9187885Z   set-safe-directory: true
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9188423Z   allow-unsafe-pr-checkout: false
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:25.9189227Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.1914127Z Syncing repository: 444112029012/short-url
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.1916047Z ##[group]Getting Git version info
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.1917193Z Working directory is '/home/runner/work/short-url/short-url'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.1918281Z [command]/usr/bin/git version
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2027060Z git version 2.56.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2060761Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2081593Z Temporarily overriding HOME='/home/runner/work/_temp/30a92a39-e6fc-41e0-8d23-21bc5e997932' before making global git config changes
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2082991Z Adding repository directory to the temporary git global config as a safe directory
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2087541Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2147198Z Deleting the contents of '/home/runner/work/short-url/short-url'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2151729Z ##[group]Initializing the repository
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2157842Z [command]/usr/bin/git init /home/runner/work/short-url/short-url
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2259383Z hint: Using 'master' as the name for the initial branch. This default branch name
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2261299Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2262944Z hint: to use in all of your new repositories, which will suppress this warning,
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2263886Z hint: call:
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2264303Z hint:
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2264834Z hint: 	git config --global init.defaultBranch <name>
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2265695Z hint:
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2266703Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2267787Z hint: 'development'. The just-created branch can be renamed via this command:
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2268912Z hint:
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2269357Z hint: 	git branch -m <name>
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2269849Z hint:
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2270499Z hint: Disable this message with "git config set advice.defaultBranchName false"
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2274218Z Initialized empty Git repository in /home/runner/work/short-url/short-url/.git/
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2287250Z [command]/usr/bin/git remote add origin https://github.com/444112029012/short-url
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2334334Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2335584Z ##[group]Disabling automatic garbage collection
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2339132Z [command]/usr/bin/git config --local gc.auto 0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2381209Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2382844Z ##[group]Setting up auth
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2389882Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2430760Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2846034Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.2891555Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.3131882Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.3175902Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.3414525Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.3463734Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.3464585Z ##[group]Fetching the repository
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.3476778Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +00fedc2d131b58e23961df6f410776fc39dd280f:refs/remotes/origin/main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9033183Z From https://github.com/444112029012/short-url
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9035359Z  * [new ref]         00fedc2d131b58e23961df6f410776fc39dd280f -> origin/main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9040215Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9042441Z ##[group]Determining the checkout info
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9044789Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9049626Z [command]/usr/bin/git sparse-checkout disable
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9112609Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9154066Z ##[group]Checking out the ref
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9157511Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9629341Z Switched to a new branch 'main'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9634713Z branch 'main' set up to track 'origin/main'.
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9645235Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9695734Z [command]/usr/bin/git log -1 --format=%H
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:26.9730091Z 00fedc2d131b58e23961df6f410776fc39dd280f
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.0094468Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.0096158Z with:
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.0097174Z   go-version: 1.27.3
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.0098115Z   check-latest: false
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.0108663Z   token: ***
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.0109507Z   cache: true
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.0110338Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.1474558Z Setup go version spec 1.27.3
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.1619529Z Attempting to download 1.27.3...
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.1819711Z (node:2329) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.1823173Z (Use `node --trace-deprecation ...` to show where the warning was created)
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.8240353Z matching 1.27.3...
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.8308303Z Acquiring 1.27.3 from https://github.com/actions/go-versions/releases/download/1.27.3-39437817176/go-1.27.3-linux-x64.tar.gz
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:28.3389190Z Extracting Go...
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:28.3528701Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/de0e19c1-da14-486b-a822-fde250cedbb6 -f /home/runner/work/_temp/4fc4eae5-d9b1-488a-85ef-7e95d98d4f9c
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:30.0697802Z Successfully extracted go to /home/runner/work/_temp/de0e19c1-da14-486b-a822-fde250cedbb6
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:30.0699054Z Adding to the cache ...
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.0607336Z Successfully cached go to /opt/hostedtoolcache/go/1.27.3/x64
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.0607880Z Added go to the path
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.0609774Z Successfully set up Go version 1.27.3
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.1095204Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOMODCACHE
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.1152887Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOCACHE
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.1211945Z /home/runner/go/pkg/mod
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.1246080Z /home/runner/.cache/go-build
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.2509728Z Cache is not found
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.2533570Z go version go1.27.3 linux/amd64
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.2533956Z 
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.2534653Z ##[group]go env
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.3928171Z AR='ar'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.3928648Z CC='gcc'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.3928992Z CGO_CFLAGS='-O2 -g'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.3929370Z CGO_CPPFLAGS=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.3929792Z CGO_CXXFLAGS='-O2 -g'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.3930254Z CGO_ENABLED='1'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.3930601Z CGO_FFLAGS='-O2 -g'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.3930966Z CGO_LDFLAGS='-O2 -g'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.3931308Z CXX='g++'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.3931669Z GCCGO='gccgo'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4035612Z GO111MODULE=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4036076Z GOAMD64='v1'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4036798Z GOARCH='amd64'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4037325Z GOAUTH='netrc'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4037815Z GOBIN='/home/runner/go/bin'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4038251Z GOCACHE='/home/runner/.cache/go-build'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4038566Z GOCACHEPROG=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4038788Z GODEBUG=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4039086Z GOENV='/home/runner/.config/go/env'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4039366Z GOEXE=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4039591Z GOEXPERIMENT=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4039840Z GOFIPS140='off'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4040044Z GOFLAGS=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4040716Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build245365585=/tmp/go-build -gno-record-gcc-switches'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4041409Z GOHOSTARCH='amd64'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4041624Z GOHOSTOS='linux'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4041832Z GOINSECURE=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4042096Z GOMOD='/home/runner/work/short-url/short-url/go.mod'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4042453Z GOMODCACHE='/home/runner/go/pkg/mod'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4042739Z GONOPROXY=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4042937Z GONOSUMDB=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4043126Z GOOS='linux'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4043330Z GOPACKAGESDRIVER=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4043558Z GOPATH='/home/runner/go'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4043811Z GOPRIVATE=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4044087Z GOPROXY='https://proxy.golang.org,direct'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4044435Z GOROOT='/opt/hostedtoolcache/go/1.27.3/x64'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4044750Z GOSUMDB='sum.golang.org'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4045409Z GOTELEMETRY='local'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4045716Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4046038Z GOTMPDIR=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4046248Z GOTOOLCHAIN='auto'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4046867Z GOTOOLDIR='/opt/hostedtoolcache/go/1.27.3/x64/pkg/tool/linux_amd64'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4047433Z GOVCS=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4047645Z GOVERSION='go1.27.3'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4047862Z GOWORK=''
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4048076Z PKG_CONFIG='pkg-config'
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4048226Z 
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4048918Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4199614Z ##[group]Run go install github.com/securego/gosec/v2/cmd/gosec@v2.30.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4200202Z ^[[36;1mgo install github.com/securego/gosec/v2/cmd/gosec@v2.30.0^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4226730Z shell: /usr/bin/bash -e {0}
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4227036Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4774336Z go: downloading github.com/securego/gosec/v2 v2.30.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.7411662Z go: downloading golang.org/x/sync v0.24.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.7412348Z go: downloading golang.org/x/tools v0.52.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.1467424Z go: downloading github.com/anthropics/anthropic-sdk-go v1.82.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.1512375Z go: downloading github.com/openai/openai-go/v3 v3.82.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.3367312Z go: downloading google.golang.org/genai v1.75.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.3427395Z go: downloading github.com/ccojocar/zxcvbn-go v1.0.4
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.4754412Z go: downloading github.com/tidwall/sjson v1.2.5
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.4787597Z go: downloading go.opentelemetry.io/otel/trace v1.47.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.4834673Z go: downloading github.com/invopop/jsonschema v0.14.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.5022527Z go: downloading github.com/pb33f/ordered-map/v2 v2.3.2
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.5196874Z go: downloading github.com/standard-webhooks/standard-webhooks/libraries v0.0.1
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.5443229Z go: downloading go.opentelemetry.io/otel v1.47.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.5508178Z go: downloading github.com/tidwall/gjson v1.20.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.6056165Z go: downloading github.com/google/uuid v1.6.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.6306233Z go: downloading github.com/gookit/color v1.6.3
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.6660539Z go: downloading go.yaml.in/yaml/v3 v3.0.5
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.7001359Z go: downloading golang.org/x/mod v0.42.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.9269775Z go: downloading cloud.google.com/go/auth v0.24.1
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:36.9270668Z go: downloading cloud.google.com/go v0.123.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.0090772Z go: downloading github.com/google/go-cmp v0.7.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.0251593Z go: downloading github.com/gorilla/websocket v1.5.3
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.0266815Z go: downloading github.com/bahlo/generic-list-go v0.2.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.0278786Z go: downloading github.com/buger/jsonparser v1.6.1
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.0888365Z go: downloading github.com/pb33f/go-yaml v0.1.1
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.0888823Z go: downloading github.com/tidwall/match v1.2.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.0929322Z go: downloading github.com/tidwall/pretty v1.2.2
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.1274836Z go: downloading github.com/xo/terminfo v1.2.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.1275844Z go: downloading github.com/coder/websocket v1.8.15
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.1550318Z go: downloading github.com/go-logr/logr v1.4.4
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.1657201Z go: downloading go.opentelemetry.io/otel/log v1.47.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.1658271Z go: downloading go.opentelemetry.io/otel/metric v1.47.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.1839842Z go: downloading github.com/googleapis/gax-go/v2 v2.26.2
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.1960169Z go: downloading cloud.google.com/go/compute/metadata v0.10.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.2241454Z go: downloading go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.2245195Z go: downloading golang.org/x/net v0.61.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.2245786Z go: downloading google.golang.org/api v0.304.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.2291671Z go: downloading github.com/cespare/xxhash/v2 v2.3.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.2646935Z go: downloading github.com/go-logr/stdr v1.2.2
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.2683628Z go: downloading go.opentelemetry.io/auto/sdk v1.2.1
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.2972313Z go: downloading github.com/googleapis/enterprise-certificate-proxy v0.3.23
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.3019203Z go: downloading github.com/google/s2a-go v0.1.11
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.3431133Z go: downloading google.golang.org/grpc v1.84.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.6839543Z go: downloading google.golang.org/protobuf v1.36.12
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.9101367Z go: downloading github.com/felixge/httpsnoop v1.1.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.9101985Z go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261012220534-4341edf3f941
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:37.9741427Z go: downloading golang.org/x/text v0.43.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:38.4288432Z go: downloading golang.org/x/sys v0.49.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:06:38.4293238Z go: downloading golang.org/x/crypto v0.58.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0702109Z ##[group]Run set -euo pipefail
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0702453Z ^[[36;1mset -euo pipefail^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0702811Z ^[[36;1mexpected='h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0='^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0703210Z ^[[36;1mbin="$(go env GOPATH)/bin/gosec"^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0703675Z ^[[36;1mline="$(go version -m "$bin" | awk '$1=="mod" && $2=="github.com/securego/gosec/v2"')" || true^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0704311Z ^[[36;1mif [ -z "$line" ]; then echo "::error::mod github.com/securego/gosec/v2 line missing"; exit 1; fi^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0705167Z ^[[36;1mecho "$line"^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0705438Z ^[[36;1mactual="$(echo "$line" | awk '{print $4}')"^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0705941Z ^[[36;1mif [ "$actual" != "$expected" ]; then echo "::error::gosec h1 mismatch: $actual != $expected"; exit 1; fi^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0706682Z ^[[36;1mecho "gosec h1 OK"^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0727559Z shell: /usr/bin/bash -e {0}
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0727830Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0850086Z 	mod	github.com/securego/gosec/v2	v2.30.0	h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0=
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0875437Z gosec h1 OK
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0905586Z ##[group]Run set -euo pipefail
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0905895Z ^[[36;1mset -euo pipefail^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0906231Z ^[[36;1m# -severity=high：僅 high/critical 導致非零；對齊 SEC-009^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0907077Z ^[[36;1m# -tests：測試檔一併掃描（SCR-032）；以絕對路徑呼叫，不依賴 PATH（SCR-019）^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0907597Z ^[[36;1m"$(go env GOPATH)/bin/gosec" -fmt=text -no-fail=false -severity=high -tests ./...^[[0m
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0927471Z shell: /usr/bin/bash -e {0}
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.0927730Z ##[endgroup]
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.1457604Z [gosec] 2026/11/04 05:07:55 Including rules: default
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.1458035Z [gosec] 2026/11/04 05:07:55 Excluding rules: default
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.1458390Z [gosec] 2026/11/04 05:07:55 Including analyzers: default
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.1458741Z [gosec] 2026/11/04 05:07:55 Excluding analyzers: default
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.1491760Z [gosec] 2026/11/04 05:07:55 Import directory: /home/runner/work/short-url/short-url/internal/application
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.1493112Z [gosec] 2026/11/04 05:07:55 Import directory: /home/runner/work/short-url/short-url/internal/config
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.1496752Z [gosec] 2026/11/04 05:07:55 Import directory: /home/runner/work/short-url/short-url/internal/infra/sqlite
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.1498389Z [gosec] 2026/11/04 05:07:55 Import directory: /home/runner/work/short-url/short-url/internal/httpapi
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.9967962Z [gosec] 2026/11/04 05:07:55 Checking package: config
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:55.9996905Z [gosec] 2026/11/04 05:07:55 Checking file: /home/runner/work/short-url/short-url/internal/config/config.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0063886Z [gosec] 2026/11/04 05:07:56 Checking package: application
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0065329Z [gosec] 2026/11/04 05:07:56 Checking file: /home/runner/work/short-url/short-url/internal/application/redirect.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0067113Z [gosec] 2026/11/04 05:07:56 Checking file: /home/runner/work/short-url/short-url/internal/application/service.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0074231Z [gosec] 2026/11/04 05:07:56 Checking package: config
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0075535Z [gosec] 2026/11/04 05:07:56 Checking file: /home/runner/work/short-url/short-url/internal/config/config.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0079339Z [gosec] 2026/11/04 05:07:56 Checking file: /home/runner/work/short-url/short-url/internal/config/config_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0093998Z [gosec] 2026/11/04 05:07:56 Checking package: application_test
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0099418Z [gosec] 2026/11/04 05:07:56 Checking file: /home/runner/work/short-url/short-url/internal/application/create_retry_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0101434Z [gosec] 2026/11/04 05:07:56 Checking file: /home/runner/work/short-url/short-url/internal/application/redirect_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0117383Z [gosec] 2026/11/04 05:07:56 Checking file: /home/runner/work/short-url/short-url/internal/application/service_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0137402Z [gosec] 2026/11/04 05:07:56 Checking package: main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0147942Z [gosec] 2026/11/04 05:07:56 Import directory: /home/runner/work/short-url/short-url/internal/integration
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0150731Z [gosec] 2026/11/04 05:07:56 Checking package: main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.0171333Z [gosec] 2026/11/04 05:07:56 Import directory: /home/runner/work/short-url/short-url/internal/observability
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.2221387Z [gosec] 2026/11/04 05:07:56 Checking package: observability
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.2257593Z [gosec] 2026/11/04 05:07:56 Checking file: /home/runner/work/short-url/short-url/internal/observability/hooks.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.2337140Z [gosec] 2026/11/04 05:07:56 Checking package: observability
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.2348141Z [gosec] 2026/11/04 05:07:56 Checking file: /home/runner/work/short-url/short-url/internal/observability/hooks.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.2349920Z [gosec] 2026/11/04 05:07:56 Checking file: /home/runner/work/short-url/short-url/internal/observability/hooks_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.2403358Z [gosec] 2026/11/04 05:07:56 Checking package: main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.2412371Z [gosec] 2026/11/04 05:07:56 Import directory: /home/runner/work/short-url/short-url/internal/ports
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.3649344Z [gosec] 2026/11/04 05:07:56 Checking package: ports
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.3650831Z [gosec] 2026/11/04 05:07:56 Checking file: /home/runner/work/short-url/short-url/internal/ports/store.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:07:56.3654783Z [gosec] 2026/11/04 05:07:56 Import directory: /home/runner/work/short-url/short-url/cmd/shorturl
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.4845574Z [gosec] 2026/11/04 05:08:30 Checking package: httpapi
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.4865039Z [gosec] 2026/11/04 05:08:30 Checking package: sqlite
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.4866826Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/adapter.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.4868492Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/infra/sqlite/store.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.4870151Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/mapper.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.4885747Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/response.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.4908467Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/router.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.4932763Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/security_headers.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.4987379Z [gosec] 2026/11/04 05:08:30 Checking package: sqlite
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5017592Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/infra/sqlite/store.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5034990Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/infra/sqlite/store_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5118095Z [gosec] 2026/11/04 05:08:30 Checking package: main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5196626Z [gosec] 2026/11/04 05:08:30 Import directory: /home/runner/work/short-url/short-url/internal/domain
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5227897Z [gosec] 2026/11/04 05:08:30 Checking package: httpapi
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5229773Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/adapter.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5296660Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/mapper.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5299695Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/response.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5301486Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/router.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5323812Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/security_headers.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5328696Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/mapper_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5568258Z [gosec] 2026/11/04 05:08:30 Checking package: httpapi_test
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5577801Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/bodylimit_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5617922Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/contract_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5638582Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/observability_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5653371Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/ratelimit_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5677627Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/router_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.5707623Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/httpapi/security_headers_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.6229831Z [gosec] 2026/11/04 05:08:30 Checking package: main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.6231012Z [gosec] 2026/11/04 05:08:30 Import directory: /home/runner/work/short-url/short-url/internal/health
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.6513093Z [gosec] 2026/11/04 05:08:30 Checking package: main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.6527736Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/cmd/shorturl/main.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.7138501Z [gosec] 2026/11/04 05:08:30 Checking package: main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.7167813Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/cmd/shorturl/main.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.7187584Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/cmd/shorturl/main_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.7188908Z [gosec] 2026/11/04 05:08:30 Checking package: integration
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.7190457Z [gosec] 2026/11/04 05:08:30 Checking package: integration
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.7217831Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/integration/api_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.7222141Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/integration/ratelimit_e2e_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.7417958Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/integration/security_headers_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.7910854Z [gosec] 2026/11/04 05:08:30 Checking package: main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.7926298Z [gosec] 2026/11/04 05:08:30 Import directory: /home/runner/work/short-url/short-url/internal/ratelimit
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8318825Z [gosec] 2026/11/04 05:08:30 Checking package: main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8498051Z [gosec] 2026/11/04 05:08:30 Checking package: domain
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8527968Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/domain/errors.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8547058Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/domain/generator.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8549426Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/domain/types.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8551255Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/domain/validator.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8585684Z [gosec] 2026/11/04 05:08:30 Checking package: domain
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8587179Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/domain/errors.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8588594Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/domain/generator.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8589860Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/domain/types.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8591394Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/domain/validator.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8600131Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/domain/generator_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8602158Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/domain/validator_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8658035Z [gosec] 2026/11/04 05:08:30 Checking package: main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8807499Z [gosec] 2026/11/04 05:08:30 Checking package: health
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8808744Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/health/health.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8815390Z [gosec] 2026/11/04 05:08:30 Checking package: health
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8816922Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/health/health.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8818576Z [gosec] 2026/11/04 05:08:30 Checking file: /home/runner/work/short-url/short-url/internal/health/health_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:30.8819765Z [gosec] 2026/11/04 05:08:30 Checking package: main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0597889Z [gosec] 2026/11/04 05:08:31 Checking package: ratelimit
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0612511Z [gosec] 2026/11/04 05:08:31 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/guard.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0614806Z [gosec] 2026/11/04 05:08:31 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/source.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0632439Z [gosec] 2026/11/04 05:08:31 Checking package: ratelimit
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0633507Z [gosec] 2026/11/04 05:08:31 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/guard.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0639480Z [gosec] 2026/11/04 05:08:31 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/source.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0643984Z [gosec] 2026/11/04 05:08:31 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/guard_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0659139Z [gosec] 2026/11/04 05:08:31 Checking file: /home/runner/work/short-url/short-url/internal/ratelimit/source_test.go
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0734300Z [gosec] 2026/11/04 05:08:31 Checking package: main
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0741540Z Results:
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0741751Z 
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0741758Z 
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0741897Z Summary:
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0742588Z   Gosec  : dev
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0743045Z   Files  : 57
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0743370Z   Lines  : 7485
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0743716Z   Nosec  : 0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0744008Z   Issues : 0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0744121Z 
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0917094Z Post job cleanup.
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.2192244Z (node:7423) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.2193589Z (Use `node --trace-deprecation ...` to show where the warning was created)
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.2264440Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOMODCACHE
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.2315857Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOCACHE
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.2354912Z /home/runner/go/pkg/mod
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.2386060Z /home/runner/.cache/go-build
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.2617955Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/short-url/short-url --files-from manifest.txt --use-compress-program zstdmt
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:34.9711278Z Failed to save: Unable to reserve cache with key setup-go-Linux-x64-ubuntu24-go-1.27.3-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b, another job may be creating this cache.
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.0224953Z Post job cleanup.
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1093698Z [command]/usr/bin/git version
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1138428Z git version 2.56.0
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1208958Z Temporarily overriding HOME='/home/runner/work/_temp/06558066-5378-4a72-9668-4c6f1dd195a0' before making global git config changes
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1210362Z Adding repository directory to the temporary git global config as a safe directory
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1215257Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1262173Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1304608Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1572100Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1602936Z http.https://github.com/.extraheader
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1614060Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1654198Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1936338Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.1987886Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.2409669Z Cleaning up orphan processes
+sast-gosec	UNKNOWN STEP	2026-11-04T05:08:35.2783364Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

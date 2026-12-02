@@ -1,0 +1,27 @@
+# 測試數統計（Test 層級事件；package 層級 pass/skip 不計）
+ci-artifact-base/go-test.json pass=181 fail=0 skip=0 CT_pass=14 pkg_skip(no test files)=1
+ci-artifact/go-test.json pass=181 fail=0 skip=0 CT_pass=14 pkg_skip(no test files)=1
+local-base-test-race.json pass=181 fail=0 skip=0 CT_pass=14 pkg_skip(no test files)=1
+local-head-test-race.json pass=181 fail=0 skip=0 CT_pass=14 pkg_skip(no test files)=1
+../../chi-v5.4.0/evidence/pre-test-json.txt pass=181 fail=0 skip=0 CT_pass=14 pkg_skip(no test files)=1
+../../chi-v5.4.0/evidence/post-test-json.txt pass=181 fail=0 skip=0 CT_pass=14 pkg_skip(no test files)=1
+# 測試名稱集合比對（CI base vs CI head vs 本機 head）
+ci-artifact-base_go-test_json.names 181 fbf1bb1700940748
+ci-artifact_go-test_json.names 181 fbf1bb1700940748
+local-base-test-race_json.names 181 fbf1bb1700940748
+local-head-test-race_json.names 181 fbf1bb1700940748
+# CT 測試清單（CI head）
+TestCT_CREATE_01_CreateReturns201CreateUrlResponse
+TestCT_CREATE_02_InvalidURLReturns400InvalidURL
+TestCT_ERR_01_AllErrorsUseEnumAndNoExtraFields
+TestCT_ERR_01_AllErrorsUseEnumAndNoExtraFields/internal_error/create
+TestCT_ERR_01_AllErrorsUseEnumAndNoExtraFields/invalid_url/create
+TestCT_ERR_01_AllErrorsUseEnumAndNoExtraFields/invalid_url/redirect_bad_code
+TestCT_ERR_01_AllErrorsUseEnumAndNoExtraFields/invalid_url/stats_bad_code
+TestCT_ERR_01_AllErrorsUseEnumAndNoExtraFields/not_found/redirect
+TestCT_ERR_01_AllErrorsUseEnumAndNoExtraFields/not_found/stats
+TestCT_ERR_01_AllErrorsUseEnumAndNoExtraFields/rate_limited/create
+TestCT_ERR_01_AllErrorsUseEnumAndNoExtraFields/rate_limited/redirect
+TestCT_REDIR_01_RedirectReturns302WithLocation
+TestCT_REDIR_02_UnknownCodeReturns404NotFound
+TestCT_STATS_01_StatsReturns200UrlStatsResponse

@@ -1,0 +1,6 @@
+go.sum bytes 4252 matches_00fedc2d True
+sha256(go.sum)= 3965f876d7567bea9d64c956300bdfc6f6a81d54916aafaffe2f7999d5ca8b20
+sha256(sha256 digest bytes)= fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b
+ops claimed fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b
+match_digest_bytes True
+old cf6b0d42 match? False

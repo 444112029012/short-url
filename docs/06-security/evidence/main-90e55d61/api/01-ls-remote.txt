@@ -1,0 +1,4 @@
+# git ls-remote 2026-12-01 13:27:50 CST
+9703390518f25e162a9d2a7d17bd62d5b0bea120	refs/heads/ci/CR-007-go-1.27.4
+90e55d61aea20d0a6eb021872ae8557a6c6b84ae	refs/heads/main
+9703390518f25e162a9d2a7d17bd62d5b0bea120	refs/pull/38/head

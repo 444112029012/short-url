@@ -1,0 +1,10 @@
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	﻿2026-12-01T05:24:02.7203583Z ##[group]Run set -euo pipefail
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T05:24:02.7204427Z ^[[36;1mset -euo pipefail^[[0m
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T05:24:02.7204919Z ^[[36;1mgot="$(go env GOVERSION)"^[[0m
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T05:24:02.7205453Z ^[[36;1mecho "go env GOVERSION=${got}"^[[0m
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T05:24:02.7206311Z ^[[36;1mif [ "${got}" != "go1.27.4" ]; then echo "::error::expected go1.27.4, got ${got}"; exit 1; fi^[[0m
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T05:24:02.7248329Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T05:24:02.7248619Z env:
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T05:24:02.7248827Z   GOTOOLCHAIN: local
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T05:24:02.7249062Z ##[endgroup]
+sca-govulncheck	Assert Go toolchain is go1.27.4 (SCR-053)	2026-12-01T05:24:02.7380625Z go env GOVERSION=go1.27.4

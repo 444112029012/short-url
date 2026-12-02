@@ -1,0 +1,283 @@
+{
+  "url": "https://api.github.com/repos/444112029012/short-url/compare/90e55d61aea20d0a6eb021872ae8557a6c6b84ae...de0d3225d1288eea5332aff3466166128ee3b744",
+  "html_url": "https://github.com/444112029012/short-url/compare/90e55d61aea20d0a6eb021872ae8557a6c6b84ae...de0d3225d1288eea5332aff3466166128ee3b744",
+  "permalink_url": "https://github.com/444112029012/short-url/compare/444112029012:90e55d6...444112029012:de0d322",
+  "diff_url": "https://github.com/444112029012/short-url/compare/90e55d61aea20d0a6eb021872ae8557a6c6b84ae...de0d3225d1288eea5332aff3466166128ee3b744.diff",
+  "patch_url": "https://github.com/444112029012/short-url/compare/90e55d61aea20d0a6eb021872ae8557a6c6b84ae...de0d3225d1288eea5332aff3466166128ee3b744.patch",
+  "base_commit": {
+    "sha": "90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+    "node_id": "C_kwDOU--etdoAKDkwZTU1ZDYxYWVhMjBkMGE2ZWIwMjE4NzJhZTg1NTdhNmM2Yjg0YWU",
+    "commit": {
+      "author": {
+        "name": "YSW",
+        "email": "144210461+444112029012@users.noreply.github.com",
+        "date": "2026-12-01T05:23:49Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-01T05:23:49Z"
+      },
+      "message": "Merge pull request #38 from 444112029012/ci/CR-007-go-1.27.4\n\nCR-007: CI 升級 Go 1.27.3 → 1.27.4（GO-2026-6859）＋ GOTOOLCHAIN: local 斷言（SCR-053）",
+      "tree": {
+        "sha": "3f7ac34d0af979e09b73c8d4c2c893bf45d05942",
+        "url": "https://api.github.com/repos/444112029012/short-url/git/trees/3f7ac34d0af979e09b73c8d4c2c893bf45d05942"
+      },
+      "url": "https://api.github.com/repos/444112029012/short-url/git/commits/90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDlnlCRC1aQ7uu5UhlAAA+9QQAFE1E+4lrNehFt22jacBvpbf\ngmcNRacBuquYNg9P22AsiXOx04hRVETn2rlM9Y92ibhGNddJ6Vd+4gQ65MabwT9N\nwH7oBU6zNigIZ6d/MLhtGVV1qyavzktC15UsuU6AjzOCx0vaEeG2i0NYmXNGsme0\nWRnQsLwqUzeMK4zFW2xAxGRlX32wyGbHESSCmjj4X71RTbPY5wzidZR+vP8eXIsy\naZw6JQsl5lD08+qYGEUAYTsZ5wUp4Qb705tV5KItivL1ABvz/avYDvxrW+pWXgQy\n8Ik/aAYQpf//PW/x6/ZxyJEoR+YSnZ+nJID3vRcl9x+92HR2B625Yih5/cvGRD29\nslZN+RLpcgeN9qBKZrid10En5HfbMv0YaYWGOQw2p8xgiJUdeVWhfYWPszvUap1D\nrvMv7euQDzK1xnKiCEVS2urRJEEZ2smNlCOk1Jpc9Q810PHNcYdvWBpjrc4d1hM2\nVS9S5FzhgkNOe4aqnoX6bcq7lozdSwm8Xw1stLzpYQjDsbxW7ffAnDNo/+Dkwqnn\ndZoE+lpTfvgzOio1JmjXLBTXN/z/ZaUt3iKkmZXVOyyqjoiUDaDs6DTMtZXaQcqx\nuGBa2E7OsiQt5rbjbrWsVB8x9N0zvqLD0vF0Us/A4sxHMk4DNqNihm1fbwYUfBx4\nM2sm20ZTXfamWSkB+qS7\n=IYh0\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 3f7ac34d0af979e09b73c8d4c2c893bf45d05942\nparent 00fedc2d131b58e23961df6f410776fc39dd280f\nparent 9703390518f25e162a9d2a7d17bd62d5b0bea120\nauthor YSW <144210461+444112029012@users.noreply.github.com> 1796102629 +0800\ncommitter GitHub <noreply@github.com> 1796102629 +0800\n\nMerge pull request #38 from 444112029012/ci/CR-007-go-1.27.4\n\nCR-007: CI 升級 Go 1.27.3 → 1.27.4（GO-2026-6859）＋ GOTOOLCHAIN: local 斷言（SCR-053）",
+        "verified_at": "2026-12-01T05:23:49Z"
+      }
+    },
+    "url": "https://api.github.com/repos/444112029012/short-url/commits/90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+    "html_url": "https://github.com/444112029012/short-url/commit/90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+    "comments_url": "https://api.github.com/repos/444112029012/short-url/commits/90e55d61aea20d0a6eb021872ae8557a6c6b84ae/comments",
+    "author": {
+      "login": "444112029012",
+      "id": 144210461,
+      "node_id": "U_kgDOCJh6HQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/444112029012",
+      "html_url": "https://github.com/444112029012",
+      "followers_url": "https://api.github.com/users/444112029012/followers",
+      "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+      "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+      "organizations_url": "https://api.github.com/users/444112029012/orgs",
+      "repos_url": "https://api.github.com/users/444112029012/repos",
+      "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/444112029012/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "00fedc2d131b58e23961df6f410776fc39dd280f",
+        "url": "https://api.github.com/repos/444112029012/short-url/commits/00fedc2d131b58e23961df6f410776fc39dd280f",
+        "html_url": "https://github.com/444112029012/short-url/commit/00fedc2d131b58e23961df6f410776fc39dd280f"
+      },
+      {
+        "sha": "9703390518f25e162a9d2a7d17bd62d5b0bea120",
+        "url": "https://api.github.com/repos/444112029012/short-url/commits/9703390518f25e162a9d2a7d17bd62d5b0bea120",
+        "html_url": "https://github.com/444112029012/short-url/commit/9703390518f25e162a9d2a7d17bd62d5b0bea120"
+      }
+    ]
+  },
+  "merge_base_commit": {
+    "sha": "90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+    "node_id": "C_kwDOU--etdoAKDkwZTU1ZDYxYWVhMjBkMGE2ZWIwMjE4NzJhZTg1NTdhNmM2Yjg0YWU",
+    "commit": {
+      "author": {
+        "name": "YSW",
+        "email": "144210461+444112029012@users.noreply.github.com",
+        "date": "2026-12-01T05:23:49Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-01T05:23:49Z"
+      },
+      "message": "Merge pull request #38 from 444112029012/ci/CR-007-go-1.27.4\n\nCR-007: CI 升級 Go 1.27.3 → 1.27.4（GO-2026-6859）＋ GOTOOLCHAIN: local 斷言（SCR-053）",
+      "tree": {
+        "sha": "3f7ac34d0af979e09b73c8d4c2c893bf45d05942",
+        "url": "https://api.github.com/repos/444112029012/short-url/git/trees/3f7ac34d0af979e09b73c8d4c2c893bf45d05942"
+      },
+      "url": "https://api.github.com/repos/444112029012/short-url/git/commits/90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDlnlCRC1aQ7uu5UhlAAA+9QQAFE1E+4lrNehFt22jacBvpbf\ngmcNRacBuquYNg9P22AsiXOx04hRVETn2rlM9Y92ibhGNddJ6Vd+4gQ65MabwT9N\nwH7oBU6zNigIZ6d/MLhtGVV1qyavzktC15UsuU6AjzOCx0vaEeG2i0NYmXNGsme0\nWRnQsLwqUzeMK4zFW2xAxGRlX32wyGbHESSCmjj4X71RTbPY5wzidZR+vP8eXIsy\naZw6JQsl5lD08+qYGEUAYTsZ5wUp4Qb705tV5KItivL1ABvz/avYDvxrW+pWXgQy\n8Ik/aAYQpf//PW/x6/ZxyJEoR+YSnZ+nJID3vRcl9x+92HR2B625Yih5/cvGRD29\nslZN+RLpcgeN9qBKZrid10En5HfbMv0YaYWGOQw2p8xgiJUdeVWhfYWPszvUap1D\nrvMv7euQDzK1xnKiCEVS2urRJEEZ2smNlCOk1Jpc9Q810PHNcYdvWBpjrc4d1hM2\nVS9S5FzhgkNOe4aqnoX6bcq7lozdSwm8Xw1stLzpYQjDsbxW7ffAnDNo/+Dkwqnn\ndZoE+lpTfvgzOio1JmjXLBTXN/z/ZaUt3iKkmZXVOyyqjoiUDaDs6DTMtZXaQcqx\nuGBa2E7OsiQt5rbjbrWsVB8x9N0zvqLD0vF0Us/A4sxHMk4DNqNihm1fbwYUfBx4\nM2sm20ZTXfamWSkB+qS7\n=IYh0\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 3f7ac34d0af979e09b73c8d4c2c893bf45d05942\nparent 00fedc2d131b58e23961df6f410776fc39dd280f\nparent 9703390518f25e162a9d2a7d17bd62d5b0bea120\nauthor YSW <144210461+444112029012@users.noreply.github.com> 1796102629 +0800\ncommitter GitHub <noreply@github.com> 1796102629 +0800\n\nMerge pull request #38 from 444112029012/ci/CR-007-go-1.27.4\n\nCR-007: CI 升級 Go 1.27.3 → 1.27.4（GO-2026-6859）＋ GOTOOLCHAIN: local 斷言（SCR-053）",
+        "verified_at": "2026-12-01T05:23:49Z"
+      }
+    },
+    "url": "https://api.github.com/repos/444112029012/short-url/commits/90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+    "html_url": "https://github.com/444112029012/short-url/commit/90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+    "comments_url": "https://api.github.com/repos/444112029012/short-url/commits/90e55d61aea20d0a6eb021872ae8557a6c6b84ae/comments",
+    "author": {
+      "login": "444112029012",
+      "id": 144210461,
+      "node_id": "U_kgDOCJh6HQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/444112029012",
+      "html_url": "https://github.com/444112029012",
+      "followers_url": "https://api.github.com/users/444112029012/followers",
+      "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+      "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+      "organizations_url": "https://api.github.com/users/444112029012/orgs",
+      "repos_url": "https://api.github.com/users/444112029012/repos",
+      "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/444112029012/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "00fedc2d131b58e23961df6f410776fc39dd280f",
+        "url": "https://api.github.com/repos/444112029012/short-url/commits/00fedc2d131b58e23961df6f410776fc39dd280f",
+        "html_url": "https://github.com/444112029012/short-url/commit/00fedc2d131b58e23961df6f410776fc39dd280f"
+      },
+      {
+        "sha": "9703390518f25e162a9d2a7d17bd62d5b0bea120",
+        "url": "https://api.github.com/repos/444112029012/short-url/commits/9703390518f25e162a9d2a7d17bd62d5b0bea120",
+        "html_url": "https://github.com/444112029012/short-url/commit/9703390518f25e162a9d2a7d17bd62d5b0bea120"
+      }
+    ]
+  },
+  "status": "ahead",
+  "ahead_by": 1,
+  "behind_by": 0,
+  "total_commits": 1,
+  "commits": [
+    {
+      "sha": "de0d3225d1288eea5332aff3466166128ee3b744",
+      "node_id": "C_kwDOU--etdoAKGRlMGQzMjI1ZDEyODhlZWE1MzMyYWZmMzQ2NjE2NjEyOGVlM2I3NDQ",
+      "commit": {
+        "author": {
+          "name": "444112029012",
+          "email": "144210461+444112029012@users.noreply.github.com",
+          "date": "2026-12-01T05:29:34Z"
+        },
+        "committer": {
+          "name": "444112029012",
+          "email": "144210461+444112029012@users.noreply.github.com",
+          "date": "2026-12-01T05:29:34Z"
+        },
+        "message": "canary: 加入 G404 弱亂數樣本（CR-007，不合併）\n\n驗證 sast-gosec 對 G404 HIGH 會紅燈後即刪此分支，不得合併。",
+        "tree": {
+          "sha": "e4df1ff1fd02cb1b21fc761c9297320a99c14c5c",
+          "url": "https://api.github.com/repos/444112029012/short-url/git/trees/e4df1ff1fd02cb1b21fc761c9297320a99c14c5c"
+        },
+        "url": "https://api.github.com/repos/444112029012/short-url/git/commits/de0d3225d1288eea5332aff3466166128ee3b744",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/444112029012/short-url/commits/de0d3225d1288eea5332aff3466166128ee3b744",
+      "html_url": "https://github.com/444112029012/short-url/commit/de0d3225d1288eea5332aff3466166128ee3b744",
+      "comments_url": "https://api.github.com/repos/444112029012/short-url/commits/de0d3225d1288eea5332aff3466166128ee3b744/comments",
+      "author": {
+        "login": "444112029012",
+        "id": 144210461,
+        "node_id": "U_kgDOCJh6HQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/444112029012",
+        "html_url": "https://github.com/444112029012",
+        "followers_url": "https://api.github.com/users/444112029012/followers",
+        "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+        "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+        "organizations_url": "https://api.github.com/users/444112029012/orgs",
+        "repos_url": "https://api.github.com/users/444112029012/repos",
+        "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/444112029012/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "444112029012",
+        "id": 144210461,
+        "node_id": "U_kgDOCJh6HQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/444112029012",
+        "html_url": "https://github.com/444112029012",
+        "followers_url": "https://api.github.com/users/444112029012/followers",
+        "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+        "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+        "organizations_url": "https://api.github.com/users/444112029012/orgs",
+        "repos_url": "https://api.github.com/users/444112029012/repos",
+        "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/444112029012/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+          "url": "https://api.github.com/repos/444112029012/short-url/commits/90e55d61aea20d0a6eb021872ae8557a6c6b84ae",
+          "html_url": "https://github.com/444112029012/short-url/commit/90e55d61aea20d0a6eb021872ae8557a6c6b84ae"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "ccc48c14ee5853b9f18b47e60d30f042ce980cf9",
+      "filename": "internal/cr007canary/canary.go",
+      "status": "added",
+      "additions": 15,
+      "deletions": 0,
+      "changes": 15,
+      "blob_url": "https://github.com/444112029012/short-url/blob/de0d3225d1288eea5332aff3466166128ee3b744/internal%2Fcr007canary%2Fcanary.go",
+      "raw_url": "https://github.com/444112029012/short-url/raw/de0d3225d1288eea5332aff3466166128ee3b744/internal%2Fcr007canary%2Fcanary.go",
+      "contents_url": "https://api.github.com/repos/444112029012/short-url/contents/internal%2Fcr007canary%2Fcanary.go?ref=de0d3225d1288eea5332aff3466166128ee3b744",
+      "patch": "@@ -0,0 +1,15 @@\n+// Package cr007canary 是 CR-007 G404 金絲雀假樣本（樣本沿用 CR-005／CR-006），驗證 sast-gosec 紅燈後即刪分支，不合併。\n+package cr007canary\n+\n+import \"math/rand\"\n+\n+const alphabet = \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789\"\n+\n+// NewToken 故意以 math/rand 產生 token（G404：弱亂數）。\n+func NewToken(n int) string {\n+\tb := make([]byte, n)\n+\tfor i := range b {\n+\t\tb[i] = alphabet[rand.Intn(len(alphabet))]\n+\t}\n+\treturn string(b)\n+}"
+    }
+  ]
+}

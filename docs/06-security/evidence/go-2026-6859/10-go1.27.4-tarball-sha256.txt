@@ -1,0 +1,8 @@
+filename=go1.27.4.linux-amd64.tar.gz
+url=https://go.dev/dl/go1.27.4.linux-amd64.tar.gz
+official_sha256=7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840
+computed_sha256=7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840
+size_bytes=70680823
+source=go.dev/dl/?mode=json linux/amd64 archive
+local_go_version=go version go1.27.4 linux/amd64
+verified_at=2026-11-19 15:56:53 CST

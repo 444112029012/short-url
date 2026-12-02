@@ -1,0 +1,8 @@
+# Rename addendum to evidence/canary-de0d3225/ — written by 24 號 (evidence/pr39-b0da9eda/24-security-gitleaks-h1-ruling-and-gotxt-rename.md)
+# Original SHA256SUMS sha256 (unchanged, not modified): 3c124f530e9eba8a78e6e866e0ada93323e5804d938c4b708badb370bca0b372
+# Line 10 of the original lists the pre-rename name 'local-aux/canary.go'; that file is now 'local-aux/canary.go.txt' (bytes unchanged).
+# This addendum does not replace the original SHA256SUMS and is not listed in it.
+# Verify: sha256sum -c --ignore-missing SHA256SUMS && sha256sum -c SHA256SUMS.rename-24
+# Created: 2026-12-02 10:02:33 Asia/Taipei (UTC+8, from date)
+
+85a5477ceda79813088f1470727f4d1ff2fce241bc145a689892f8d4779126a4  local-aux/canary.go.txt

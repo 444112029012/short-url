@@ -1,0 +1,124 @@
+[gosec] 2026/11/19 16:53:24 Including rules: default
+[gosec] 2026/11/19 16:53:24 Excluding rules: default
+[gosec] 2026/11/19 16:53:24 Including analyzers: default
+[gosec] 2026/11/19 16:53:24 Excluding analyzers: default
+[gosec] 2026/11/19 16:53:24 Import directory: /workspace/sec-go1274/cr007-canary-gosec/internal/observability
+[gosec] 2026/11/19 16:53:24 Import directory: /workspace/sec-go1274/cr007-canary-gosec/internal/health
+[gosec] 2026/11/19 16:53:24 Import directory: /workspace/sec-go1274/cr007-canary-gosec/internal/integration
+[gosec] 2026/11/19 16:53:24 Import directory: /workspace/sec-go1274/cr007-canary-gosec/internal/application
+[gosec] 2026/11/19 16:53:24 Import directory: /workspace/sec-go1274/cr007-canary-gosec/internal/cr007canary
+[gosec] 2026/11/19 16:53:24 Import directory: /workspace/sec-go1274/cr007-canary-gosec/internal/config
+[gosec] 2026/11/19 16:53:24 Import directory: /workspace/sec-go1274/cr007-canary-gosec/cmd/shorturl
+[gosec] 2026/11/19 16:53:24 Import directory: /workspace/sec-go1274/cr007-canary-gosec/internal/domain
+[gosec] 2026/11/19 16:53:25 Checking package: cr007canary
+[gosec] 2026/11/19 16:53:25 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/cr007canary/canary.go
+[gosec] 2026/11/19 16:53:25 Import directory: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi
+[gosec] 2026/11/19 16:53:26 Checking package: health
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/health/health.go
+[gosec] 2026/11/19 16:53:26 Checking package: health
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/health/health.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/health/health_test.go
+[gosec] 2026/11/19 16:53:26 Checking package: main
+[gosec] 2026/11/19 16:53:26 Import directory: /workspace/sec-go1274/cr007-canary-gosec/internal/infra/sqlite
+[gosec] 2026/11/19 16:53:26 Checking package: config
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/config/config.go
+[gosec] 2026/11/19 16:53:26 Checking package: application
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/application/redirect.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/application/service.go
+[gosec] 2026/11/19 16:53:26 Checking package: domain
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/domain/errors.go
+[gosec] 2026/11/19 16:53:26 Checking package: observability
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/domain/generator.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/observability/hooks.go
+[gosec] 2026/11/19 16:53:26 Checking package: application_test
+[gosec] 2026/11/19 16:53:26 Checking package: config
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/application/create_retry_test.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/config/config.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/application/redirect_test.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/config/config_test.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/application/service_test.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/domain/types.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/domain/validator.go
+[gosec] 2026/11/19 16:53:26 Checking package: domain
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/domain/errors.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/domain/generator.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/domain/types.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/domain/validator.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/domain/generator_test.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/domain/validator_test.go
+[gosec] 2026/11/19 16:53:26 Checking package: main
+[gosec] 2026/11/19 16:53:26 Checking package: observability
+[gosec] 2026/11/19 16:53:26 Checking package: main
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/observability/hooks.go
+[gosec] 2026/11/19 16:53:26 Import directory: /workspace/sec-go1274/cr007-canary-gosec/internal/ports
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/observability/hooks_test.go
+[gosec] 2026/11/19 16:53:26 Import directory: /workspace/sec-go1274/cr007-canary-gosec/internal/ratelimit
+[gosec] 2026/11/19 16:53:26 Checking package: main
+[gosec] 2026/11/19 16:53:26 Checking package: main
+[gosec] 2026/11/19 16:53:26 Checking package: ports
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/ports/store.go
+[gosec] 2026/11/19 16:53:26 Checking package: ratelimit
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/ratelimit/guard.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/ratelimit/source.go
+[gosec] 2026/11/19 16:53:26 Checking package: ratelimit
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/ratelimit/guard.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/ratelimit/source.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/ratelimit/guard_test.go
+[gosec] 2026/11/19 16:53:26 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/ratelimit/source_test.go
+[gosec] 2026/11/19 16:53:26 Checking package: main
+[gosec] 2026/11/19 16:53:39 Checking package: sqlite
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/infra/sqlite/store.go
+[gosec] 2026/11/19 16:53:39 Checking package: sqlite
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/infra/sqlite/store.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/infra/sqlite/store_test.go
+[gosec] 2026/11/19 16:53:39 Checking package: main
+[gosec] 2026/11/19 16:53:39 Checking package: httpapi
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/adapter.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/mapper.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/response.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/router.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/security_headers.go
+[gosec] 2026/11/19 16:53:39 Checking package: httpapi
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/adapter.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/mapper.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/response.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/router.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/security_headers.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/mapper_test.go
+[gosec] 2026/11/19 16:53:39 Checking package: httpapi_test
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/bodylimit_test.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/contract_test.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/observability_test.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/ratelimit_test.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/router_test.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/httpapi/security_headers_test.go
+[gosec] 2026/11/19 16:53:39 Checking package: main
+[gosec] 2026/11/19 16:53:39 Checking package: integration
+[gosec] 2026/11/19 16:53:39 Checking package: integration
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/integration/api_test.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/integration/ratelimit_e2e_test.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/internal/integration/security_headers_test.go
+[gosec] 2026/11/19 16:53:39 Checking package: main
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/cmd/shorturl/main.go
+[gosec] 2026/11/19 16:53:39 Checking package: main
+[gosec] 2026/11/19 16:53:39 Checking package: main
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/cmd/shorturl/main.go
+[gosec] 2026/11/19 16:53:39 Checking file: /workspace/sec-go1274/cr007-canary-gosec/cmd/shorturl/main_test.go
+[gosec] 2026/11/19 16:53:39 Checking package: main
+Results:
+
+
+[/workspace/sec-go1274/cr007-canary-gosec/internal/cr007canary/canary.go:12] - G404 (CWE-338): Use of weak random number generator (math/rand or math/rand/v2 instead of crypto/rand) (Confidence: MEDIUM, Severity: HIGH)
+    11: 	for i := range b {
+  > 12: 		b[i] = alphabet[rand.Intn(len(alphabet))]
+    13: 	}
+
+Autofix: 
+
+Summary:
+  Gosec  : dev
+  Files  : 58
+  Lines  : 7500
+  Nosec  : 0
+  Issues : 1
+

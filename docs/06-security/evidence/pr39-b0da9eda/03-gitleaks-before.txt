@@ -1,0 +1,15 @@
+24 號附件 03：處理前的 gitleaks 掃描（gitleaks 8.21.2，預設規則，無 .gitleaksignore）
+指令：gitleaks detect --no-git --source . --redact --report-format json（工作目錄 docs/06-security/，未做任何 24 號變更前）
+
+本機 docs/06-security/ 全目錄：5 筆（報告檔 scan-before/gitleaks-before.json，--redact；掃描時間 2026-12-02 10:00:12 Asia/Taipei，取自檔案 mtime）
+  - generic-api-key evidence/cr-006-m5/474756381bd170beb3a5d723b63f1b8ba48b2add/01-m5-1-head.txt:17 entropy=3.61
+  - generic-api-key evidence/cr-006-m5/474756381bd170beb3a5d723b63f1b8ba48b2add/04-m5-4-gosec-buildinfo.txt:49 entropy=4.94
+  - generic-api-key evidence/cr-006-m5/826d5d34d676e11f52e204e155ea271c7d811581/01-m5-1-head.txt:19 entropy=3.53
+  - generic-api-key evidence/cr-006-m5/826d5d34d676e11f52e204e155ea271c7d811581/04-m5-4-gosec-buildinfo.txt:49 entropy=4.94
+  - generic-api-key evidence/cr-007-review/install/gosec-h1-verify.txt:50 entropy=4.94
+  → 前 4 筆為 38 號已裁定、本機保存不進 repo 的 cr-006-m5 檔案；最後 1 筆為本次新命中（24 號 §1）
+
+指令：同上，source 為 /workspace/docs-pr-cr007/short-url（唯讀，維運整合工作樹，HEAD b0da9ed；含各部門全部 docs）
+整合工作樹：1 筆（報告檔 scan-other/docs-pr-cr007-worktree.json，--redact；掃描時間 2026-12-02 10:02:46 Asia/Taipei，取自檔案 mtime）
+  - generic-api-key docs/06-security/evidence/cr-007-review/install/gosec-h1-verify.txt:50 entropy=4.94
+  → 工作樹只有 1 筆，即本次新命中；cr-006-m5 的 4 檔不在該工作樹。注意：--no-git 只掃工作樹檔案，不含 commit 歷史

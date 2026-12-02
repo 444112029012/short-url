@@ -1,0 +1,54 @@
+commit 9703390518f25e162a9d2a7d17bd62d5b0bea120
+Author: 444112029012 <144210461+444112029012@users.noreply.github.com>
+Date:   Thu Nov 19 16:06:00 2026 +0800
+
+    ci: 將 Go 釘為 1.27.4，並設 GOTOOLCHAIN=local（CR-007）
+    
+    修 GO-2026-6859，併 SCR-053。同一 commit 改：
+    - go.mod 第 3 行（不加 toolchain 行）
+    - workflow 檔頭註解、三處 setup-go 的 go-version
+    - 三個 Go job（sast-gosec、sca-govulncheck、unit-test）各在
+      job 層級設 GOTOOLCHAIN: local，並在 setup-go 之後加
+      「Assert Go toolchain is go1.27.4 (SCR-053)」斷言步驟
+    - README.md 與 README.en.md 第 16 行釘版句
+    門檻、四個 required job 名稱、gosec pin／h1、setup-go SHA、
+    check-latest: false、dependency-review、ruleset 均不變。
+
+diff --git a/README.en.md b/README.en.md
+index f7acd99..e99491b 100644
+--- a/README.en.md
++++ b/README.en.md
+@@ -13,7 +13,7 @@ Short URL service in Go (chi router, SQLite via `modernc.org/sqlite`, no cgo nee
+ 
+ ## Prerequisites
+ 
+-- Go 1.27.x (`go.mod` declares `go 1.27.3`; CI pins 1.27.3).
++- Go 1.27.x (`go.mod` declares `go 1.27.4`; CI pins 1.27.4).
+ - `curl` for the examples below.
+ 
+ ## Build and run
+diff --git a/README.md b/README.md
+index 4211f1d..1327044 100644
+--- a/README.md
++++ b/README.md
+@@ -13,7 +13,7 @@
+ 
+ ## 前置需求
+ 
+-- Go 1.27.x（`go.mod` 宣告 `go 1.27.3`；CI 固定使用 1.27.3）。
++- Go 1.27.x（`go.mod` 宣告 `go 1.27.4`；CI 固定使用 1.27.4）。
+ - `curl`，用於下方範例。
+ 
+ ## 建置與執行
+diff --git a/go.mod b/go.mod
+index 9fea026..ddc87cb 100644
+--- a/go.mod
++++ b/go.mod
+@@ -1,6 +1,6 @@
+ module github.com/444112029012/short-url
+ 
+-go 1.27.3
++go 1.27.4
+ 
+ require (
+ 	github.com/go-chi/chi/v5 v5.4.0

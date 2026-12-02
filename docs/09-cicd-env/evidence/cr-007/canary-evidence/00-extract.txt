@@ -1,0 +1,28 @@
+來源：gh run view 46590628266 -R 444112029012/short-url --log
+取回時間：2026-12-01 14:29:35（Asia/Taipei，UTC+8）
+帳號：444112029012
+event=workflow_dispatch，head_branch=canary/cr007-g404-red
+head_sha=de0d3225d1288eea5332aff3466166128ee3b744
+conclusion=failure，status=completed
+html_url=https://github.com/444112029012/short-url/actions/runs/46590628266
+created/started=2026-12-01T06:27:53Z ＝ 2026-12-01 14:27:53（Asia/Taipei，UTC+8）
+updated/completed=2026-12-01T06:29:07Z ＝ 2026-12-01 14:29:07（Asia/Taipei，UTC+8）
+本分支僅此一個 run（無因 push 而另開的 push event run；workflow 只在 main push／PR to main／workflow_dispatch 觸發）。
+
+jobs：
+  sast-gosec        142447314672  failure  14:27:57～14:29:07  https://github.com/444112029012/short-url/actions/runs/46590628266/job/142447314672
+    步驟「Run gosec (block HIGH/CRITICAL)」conclusion=failure
+  unit-test         142447314990  success  14:27:57～14:29:01  https://github.com/444112029012/short-url/actions/runs/46590628266/job/142447314990
+  secrets-gitleaks  142447315074  success  14:27:57～14:28:03  https://github.com/444112029012/short-url/actions/runs/46590628266/job/142447315074
+  sca-govulncheck   142447315134  success  14:27:58～14:28:15  https://github.com/444112029012/short-url/actions/runs/46590628266/job/142447315134
+
+---- sast-gosec「Run gosec」擷取（job-sast-gosec.log 列號）----
+273: 命令列仍為 "$(go env GOPATH)/bin/gosec" -fmt=text -no-fail=false -severity=high -tests ./...
+361: Checking file: .../internal/cr007canary/canary.go
+388: [/home/runner/work/short-url/short-url/internal/cr007canary/canary.go:12] - G404 (CWE-338): Use of weak random number generator (math/rand or math/rand/v2 instead of crypto/rand) (Confidence: MEDIUM, Severity: HIGH)
+390:   > 12: 		b[i] = alphabet[rand.Intn(len(alphabet))]
+395–400: Summary：Gosec dev／Files 58／Lines 7500／Nosec 0／Issues 1
+402: ##[error]Process completed with exit code 1.
+
+斷言步驟三個 Go job 皆有 go env GOVERSION=go1.27.4（sast-gosec 亦 success，紅燈只在 Run gosec）。
+sca-govulncheck「Run govulncheck」仍有 No vulnerabilities found.

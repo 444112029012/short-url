@@ -1,0 +1,6 @@
+date: 2026-11-19 15:50:52 CST
+cwd: /workspace/sec-go1274/short-url
+git: 80bac18a9ce721cc6303194bbbd0e7a3b90adebe
+go: go version go1.27.3 linux/amd64
+which go: /usr/local/go/bin/go
+govulncheck: Go: go1.27.3 Scanner: govulncheck@v1.8.0 DB: https://vuln.go.dev DB updated: 2026-11-11 02:51:11 +0000 UTC  

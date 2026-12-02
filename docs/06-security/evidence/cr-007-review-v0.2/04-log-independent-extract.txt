@@ -1,0 +1,26 @@
+log_sha256 4f67d36a838a30cf11bf58ae40843f67ae8f60a9ded22f9107d1dd4c5cb97016 bytes 117854
+Files\s*:\s*\d+ ['Files  : 57']
+Lines\s*:\s*\d+ ['Lines  : 7485']
+Nosec\s*:\s*\d+ ['Nosec  : 0']
+Issues\s*:\s*\d+ ['Issues : 0']
+--- GOTOOLCHAIN= count 3
+--- GOVERSION= count 3
+--- Setup go version spec count 3
+--- go version go1. count 3
+116: unit-test	UNKNOWN STEP	2026-11-04T05:06:27.2291146Z Setup go version spec 1.27.3
+134: unit-test	UNKNOWN STEP	2026-11-04T05:06:35.3245775Z go version go1.27.3 linux/amd64
+178: unit-test	UNKNOWN STEP	2026-11-04T05:06:35.4650416Z GOTOOLCHAIN='auto'
+181: unit-test	UNKNOWN STEP	2026-11-04T05:06:35.4651345Z GOVERSION='go1.27.3'
+385: sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.9567833Z Setup go version spec 1.27.3
+403: sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:41.1871730Z go version go1.27.3 linux/amd64
+447: sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2110879Z GOTOOLCHAIN='auto'
+450: sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2112041Z GOVERSION='go1.27.3'
+810: sast-gosec	UNKNOWN STEP	2026-11-04T05:06:27.1474558Z Setup go version spec 1.27.3
+828: sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.2533570Z go version go1.27.3 linux/amd64
+872: sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4046248Z GOTOOLCHAIN='auto'
+875: sast-gosec	UNKNOWN STEP	2026-11-04T05:06:35.4047645Z GOVERSION='go1.27.3'
+1063: sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0743045Z   Files  : 57
+1064: sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0743370Z   Lines  : 7485
+1065: sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0743716Z   Nosec  : 0
+1066: sast-gosec	UNKNOWN STEP	2026-11-04T05:08:31.0744008Z   Issues : 0
+artifacts file {"total_count":0,"artifacts":[]} sha 244563f989470892c537c9a4622920af0d228ee4528f7d00c64a06d6cd95856c

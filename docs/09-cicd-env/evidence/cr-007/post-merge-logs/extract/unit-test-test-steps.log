@@ -1,0 +1,23 @@
+unit-test	go test (-race, JSON)	﻿2026-12-01T05:24:30.0348822Z ##[group]Run set -euo pipefail
+unit-test	go test (-race, JSON)	2026-12-01T05:24:30.0349133Z ^[[36;1mset -euo pipefail^[[0m
+unit-test	go test (-race, JSON)	2026-12-01T05:24:30.0349406Z ^[[36;1mgo test -race -json ./... | tee go-test.json > /dev/null^[[0m
+unit-test	go test (-race, JSON)	2026-12-01T05:24:30.0381815Z shell: /usr/bin/bash -e {0}
+unit-test	go test (-race, JSON)	2026-12-01T05:24:30.0382058Z env:
+unit-test	go test (-race, JSON)	2026-12-01T05:24:30.0382261Z   GOTOOLCHAIN: local
+unit-test	go test (-race, JSON)	2026-12-01T05:24:30.0382451Z   CGO_ENABLED: 1
+unit-test	go test (-race, JSON)	2026-12-01T05:24:30.0382624Z ##[endgroup]
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	﻿2026-12-01T05:25:08.3297210Z ##[group]Run set -euo pipefail
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.3297508Z ^[[36;1mset -euo pipefail^[[0m
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.3297930Z ^[[36;1mgo test -race -count=1 -v -run '^TestENG011_PerSourceIsolationByPeerAddress$' ./internal/integration/ | tee eng011.log^[[0m
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.3298506Z ^[[36;1mif ! grep -q -- '--- PASS: TestENG011_PerSourceIsolationByPeerAddress' eng011.log; then^[[0m
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.3298980Z ^[[36;1m  echo "::error::TestENG011_PerSourceIsolationByPeerAddress 未執行或被 SKIP"; exit 1^[[0m
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.3299322Z ^[[36;1mfi^[[0m
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.3329579Z shell: /usr/bin/bash -e {0}
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.3329823Z env:
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.3329995Z   GOTOOLCHAIN: local
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.3330180Z   CGO_ENABLED: 1
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.3330356Z ##[endgroup]
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.9120992Z === RUN   TestENG011_PerSourceIsolationByPeerAddress
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.9709296Z --- PASS: TestENG011_PerSourceIsolationByPeerAddress (0.06s)
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:08.9709850Z PASS
+unit-test	ENG-011 per-source isolation test must PASS (no SKIP)	2026-12-01T05:25:09.9735761Z ok  	github.com/444112029012/short-url/internal/integration	1.072s

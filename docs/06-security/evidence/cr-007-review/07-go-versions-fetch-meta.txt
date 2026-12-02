@@ -1,0 +1,9 @@
+manifest_sha256=54d9d41b7a75b460c7aa2cea013144b70da8b40fcfb77e29d8542e7178cbdef0
+manifest_bytes=266139
+contents_sha=82a09fae978e0c618341dea654343378abb7ff0f
+contents_size=266139
+html_url=https://github.com/actions/go-versions/blob/main/versions-manifest.json
+latest_commit=188021728b093985e1b82cfa75b7f844f8402925
+latest_commit_date_utc=2026-11-11T03:32:30Z
+latest_commit_msg=Update versions-manifest (#145)
+fetched=2026-11-19 16:19:24 CST (from curl date header UTC 08:19:24 converted)

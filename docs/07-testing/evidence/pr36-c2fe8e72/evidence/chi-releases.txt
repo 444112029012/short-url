@@ -1,0 +1,182 @@
+### v5.5.0 2026-10-14T13:20:54Z
+## What's Changed
+* middleware: add Deprecation (RFC 9745), make Sunset RFC 8594 only by @VojtechVitek in https://github.com/go-chi/chi/pull/1195
+* middleware: test ClientIPFromHeader does not fall back to other headers by @renanmpimentel in https://github.com/go-chi/chi/pull/1208
+* middleware: build Maybe handler once by @lowgame in https://github.com/go-chi/chi/pull/1197
+* middleware: round and clamp Retry-After delays up to whole seconds by @VojtechVitek in https://github.com/go-chi/chi/pull/1217
+* middleware: parse quoted ContentCharset media parameters by @VojtechVitek in https://github.com/go-chi/chi/pull/1218
+* middleware: SupressNotFound must not mutate the request's route context by @VojtechVitek in https://github.com/go-chi/chi/pull/1220
+
+## New Contributors
+* @renanmpimentel made their first contribution in https://github.com/go-chi/chi/pull/1208
+* @lowgame made their first contribution in https://github.com/go-chi/chi/pull/1197
+
+**Full Changelog**: https://github.com/go-chi/chi/compare/v5.4.0...v5.5.0
+### v5.4.0 2026-10-12T11:22:50Z
+## What's Changed
+* Improve godoc: add links and titles by @dolmen in https://github.com/go-chi/chi/pull/1027
+* Add Clone method to Context by @VojtechVitek in https://github.com/go-chi/chi/pull/1157
+* middleware: ContentCharset should skip requests without a body by @VojtechVitek in https://github.com/go-chi/chi/pull/1158
+* Update compress middleware support Brotli support documentation by @sm3142 in https://github.com/go-chi/chi/pull/1007
+* fix: panic on Mount() when a router is mounted onto itself by @sk-sanjay01 in https://github.com/go-chi/chi/pull/1159
+* test(middleware): Improves test coverage by @nszilard in https://github.com/go-chi/chi/pull/700
+* Remove superfluous import aliases by @JRaspass in https://github.com/go-chi/chi/pull/1166
+* Bump minimum Go to 1.24, use b.Loop() by @JRaspass in https://github.com/go-chi/chi/pull/1164
+* Use slices.Backward where appropriate by @JRaspass in https://github.com/go-chi/chi/pull/1165
+* Replace "interface{}" with "any" by @JRaspass in https://github.com/go-chi/chi/pull/1167
+* Simplify chi.URLParam, call chi.URLParamFromCtx by @JRaspass in https://github.com/go-chi/chi/pull/1168
+* middleware: record response status when flushing by @jakezwang in https://github.com/go-chi/chi/pull/1174
+* middleware: honor Discard when flushing by @LeulTew in https://github.com/go-chi/chi/pull/1185
+* README: point middleware doc links to chi/v5 by @VojtechVitek in https://github.com/go-chi/chi/pull/1196
+* middleware: treat RemoteAddr as the rightmost hop in ClientIPFrom* by @VojtechVitek in https://github.com/go-chi/chi/pull/1214
+   - Fixes https://github.com/go-chi/chi/security/advisories/GHSA-j6qf-3m9c-vwj3
+
+## New Contributors
+* @dolmen made their first contribution in https://github.com/go-chi/chi/pull/1027
+* @sm3142 made their first contribution in https://github.com/go-chi/chi/pull/1007
+* @sk-sanjay01 made their first contribution in https://github.com/go-chi/chi/pull/1159
+* @nszilard made their first contribution in https://github.com/go-chi/chi/pull/700
+* @jakezwang made their first contribution in https://github.com/go-chi/chi/pull/1174
+* @LeulTew made their first contribution in https://github.com/go-chi/chi/pull/1185
+
+**Full Changelog**: https://github.com/go-chi/chi/compare/v5.3.2...v5.4.0
+### v5.3.2 2026-08-20T10:04:47Z
+## What's Changed
+* feat(middleware): add text/markdown, text/csv, text/vtt to default compressible types by @VojtechVitek in https://github.com/go-chi/chi/pull/1151
+* docs: deployment recipe for middleware.ClientIPFromXFFTrustedProxies() by @VojtechVitek in https://github.com/go-chi/chi/pull/1111
+* fix: don't drop handlers that collide with a Mount()/Route() pattern by @VojtechVitek in https://github.com/go-chi/chi/pull/1148
+* Don't duplicate methods in Allow: header for 405 responses by @flimzy in https://github.com/go-chi/chi/pull/1029
+* fix(middleware): reject catch-all compress wildcards by @VojtechVitek in https://github.com/go-chi/chi/pull/1156
+    * `middleware.NewCompressor(level, "/*")` never worked and silently compressed nothing. Instead of turning it into a compress-everything catch-all (as proposed in https://github.com/go-chi/chi/issues/868 and https://github.com/go-chi/chi/pull/1121), we decided to reject both "/*" and "*/*" at construction and panic. Compressing every response wastes CPU on already-compressed types (zip, jpeg, png), which is why the middleware keeps a curated default list. Users should pass explicit content types.
+
+
+**Full Changelog**: https://github.com/go-chi/chi/compare/v5.3.1...v5.3.2
+### v5.3.1 2026-07-06T14:32:43Z
+## What's Changed
+* Honor Discard() in httpFancyWriter.ReadFrom by @DucMinhNe in https://github.com/go-chi/chi/pull/1110
+* Tidy build directives by @JRaspass in https://github.com/go-chi/chi/pull/1113
+* feat(middleware): add text/xml and application/xml to default compressible types by @VojtechVitek in https://github.com/go-chi/chi/pull/1127
+* Fix defaultLogEntry.Panic not respecting NoColor setting by @doganarif in https://github.com/go-chi/chi/pull/1050
+* middleware: document printPrettyStack and harden NoColor panic test by @VojtechVitek in https://github.com/go-chi/chi/pull/1131
+* feat(mux): support http QUERY method ietf rfc10008 by @VojtechVitek in https://github.com/go-chi/chi/pull/1132
+* ci: pin GitHub Actions to full commit SHAs by @XananasX7 in https://github.com/go-chi/chi/pull/1116
+
+## New Contributors
+* @DucMinhNe made their first contribution in https://github.com/go-chi/chi/pull/1110
+* @doganarif made their first contribution in https://github.com/go-chi/chi/pull/1050
+* @XananasX7 made their first contribution in https://github.com/go-chi/chi/pull/1116
+
+**Full Changelog**: https://github.com/go-chi/chi/compare/v5.3.0...v5.3.1
+### v5.3.0 2026-05-22T15:46:30Z
+## What's Changed
+* Use strings.ReplaceAll where applicable by @JRaspass in https://github.com/go-chi/chi/pull/1046
+* Propagate inline middlewares across mounted subrouters by @LukasJenicek in https://github.com/go-chi/chi/pull/1049
+* add go 1.26 to ci by @pkieltyka in https://github.com/go-chi/chi/pull/1052
+* Remove last uses of io/ioutil by @JRaspass in https://github.com/go-chi/chi/pull/1054
+* Simplify chi.walk with slices.Concat by @JRaspass in https://github.com/go-chi/chi/pull/1053
+* Apply the stringscutprefix modernizer by @JRaspass in https://github.com/go-chi/chi/pull/1051
+* Bump minimum Go to 1.23, always use request.Pattern by @JRaspass in https://github.com/go-chi/chi/pull/1048
+* middleware: fix httpFancyWriter.ReadFrom double-counting bytes with Tee by @alliasgher in https://github.com/go-chi/chi/pull/1085
+* Fix typo in Route doc comment by @gouwazi in https://github.com/go-chi/chi/pull/1073
+* fix: set Request.Pattern from RoutePattern() by @leno23 in https://github.com/go-chi/chi/pull/1097
+* feat: middleware.ClientIP, a replacement for middleware.RealIP by @VojtechVitek in https://github.com/go-chi/chi/pull/967
+
+## New Contributors
+* @LukasJenicek made their first contribution in https://github.com/go-chi/chi/pull/1049
+* @alliasgher made their first contribution in https://github.com/go-chi/chi/pull/1085
+* @gouwazi made their first contribution in https://github.com/go-chi/chi/pull/1073
+* @leno23 made their first contribution in https://github.com/go-chi/chi/pull/1097
+
+## SECURITY: middleware.ClientIP, a replacement for middleware.RealIP
+
+@VojtechVitek submitted PR #967, which introduces middleware.ClientIP — a replacement for middleware.RealIP that closes the three open spoofing advisories:
+- [GHSA-9g5q-2w5x-hmxf](https://github.com/go-chi/chi/security/advisories/GHSA-9g5q-2w5x-hmxf) — IP spoofing via XFF in `RemoteAddr` resolution (convto)
+- [GHSA-rjr7-jggh-pgcp](https://github.com/go-chi/chi/security/advisories/GHSA-rjr7-jggh-pgcp) — RealIP allows IP spoofing via unvalidated XFF (rezmoss)
+- [GHSA-3fxj-6jh8-hvhx](https://github.com/go-chi/chi/security/advisories/GHSA-3fxj-6jh8-hvhx) — IP spoofing in `middleware.RealIP` (Saku0512, Critical / 9.3)
+
+It also addresses issues outlined at:
+- https://github.com/go-chi/chi/issues/708
+- https://adam-p.ca/blog/2022/03/x-forwarded-for/
+- https://github.com/go-chi/chi/issues/711
+- https://github.com/go-chi/chi/issues/453
+- https://github.com/go-chi/chi/pull/908
+
+`middleware.RealIP` is deprecated in this PR with pointers to the new API.
+
+The deprecation only adds a `// Deprecated:` doc comment; the function keeps working for backward compatibility.
+
+### Why a new middleware (not "fix RealIP in place")
+`RealIP` has two unfixable design choices: it mutates `r.RemoteAddr`, and it tries to be a one-size-fits-all default by walking a hard-coded list of headers any client can supply. Per [adam-p's "The perils of the 'real' client IP"](https://adam-p.ca/blog/2022/03/x-forwarded-for/) (which calls chi out by name on this), there is no safe default — the user must pick their trust source explicitly.
+
+### The new API
+Four middlewares, two accessors. Pick exactly one middleware based on your
+infrastructure, read the result with one of the two accessors:
+
+```go
+// One of the four. There is no safe default — pick exactly one.
+func ClientIPFromHeader(trustedHeader string) func(http.Handler) http.Handler
+func ClientIPFromXFF(trustedIPPrefixes ...string) func(http.Handler) http.Handler
+func ClientIPFromXFFTrustedProxies(numTrustedProxies int) func(http.Handler) http.Handler
+func ClientIPFromRemoteAddr(h http.Handler) http.Handler
+
+// Read the result.
+func GetClientIP(ctx context.Context) string         // for logs, rate-limit keys
+func GetClientIPAddr(ctx context.Context) netip.Addr // for typed work
+```
+
+## Example usage:
+```go
+// Pick a single ClientIP middleware based on your deployment
+  
+// Cloudflare.
+r.Use(middleware.ClientIPFromHeader("CF-Connecting-IP"))
+
+// Nginx with ngx_http_realip_module.
+r.Use(middleware.ClientIPFromHeader("X-Real-IP"))
+
+// Apache with mod_remoteip.
+r.Use(middleware.ClientIPFromHeader("X-Client-IP"))
+
+// AWS CloudFront, or any proxy fleet with known CIDRs.
+r.Use(middleware.ClientIPFromXFF(
+    "13.32.0.0/15",   // CloudFront IPv4
+    "52.46.0.0/18",   // CloudFront IPv4
+    "2600:9000::/28", // CloudFront IPv6
+))
+
+// Behind exactly 2 trusted proxies with dynamic IPs (autoscaling pools,
+// ephemeral containers, dynamic CDN edges).
+r.Use(middleware.ClientIPFromXFFTrustedProxies(2))
+
+// Server directly on the public internet, no proxy in front.
+r.Use(middleware.ClientIPFromRemoteAddr)
+```
+
+And in your handler or downstream middleware:
+```go
+clientIP := middleware.GetClientIP(r.Context())
+// log it, use it as a rate-limit key, etc.
+```
+---
+
+Thanks to @adam-p, @c2h5oh, @rezmoss, @Saku0512, @convto, @Dirbaio, @jawnsy, @lrstanley, @mfridman, @n33pm, @pkieltyka for the prior discussions, detailed reviews, advisory reports, and test contributions that shaped this PR.
+
+
+**Full Changelog**: https://github.com/go-chi/chi/compare/v5.2.5...v5.3.0
+### v5.2.5 2026-02-05T11:17:56Z
+## What's Changed
+* Bump minimum Go to 1.22 and use new features by @JRaspass in https://github.com/go-chi/chi/pull/1017
+* Refactor graceful shutdown example by @mikereid1 in https://github.com/go-chi/chi/pull/994
+* Refactor to use atomic type by @cuiweixie in https://github.com/go-chi/chi/pull/1019
+* update reverseMethodMap in RegisterMethod by @cixel in https://github.com/go-chi/chi/pull/1022
+* Update comment about min Go version by @JRaspass in https://github.com/go-chi/chi/pull/1023
+* middleware: harden RedirectSlashes handler by @pkieltyka in https://github.com/go-chi/chi/pull/1044
+* Fix(middleware): Prevent double handler invocation in RouteHeaders with empty router by @mahanadh in https://github.com/go-chi/chi/pull/1045
+
+## New Contributors
+* @mikereid1 made their first contribution in https://github.com/go-chi/chi/pull/994
+* @cuiweixie made their first contribution in https://github.com/go-chi/chi/pull/1019
+* @cixel made their first contribution in https://github.com/go-chi/chi/pull/1022
+* @mahanadh made their first contribution in https://github.com/go-chi/chi/pull/1045
+
+**Full Changelog**: https://github.com/go-chi/chi/compare/v5.2.3...v5.2.5

@@ -1,0 +1,4 @@
+sast-gosec	pass	1m39s	https://github.com/444112029012/short-url/actions/runs/46577913581/job/142404945206	
+sca-govulncheck	pass	45s	https://github.com/444112029012/short-url/actions/runs/46577913581/job/142404944957	
+secrets-gitleaks	pass	5s	https://github.com/444112029012/short-url/actions/runs/46577913581/job/142404945224	
+unit-test	pass	1m12s	https://github.com/444112029012/short-url/actions/runs/46577913581/job/142404945374	

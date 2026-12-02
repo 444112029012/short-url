@@ -1,0 +1,9 @@
+sast-gosec: rest_identical_after_stripping_env_assert_and_goversion=True
+  env={'GOTOOLCHAIN': 'local'} assert_idx=2 assert_name=Assert Go toolchain is go1.27.4 (SCR-053)
+sca-govulncheck: rest_identical_after_stripping_env_assert_and_goversion=True
+  env={'GOTOOLCHAIN': 'local'} assert_idx=2 assert_name=Assert Go toolchain is go1.27.4 (SCR-053)
+unit-test: rest_identical_after_stripping_env_assert_and_goversion=True
+  env={'GOTOOLCHAIN': 'local'} assert_idx=2 assert_name=Assert Go toolchain is go1.27.4 (SCR-053)
+unit-test setup-go with {'go-version': '1.27.4', 'check-latest': False, 'cache': True}
+workflow-level env base None prop None
+gitleaks has env False

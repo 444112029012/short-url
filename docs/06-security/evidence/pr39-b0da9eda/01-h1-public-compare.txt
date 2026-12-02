@@ -1,0 +1,12 @@
+24 號附件 01：gitleaks 命中行的 h1 與公開來源比對（本檔不含完整 h1，只寫前 8 碼）
+比對時間：2026-12-02 10:02（Asia/Taipei，取自 date）
+來源原文（含完整 h1，不入庫，否則會再觸發 generic-api-key）：本機備份目錄 /workspace/tmp/sec-gitleaks-h1-2026-12-02-095956/raw/
+
+對象檔：evidence/cr-007-review/install/gosec-h1-verify.txt（原檔，本機保存、不進 repo）
+命中：gitleaks 8.21.2 預設規則 generic-api-key，行 50；模組 google.golang.org/api v0.304.0；h1 前 8 碼 2R1dYSiI…
+(a) sum.golang.org/lookup/google.golang.org/api@v0.304.0 的 h1 與該行逐字相同：True
+(b) securego/gosec 標籤 v2.30.0 的 go.sum（raw.githubusercontent.com）該模組 h1 與該行逐字相同：True
+(c) 該檔全部 dep 行：共 48 列；go.sum 查無 0 列；h1 不符 0 列
+(d) gosec 模組本身 github.com/securego/gosec/v2 v2.30.0：h1 前 8 碼 67aF6LHa…；sum.golang.org/lookup/github.com/securego/gosec/v2@v2.30.0 逐字相同：True；與 03 號 §2 釘版 h1（前 8 碼 67aF6LHa）相同：True
+
+結論：命中行是公開透明日誌與上游 go.sum 都有的模組內容雜湊，不是機密。
