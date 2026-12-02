@@ -1,0 +1,10 @@
+# vuln.go.dev 查詢 2026-11-04 12:00:53 CST
+
+HTTP 200
+{"path":"github.com/go-chi/chi","vulns":[{"id":"GO-2026-4316","modified":"2026-01-23T02:28:11Z"}]}
+{"path":"github.com/go-chi/chi/v5","vulns":[{"id":"GO-2025-3770","modified":"2025-11-20T22:03:19Z","fixed":"5.2.2"},{"id":"GO-2026-4316","modified":"2026-01-23T02:28:11Z","fixed":"5.2.4"},{"id":"GO-2026-5774","modified":"2026-07-24T18:35:55Z","fixed":"5.3.0"},{"id":"GO-2026-5775","modified":"2026-07-24T18:35:55Z","fixed":"5.3.0"},{"id":"GO-2026-5777","modified":"2026-07-24T18:35:55Z","fixed":"5.3.0"}]}
+# osv.dev GHSA-j6qf-3m9c-vwj3
+{"id":"GHSA-j6qf-3m9c-vwj3","aliases":["CVE-2026-114437"],"modified":"2026-10-23T21:15:03.935320289Z","database_specific":{"nvd_published_at":null,"cwe_ids":["CWE-345"],"severity":"MODERATE","github_reviewed":true,"github_reviewed_at":"2026-10-23T20:56:46Z"}}
+# osv query chi v5.3.0 / v5.4.0
+{"v":"5.3.0","ids":["GHSA-j6qf-3m9c-vwj3"]}
+{"v":"5.4.0","ids":[]}

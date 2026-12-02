@@ -1,0 +1,298 @@
+2026-12-01T06:27:30.3531567Z Current runner version: '2.338.2'
+2026-12-01T06:27:30.3560049Z ##[group]Runner Image Provisioner
+2026-12-01T06:27:30.3561321Z Hosted Compute Agent
+2026-12-01T06:27:30.3562106Z Version: 20261111.635
+2026-12-01T06:27:30.3563020Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-01T06:27:30.3563924Z Build Date: 2026-11-11T01:49:01Z
+2026-12-01T06:27:30.3564878Z Worker ID: {a4944e2d-d6ac-4175-85f9-61bbd7ec1e9f}
+2026-12-01T06:27:30.3565844Z Region: eastus2
+2026-12-01T06:27:30.3566541Z Cloud: Azure
+2026-12-01T06:27:30.3567327Z ##[endgroup]
+2026-12-01T06:27:30.3568756Z ##[group]Operating System
+2026-12-01T06:27:30.3569453Z Ubuntu
+2026-12-01T06:27:30.3569995Z 26.04.1
+2026-12-01T06:27:30.3570447Z LTS
+2026-12-01T06:27:30.3571261Z ##[endgroup]
+2026-12-01T06:27:30.3571738Z ##[group]Runner Image
+2026-12-01T06:27:30.3572307Z Image: ubuntu-26.04
+2026-12-01T06:27:30.3572854Z Version: 20261122.9.1
+2026-12-01T06:27:30.3573909Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-01T06:27:30.3575210Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-01T06:27:30.3576006Z ##[endgroup]
+2026-12-01T06:27:30.3577070Z ##[group]GITHUB_TOKEN Permissions
+2026-12-01T06:27:30.3578910Z Contents: read
+2026-12-01T06:27:30.3579505Z Metadata: read
+2026-12-01T06:27:30.3580030Z PullRequests: read
+2026-12-01T06:27:30.3580552Z ##[endgroup]
+2026-12-01T06:27:30.3582478Z Secret source: Actions
+2026-12-01T06:27:30.3583386Z Cache mode: write
+2026-12-01T06:27:30.3584271Z Prepare workflow directory
+2026-12-01T06:27:30.3997704Z Prepare all required actions
+2026-12-01T06:27:30.4076279Z Getting action download info
+2026-12-01T06:27:30.6687310Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-01T06:27:30.7411734Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+2026-12-01T06:27:30.9177812Z Download action repository 'actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48' (SHA:2031cfc080254a8a887f58cffee85186f0e49e48)
+2026-12-01T06:27:31.2233705Z Complete job name: sca-govulncheck
+2026-12-01T06:27:31.2999089Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-01T06:27:31.2999920Z with:
+2026-12-01T06:27:31.3000283Z   repository: 444112029012/short-url
+2026-12-01T06:27:31.3003489Z   token: ***
+2026-12-01T06:27:31.3003859Z   ssh-strict: true
+2026-12-01T06:27:31.3004225Z   ssh-user: git
+2026-12-01T06:27:31.3004591Z   persist-credentials: true
+2026-12-01T06:27:31.3004983Z   clean: true
+2026-12-01T06:27:31.3005348Z   sparse-checkout-cone-mode: true
+2026-12-01T06:27:31.3005766Z   fetch-depth: 1
+2026-12-01T06:27:31.3006125Z   fetch-tags: false
+2026-12-01T06:27:31.3006490Z   show-progress: true
+2026-12-01T06:27:31.3006845Z   lfs: false
+2026-12-01T06:27:31.3007192Z   submodules: false
+2026-12-01T06:27:31.3007567Z   set-safe-directory: true
+2026-12-01T06:27:31.3008012Z   allow-unsafe-pr-checkout: false
+2026-12-01T06:27:31.3008591Z env:
+2026-12-01T06:27:31.3008919Z   GOTOOLCHAIN: local
+2026-12-01T06:27:31.3009278Z ##[endgroup]
+2026-12-01T06:27:31.5447296Z Syncing repository: 444112029012/short-url
+2026-12-01T06:27:31.5449526Z ##[group]Getting Git version info
+2026-12-01T06:27:31.5450441Z Working directory is '/home/runner/work/short-url/short-url'
+2026-12-01T06:27:31.5451934Z [command]/usr/bin/git version
+2026-12-01T06:27:31.5461905Z git version 2.56.1
+2026-12-01T06:27:31.5480294Z ##[endgroup]
+2026-12-01T06:27:31.5492015Z Temporarily overriding HOME='/home/runner/work/_temp/9030aa1f-4cdb-4835-a6ba-309d414e2154' before making global git config changes
+2026-12-01T06:27:31.5493856Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T06:27:31.5496512Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+2026-12-01T06:27:31.5562012Z Deleting the contents of '/home/runner/work/short-url/short-url'
+2026-12-01T06:27:31.5565272Z ##[group]Initializing the repository
+2026-12-01T06:27:31.5568692Z [command]/usr/bin/git init /home/runner/work/short-url/short-url
+2026-12-01T06:27:31.5653537Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-01T06:27:31.5654449Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-01T06:27:31.5655216Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-01T06:27:31.5656224Z hint: call:
+2026-12-01T06:27:31.5656620Z hint:
+2026-12-01T06:27:31.5657091Z hint: 	git config --global init.defaultBranch <name>
+2026-12-01T06:27:31.5657596Z hint:
+2026-12-01T06:27:31.5658070Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-01T06:27:31.5658918Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-01T06:27:31.5659545Z hint:
+2026-12-01T06:27:31.5659883Z hint: 	git branch -m <name>
+2026-12-01T06:27:31.5660334Z hint:
+2026-12-01T06:27:31.5661056Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-01T06:27:31.5666849Z Initialized empty Git repository in /home/runner/work/short-url/short-url/.git/
+2026-12-01T06:27:31.5676782Z [command]/usr/bin/git remote add origin https://github.com/444112029012/short-url
+2026-12-01T06:27:31.5731148Z ##[endgroup]
+2026-12-01T06:27:31.5732541Z ##[group]Disabling automatic garbage collection
+2026-12-01T06:27:31.5734525Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-01T06:27:31.5801823Z ##[endgroup]
+2026-12-01T06:27:31.5802833Z ##[group]Setting up auth
+2026-12-01T06:27:31.5803774Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T06:27:31.5812901Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T06:27:31.6231238Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T06:27:31.6262632Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T06:27:31.6492867Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T06:27:31.6526255Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T06:27:31.6838747Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-01T06:27:31.6841139Z ##[endgroup]
+2026-12-01T06:27:31.6841777Z ##[group]Fetching the repository
+2026-12-01T06:27:31.6842882Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8aeccd756d6b09980d9737f383a5fb7a65cd6715:refs/remotes/pull/37/merge
+2026-12-01T06:27:31.9673220Z From https://github.com/444112029012/short-url
+2026-12-01T06:27:31.9675008Z  * [new ref]         8aeccd756d6b09980d9737f383a5fb7a65cd6715 -> pull/37/merge
+2026-12-01T06:27:31.9677690Z ##[endgroup]
+2026-12-01T06:27:31.9678743Z ##[group]Determining the checkout info
+2026-12-01T06:27:31.9679789Z ##[endgroup]
+2026-12-01T06:27:31.9680414Z [command]/usr/bin/git sparse-checkout disable
+2026-12-01T06:27:31.9724392Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-01T06:27:31.9755336Z ##[group]Checking out the ref
+2026-12-01T06:27:31.9757691Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/37/merge
+2026-12-01T06:27:32.0133678Z Note: switching to 'refs/remotes/pull/37/merge'.
+2026-12-01T06:27:32.0134444Z 
+2026-12-01T06:27:32.0135094Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-01T06:27:32.0136716Z changes and commit them, and you can discard any commits you make in this
+2026-12-01T06:27:32.0138612Z state without impacting any branches by switching back to a branch.
+2026-12-01T06:27:32.0139545Z 
+2026-12-01T06:27:32.0140276Z If you want to create a new branch to retain commits you create, you may
+2026-12-01T06:27:32.0142436Z do so (now or later) by using -c with the switch command. Example:
+2026-12-01T06:27:32.0143540Z 
+2026-12-01T06:27:32.0144034Z   git switch -c <new-branch-name>
+2026-12-01T06:27:32.0144812Z 
+2026-12-01T06:27:32.0145403Z Or undo this operation with:
+2026-12-01T06:27:32.0146364Z 
+2026-12-01T06:27:32.0147022Z   git switch -
+2026-12-01T06:27:32.0147851Z 
+2026-12-01T06:27:32.0149135Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-01T06:27:32.0151021Z 
+2026-12-01T06:27:32.0152903Z HEAD is now at 8aeccd7 Merge 158d22f17be9b9ff813c70ebd96800bbd617c343 into 90e55d61aea20d0a6eb021872ae8557a6c6b84ae
+2026-12-01T06:27:32.0158932Z ##[endgroup]
+2026-12-01T06:27:32.0190955Z [command]/usr/bin/git log -1 --format=%H
+2026-12-01T06:27:32.0212561Z 8aeccd756d6b09980d9737f383a5fb7a65cd6715
+2026-12-01T06:27:32.0513904Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+2026-12-01T06:27:32.0515230Z with:
+2026-12-01T06:27:32.0515951Z   go-version: 1.27.4
+2026-12-01T06:27:32.0516767Z   check-latest: false
+2026-12-01T06:27:32.0524620Z   token: ***
+2026-12-01T06:27:32.0525371Z   cache: true
+2026-12-01T06:27:32.0526086Z env:
+2026-12-01T06:27:32.0526780Z   GOTOOLCHAIN: local
+2026-12-01T06:27:32.0527551Z ##[endgroup]
+2026-12-01T06:27:32.1608892Z Setup go version spec 1.27.4
+2026-12-01T06:27:32.1625541Z Found in cache @ /opt/hostedtoolcache/go/1.27.4/x64
+2026-12-01T06:27:32.1628289Z (node:2206) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T06:27:32.1631297Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T06:27:32.1633377Z Added go to the path
+2026-12-01T06:27:32.1634461Z Successfully set up Go version 1.27.4
+2026-12-01T06:27:32.2328965Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+2026-12-01T06:27:32.2394112Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+2026-12-01T06:27:32.2415385Z /home/runner/go/pkg/mod
+2026-12-01T06:27:32.2485372Z /home/runner/.cache/go-build
+2026-12-01T06:27:32.3460059Z Cache hit for: setup-go-Linux-x64-ubuntu26-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b
+2026-12-01T06:27:32.3547881Z (node:2206) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-01T06:27:33.0118935Z Received 153376357 of 153376357 (100.0%), 234.8 MBs/sec
+2026-12-01T06:27:33.0121089Z Cache Size: ~146 MB (153376357 B)
+2026-12-01T06:27:33.0141195Z [command]/usr/bin/tar -xf /home/runner/work/_temp/cd2d101e-5bd9-4d0f-b8ad-c702588274df/cache.tzst -P -C /home/runner/work/short-url/short-url --use-compress-program unzstd
+2026-12-01T06:27:33.9401346Z Cache restored successfully
+2026-12-01T06:27:33.9459095Z Cache restored from key: setup-go-Linux-x64-ubuntu26-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b
+2026-12-01T06:27:33.9478947Z go version go1.27.4 linux/amd64
+2026-12-01T06:27:33.9479152Z 
+2026-12-01T06:27:33.9479486Z ##[group]go env
+2026-12-01T06:27:33.9704386Z AR='ar'
+2026-12-01T06:27:33.9704683Z CC='gcc'
+2026-12-01T06:27:33.9705095Z CGO_CFLAGS='-O2 -g'
+2026-12-01T06:27:33.9705650Z CGO_CPPFLAGS=''
+2026-12-01T06:27:33.9706069Z CGO_CXXFLAGS='-O2 -g'
+2026-12-01T06:27:33.9706347Z CGO_ENABLED='1'
+2026-12-01T06:27:33.9706704Z CGO_FFLAGS='-O2 -g'
+2026-12-01T06:27:33.9706981Z CGO_LDFLAGS='-O2 -g'
+2026-12-01T06:27:33.9707261Z CXX='g++'
+2026-12-01T06:27:33.9707513Z GCCGO='gccgo'
+2026-12-01T06:27:33.9707788Z GO111MODULE=''
+2026-12-01T06:27:33.9708062Z GOAMD64='v1'
+2026-12-01T06:27:33.9708303Z GOARCH='amd64'
+2026-12-01T06:27:33.9708537Z GOAUTH='netrc'
+2026-12-01T06:27:33.9708787Z GOBIN='/home/runner/go/bin'
+2026-12-01T06:27:33.9709523Z GOCACHE='/home/runner/.cache/go-build'
+2026-12-01T06:27:33.9709857Z GOCACHEPROG=''
+2026-12-01T06:27:33.9710111Z GODEBUG=''
+2026-12-01T06:27:33.9710394Z GOENV='/home/runner/.config/go/env'
+2026-12-01T06:27:33.9710910Z GOEXE=''
+2026-12-01T06:27:33.9711143Z GOEXPERIMENT=''
+2026-12-01T06:27:33.9711397Z GOFIPS140='off'
+2026-12-01T06:27:33.9711652Z GOFLAGS=''
+2026-12-01T06:27:33.9712512Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build3674585068=/tmp/go-build -gno-record-gcc-switches'
+2026-12-01T06:27:33.9713706Z GOHOSTARCH='amd64'
+2026-12-01T06:27:33.9714004Z GOHOSTOS='linux'
+2026-12-01T06:27:33.9714295Z GOINSECURE=''
+2026-12-01T06:27:33.9714640Z GOMOD='/home/runner/work/short-url/short-url/go.mod'
+2026-12-01T06:27:33.9715054Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-12-01T06:27:33.9715393Z GONOPROXY=''
+2026-12-01T06:27:33.9715701Z GONOSUMDB=''
+2026-12-01T06:27:33.9715946Z GOOS='linux'
+2026-12-01T06:27:33.9716189Z GOPACKAGESDRIVER=''
+2026-12-01T06:27:33.9716769Z GOPATH='/home/runner/go'
+2026-12-01T06:27:33.9717057Z GOPRIVATE=''
+2026-12-01T06:27:33.9717489Z GOPROXY='https://proxy.golang.org,direct'
+2026-12-01T06:27:33.9717887Z GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'
+2026-12-01T06:27:33.9718242Z GOSUMDB='sum.golang.org'
+2026-12-01T06:27:33.9718518Z GOTELEMETRY='local'
+2026-12-01T06:27:33.9718831Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+2026-12-01T06:27:33.9719194Z GOTMPDIR=''
+2026-12-01T06:27:33.9719429Z GOTOOLCHAIN='local'
+2026-12-01T06:27:33.9719832Z GOTOOLDIR='/opt/hostedtoolcache/go/1.27.4/x64/pkg/tool/linux_amd64'
+2026-12-01T06:27:33.9720263Z GOVCS=''
+2026-12-01T06:27:33.9720512Z GOVERSION='go1.27.4'
+2026-12-01T06:27:33.9720938Z GOWORK=''
+2026-12-01T06:27:33.9721192Z PKG_CONFIG='pkg-config'
+2026-12-01T06:27:33.9721377Z 
+2026-12-01T06:27:33.9721730Z ##[endgroup]
+2026-12-01T06:27:34.0122400Z ##[group]Run set -euo pipefail
+2026-12-01T06:27:34.0122716Z [36;1mset -euo pipefail[0m
+2026-12-01T06:27:34.0122950Z [36;1mgot="$(go env GOVERSION)"[0m
+2026-12-01T06:27:34.0123214Z [36;1mecho "go env GOVERSION=${got}"[0m
+2026-12-01T06:27:34.0123613Z [36;1mif [ "${got}" != "go1.27.4" ]; then echo "::error::expected go1.27.4, got ${got}"; exit 1; fi[0m
+2026-12-01T06:27:34.0159293Z shell: /usr/bin/bash -e {0}
+2026-12-01T06:27:34.0159521Z env:
+2026-12-01T06:27:34.0159693Z   GOTOOLCHAIN: local
+2026-12-01T06:27:34.0159895Z ##[endgroup]
+2026-12-01T06:27:34.0567316Z go env GOVERSION=go1.27.4
+2026-12-01T06:27:34.1020400Z ##[group]Run test -f go.sum
+2026-12-01T06:27:34.1020923Z [36;1mtest -f go.sum[0m
+2026-12-01T06:27:34.1054164Z shell: /usr/bin/bash -e {0}
+2026-12-01T06:27:34.1054391Z env:
+2026-12-01T06:27:34.1054571Z   GOTOOLCHAIN: local
+2026-12-01T06:27:34.1054765Z ##[endgroup]
+2026-12-01T06:27:34.1629529Z ##[group]Run go install golang.org/x/vuln/cmd/govulncheck@v1.8.0
+2026-12-01T06:27:34.1629936Z [36;1mgo install golang.org/x/vuln/cmd/govulncheck@v1.8.0[0m
+2026-12-01T06:27:34.1659120Z shell: /usr/bin/bash -e {0}
+2026-12-01T06:27:34.1659348Z env:
+2026-12-01T06:27:34.1659519Z   GOTOOLCHAIN: local
+2026-12-01T06:27:34.1659704Z ##[endgroup]
+2026-12-01T06:27:35.2521289Z ##[group]Run govulncheck ./...
+2026-12-01T06:27:35.2521584Z [36;1mgovulncheck ./...[0m
+2026-12-01T06:27:35.2550966Z shell: /usr/bin/bash -e {0}
+2026-12-01T06:27:35.2551180Z env:
+2026-12-01T06:27:35.2551349Z   GOTOOLCHAIN: local
+2026-12-01T06:27:35.2551536Z ##[endgroup]
+2026-12-01T06:27:38.6134742Z No vulnerabilities found.
+2026-12-01T06:27:38.7018353Z ##[group]Run set -euo pipefail
+2026-12-01T06:27:38.7018642Z [36;1mset -euo pipefail[0m
+2026-12-01T06:27:38.7018917Z [36;1mcode=$(curl -sS -o /tmp/dep-review.json -w '%{http_code}' \[0m
+2026-12-01T06:27:38.7019635Z [36;1m  -H "Authorization: ***" \[0m
+2026-12-01T06:27:38.7019913Z [36;1m  -H "Accept: application/vnd.github+json" \[0m
+2026-12-01T06:27:38.7020322Z [36;1m  "https://api.github.com/repos/${REPO}/dependency-graph/compare/${BASE_SHA}...${HEAD_SHA}")[0m
+2026-12-01T06:27:38.7021033Z [36;1mecho "dependency graph compare HTTP ${code}"[0m
+2026-12-01T06:27:38.7021459Z [36;1mif [ "${code}" != "200" ]; then[0m
+2026-12-01T06:27:38.7022593Z [36;1m  echo "::error::Dependency graph compare API returned HTTP ${code}; dependency-review is fail-closed (CR-001 ruling)."[0m
+2026-12-01T06:27:38.7023003Z [36;1m  exit 1[0m
+2026-12-01T06:27:38.7023171Z [36;1mfi[0m
+2026-12-01T06:27:38.7052298Z shell: /usr/bin/bash -e {0}
+2026-12-01T06:27:38.7052502Z env:
+2026-12-01T06:27:38.7052712Z   GOTOOLCHAIN: local
+2026-12-01T06:27:38.7054528Z   GH_TOKEN: ***
+2026-12-01T06:27:38.7054722Z   REPO: 444112029012/short-url
+2026-12-01T06:27:38.7054961Z   BASE_SHA: 90e55d61aea20d0a6eb021872ae8557a6c6b84ae
+2026-12-01T06:27:38.7055233Z   HEAD_SHA: 158d22f17be9b9ff813c70ebd96800bbd617c343
+2026-12-01T06:27:38.7055472Z ##[endgroup]
+2026-12-01T06:27:39.2082658Z dependency graph compare HTTP 200
+2026-12-01T06:27:39.2163698Z ##[group]Run actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48
+2026-12-01T06:27:39.2164071Z with:
+2026-12-01T06:27:39.2164268Z   fail-on-severity: critical
+2026-12-01T06:27:39.2166113Z   repo-token: ***
+2026-12-01T06:27:39.2166295Z env:
+2026-12-01T06:27:39.2166458Z   GOTOOLCHAIN: local
+2026-12-01T06:27:39.2166637Z ##[endgroup]
+2026-12-01T06:27:39.8421554Z ##[group]Vulnerabilities
+2026-12-01T06:27:39.8425189Z Dependency review did not detect any vulnerable packages with severity level "critical" or higher.
+2026-12-01T06:27:39.8426004Z ##[endgroup]
+2026-12-01T06:27:39.8426459Z ##[group]Licenses
+2026-12-01T06:27:39.8426929Z ##[endgroup]
+2026-12-01T06:27:39.8427484Z ##[group]Denied
+2026-12-01T06:27:39.8431086Z Dependency review did not detect any denied packages
+2026-12-01T06:27:39.8431874Z ##[endgroup]
+2026-12-01T06:27:39.8432344Z ##[group]Scorecard
+2026-12-01T06:27:39.8434199Z ##[group]Dependency Changes
+2026-12-01T06:27:39.8437691Z ##[endgroup]
+2026-12-01T06:27:39.8438257Z ##[endgroup]
+2026-12-01T06:27:39.9073318Z Post job cleanup.
+2026-12-01T06:27:40.0124230Z (node:2398) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T06:27:40.0124856Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T06:27:40.0185537Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+2026-12-01T06:27:40.0223336Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+2026-12-01T06:27:40.0275687Z /home/runner/go/pkg/mod
+2026-12-01T06:27:40.0281220Z /home/runner/.cache/go-build
+2026-12-01T06:27:40.0288510Z Cache hit occurred on the primary key setup-go-Linux-x64-ubuntu26-go-1.27.4-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b, not saving cache.
+2026-12-01T06:27:40.0444054Z Post job cleanup.
+2026-12-01T06:27:40.1137357Z [command]/usr/bin/git version
+2026-12-01T06:27:40.1205720Z git version 2.56.1
+2026-12-01T06:27:40.1235097Z Temporarily overriding HOME='/home/runner/work/_temp/82bbde75-821f-44ed-996d-51110615ccc2' before making global git config changes
+2026-12-01T06:27:40.1236160Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T06:27:40.1239088Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+2026-12-01T06:27:40.1272012Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T06:27:40.1302289Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T06:27:40.1584551Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T06:27:40.1606359Z http.https://github.com/.extraheader
+2026-12-01T06:27:40.1615792Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-01T06:27:40.1650367Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T06:27:40.1930312Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T06:27:40.1960367Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T06:27:40.2318360Z Cleaning up orphan processes
+2026-12-01T06:27:40.2725252Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48, actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+
+

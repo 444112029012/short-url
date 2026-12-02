@@ -1,0 +1,231 @@
+sca-govulncheck	UNKNOWN STEP	﻿2026-11-04T05:06:25.1186730Z Current runner version: '2.338.2'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1208760Z ##[group]Runner Image Provisioner
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1209572Z Hosted Compute Agent
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1210093Z Version: 20261021.618
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1210717Z Commit: 21505ad2541d5be6135ed84fc33697146cf75b8e
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1211388Z Build Date: 2026-10-21T00:45:21Z
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1212053Z Worker ID: {a368adde-7275-4e06-b734-e829a8924fa8}
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1212726Z Region: westcentralus
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1213260Z Cloud: Azure
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1213816Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1214945Z ##[group]Operating System
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1215827Z Ubuntu
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1216343Z 24.04.5
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1216820Z LTS
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1217719Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1218241Z ##[group]Runner Image
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1218810Z Image: ubuntu-24.04
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1219367Z Version: 20261025.353.1
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1220521Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261025.353/images/ubuntu/Ubuntu2404-Readme.md
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1221999Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261025.353
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1222860Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1224037Z ##[group]GITHUB_TOKEN Permissions
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1226217Z Contents: read
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1226854Z Metadata: read
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1227403Z PullRequests: read
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1227954Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1230226Z Secret source: Actions
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1231082Z Cache mode: write
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1232021Z Prepare workflow directory
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1550304Z Prepare all required actions
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.1598791Z Getting action download info
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:25.4406864Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:26.0738839Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:26.7085902Z Download action repository 'actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48' (SHA:2031cfc080254a8a887f58cffee85186f0e49e48)
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.4993205Z Complete job name: sca-govulncheck
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5714688Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5715796Z with:
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5716125Z   repository: 444112029012/short-url
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5718805Z   token: ***
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5719126Z   ssh-strict: true
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5719432Z   ssh-user: git
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5719910Z   persist-credentials: true
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5720238Z   clean: true
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5720559Z   sparse-checkout-cone-mode: true
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5720979Z   fetch-depth: 1
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5721286Z   fetch-tags: false
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5721618Z   show-progress: true
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5721936Z   lfs: false
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5722245Z   submodules: false
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5722587Z   set-safe-directory: true
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5722949Z   allow-unsafe-pr-checkout: false
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:27.5723442Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.2263615Z Syncing repository: 444112029012/short-url
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.2266087Z ##[group]Getting Git version info
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.2266714Z Working directory is '/home/runner/work/short-url/short-url'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.2272315Z [command]/usr/bin/git version
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.4004155Z git version 2.56.0
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.4023399Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.4038240Z Temporarily overriding HOME='/home/runner/work/_temp/90e35414-a483-4521-9774-d65fc927df86' before making global git config changes
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.4039618Z Adding repository directory to the temporary git global config as a safe directory
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.4044021Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.4311397Z Deleting the contents of '/home/runner/work/short-url/short-url'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.4315686Z ##[group]Initializing the repository
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.4319908Z [command]/usr/bin/git init /home/runner/work/short-url/short-url
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5139636Z hint: Using 'master' as the name for the initial branch. This default branch name
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5140878Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5141859Z hint: to use in all of your new repositories, which will suppress this warning,
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5142438Z hint: call:
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5142869Z hint:
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5143511Z hint: 	git config --global init.defaultBranch <name>
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5143994Z hint:
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5144719Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5145704Z hint: 'development'. The just-created branch can be renamed via this command:
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5146252Z hint:
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5146771Z hint: 	git branch -m <name>
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5147390Z hint:
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5147955Z hint: Disable this message with "git config set advice.defaultBranchName false"
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5246720Z Initialized empty Git repository in /home/runner/work/short-url/short-url/.git/
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5256812Z [command]/usr/bin/git remote add origin https://github.com/444112029012/short-url
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5521725Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5522207Z ##[group]Disabling automatic garbage collection
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5525522Z [command]/usr/bin/git config --local gc.auto 0
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5557545Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5557950Z ##[group]Setting up auth
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5565453Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.5597780Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.7996411Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.8029476Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.8214985Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.8248366Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.8434266Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.8474171Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.8474890Z ##[group]Fetching the repository
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:31.8488395Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +00fedc2d131b58e23961df6f410776fc39dd280f:refs/remotes/origin/main
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7006906Z From https://github.com/444112029012/short-url
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7012257Z  * [new ref]         00fedc2d131b58e23961df6f410776fc39dd280f -> origin/main
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7013719Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7014568Z ##[group]Determining the checkout info
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7015321Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7026480Z [command]/usr/bin/git sparse-checkout disable
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7185910Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7233522Z ##[group]Checking out the ref
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7238206Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7695028Z Switched to a new branch 'main'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7745218Z branch 'main' set up to track 'origin/main'.
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7751052Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7790763Z [command]/usr/bin/git log -1 --format=%H
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.7814492Z 00fedc2d131b58e23961df6f410776fc39dd280f
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.8108124Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.8108627Z with:
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.8108842Z   go-version: 1.27.3
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.8109060Z   check-latest: false
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.8111454Z   token: ***
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.8111688Z   cache: true
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.8111908Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.9567833Z Setup go version spec 1.27.3
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:32.9737043Z Attempting to download 1.27.3...
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:33.0349440Z (node:2368) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:33.0350306Z (Use `node --trace-deprecation ...` to show where the warning was created)
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:34.0281409Z matching 1.27.3...
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:34.0304628Z Acquiring 1.27.3 from https://github.com/actions/go-versions/releases/download/1.27.3-39437817176/go-1.27.3-linux-x64.tar.gz
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:34.7623703Z Extracting Go...
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:34.7722467Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/30a0ab82-fd7f-4d11-9fb1-f03e651a91b8 -f /home/runner/work/_temp/8a999ab6-3b8c-45e4-9bf1-5221ce766692
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:36.4663935Z Successfully extracted go to /home/runner/work/_temp/30a0ab82-fd7f-4d11-9fb1-f03e651a91b8
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:36.4664392Z Adding to the cache ...
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:40.9754182Z Successfully cached go to /opt/hostedtoolcache/go/1.27.3/x64
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:40.9757053Z Added go to the path
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:40.9759467Z Successfully set up Go version 1.27.3
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:41.0074536Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOMODCACHE
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:41.0108861Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOCACHE
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:41.0143140Z /home/runner/go/pkg/mod
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:41.0161594Z /home/runner/.cache/go-build
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:41.1845668Z Cache is not found
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:41.1871730Z go version go1.27.3 linux/amd64
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:41.1871946Z 
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:41.1872306Z ##[group]go env
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2095627Z AR='ar'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2096240Z CC='gcc'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2096562Z CGO_CFLAGS='-O2 -g'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2096907Z CGO_CPPFLAGS=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2097219Z CGO_CXXFLAGS='-O2 -g'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2097570Z CGO_ENABLED='1'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2097870Z CGO_FFLAGS='-O2 -g'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2098168Z CGO_LDFLAGS='-O2 -g'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2098482Z CXX='g++'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2098762Z GCCGO='gccgo'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2099058Z GO111MODULE=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2099337Z GOAMD64='v1'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2099609Z GOARCH='amd64'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2099868Z GOAUTH='netrc'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2100165Z GOBIN='/home/runner/go/bin'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2100504Z GOCACHE='/home/runner/.cache/go-build'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2100860Z GOCACHEPROG=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2101105Z GODEBUG=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2101393Z GOENV='/home/runner/.config/go/env'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2101733Z GOEXE=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2101986Z GOEXPERIMENT=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2102277Z GOFIPS140='off'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2102535Z GOFLAGS=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2103399Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build854102948=/tmp/go-build -gno-record-gcc-switches'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2104233Z GOHOSTARCH='amd64'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2104495Z GOHOSTOS='linux'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2104785Z GOINSECURE=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2105349Z GOMOD='/home/runner/work/short-url/short-url/go.mod'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2105796Z GOMODCACHE='/home/runner/go/pkg/mod'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2106224Z GONOPROXY=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2106495Z GONOSUMDB=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2106824Z GOOS='linux'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2107115Z GOPACKAGESDRIVER=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2107449Z GOPATH='/home/runner/go'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2107886Z GOPRIVATE=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2108224Z GOPROXY='https://proxy.golang.org,direct'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2108727Z GOROOT='/opt/hostedtoolcache/go/1.27.3/x64'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2109122Z GOSUMDB='sum.golang.org'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2109729Z GOTELEMETRY='local'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2110084Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2110619Z GOTMPDIR=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2110879Z GOTOOLCHAIN='auto'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2111299Z GOTOOLDIR='/opt/hostedtoolcache/go/1.27.3/x64/pkg/tool/linux_amd64'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2111777Z GOVCS=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2112041Z GOVERSION='go1.27.3'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2112320Z GOWORK=''
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2112600Z PKG_CONFIG='pkg-config'
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2112811Z 
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2113293Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2281107Z ##[group]Run test -f go.sum
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2281481Z ^[[36;1mtest -f go.sum^[[0m
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2300753Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2301075Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2389488Z ##[group]Run go install golang.org/x/vuln/cmd/govulncheck@v1.8.0
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2389936Z ^[[36;1mgo install golang.org/x/vuln/cmd/govulncheck@v1.8.0^[[0m
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2402131Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.2402408Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.3442899Z go: downloading golang.org/x/vuln v1.8.0
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.6787190Z go: downloading golang.org/x/telemetry v0.0.0-20260908163034-4bcc4b2ee518
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.7217838Z go: downloading golang.org/x/mod v0.41.0
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.7236153Z go: downloading golang.org/x/tools v0.50.0
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:42.8496237Z go: downloading golang.org/x/sync v0.23.0
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:59.4493414Z ##[group]Run govulncheck ./...
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:59.4493727Z ^[[36;1mgovulncheck ./...^[[0m
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:59.4507002Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:06:59.4507259Z ##[endgroup]
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:10.0223541Z No vulnerabilities found.
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:10.0949642Z Post job cleanup.
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:10.2116655Z (node:4676) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:10.2117784Z (Use `node --trace-deprecation ...` to show where the warning was created)
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:10.2173731Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOMODCACHE
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:10.2216071Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOCACHE
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:10.2247947Z /home/runner/go/pkg/mod
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:10.2276463Z /home/runner/.cache/go-build
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:10.2463318Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/short-url/short-url --files-from manifest.txt --use-compress-program zstdmt
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:11.7172344Z (node:4676) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:12.7096852Z Sent 0 of 152920679 (0.0%), 0.0 MBs/sec
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.5327336Z Sent 152920679 of 152920679 (100.0%), 79.9 MBs/sec
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.7537205Z Cache saved with the key: setup-go-Linux-x64-ubuntu24-go-1.27.3-fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.7698481Z Post job cleanup.
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.8535704Z [command]/usr/bin/git version
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.8581330Z git version 2.56.0
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.8622272Z Temporarily overriding HOME='/home/runner/work/_temp/97f9507e-385b-4370-991e-c00b9b907948' before making global git config changes
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.8623110Z Adding repository directory to the temporary git global config as a safe directory
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.8629277Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.8669300Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.8700979Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.8906665Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.8928932Z http.https://github.com/.extraheader
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.8938410Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.8971302Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.9179741Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.9219908Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.9544784Z Cleaning up orphan processes
+sca-govulncheck	UNKNOWN STEP	2026-11-04T05:07:13.9849296Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,10 @@
+--- /workspace/rebuild/cr-007/go.mod.main-00fedc2d	2026-11-19 16:12:02.937887643 +0800
++++ /workspace/sec-go1274/cr007-apply/go.mod	2026-11-19 16:18:07.514420834 +0800
+@@ -1,6 +1,6 @@
+ module github.com/444112029012/short-url
+ 
+-go 1.27.3
++go 1.27.4
+ 
+ require (
+ 	github.com/go-chi/chi/v5 v5.4.0

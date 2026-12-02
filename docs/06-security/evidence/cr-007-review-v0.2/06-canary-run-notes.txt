@@ -1,0 +1,14 @@
+時間：2026-11-19 16:53:24–16:53:39 CST（Asia/Taipei，UTC+8，取自 date）
+目的：在套用既有 patch 的獨立 worktree 上複製 G404 樣本、以本機 gosec v2.30.0 驗證只觸發 G404，然後刪除樣本與 worktree。
+未使用／未修改：/workspace/rebuild/cr-007/、/workspace/ops-cr007、origin。未建立或推送任何分支。
+
+步驟（查證）：
+1. 使用既有 gosec：/tmp/cr007-clean-gopath/gopath/bin/gosec（go1.27.4 建置；mod v2.30.0；h1=h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0=，驗過）。未使用 ~/go/bin/gosec（v2.21.4）。
+2. git worktree add --detach /workspace/sec-go1274/cr007-canary-gosec 00fedc2d131b58e23961df6f410776fc39dd280f
+3. git apply /workspace/rebuild/cr-007/CR-007-ci-go-1.27.4.patch（apply_check=0）
+4. 複製樣本至 worktree internal/cr007canary/canary.go；sha256 仍為 85a5477ceda79813088f1470727f4d1ff2fce241bc145a689892f8d4779126a4
+5. GOTOOLCHAIN=local；gosec -fmt=text -no-fail=false -severity=high -tests ./...
+6. 結果：exit 1；唯一發現 G404 HIGH / CWE-338 於 canary.go:12（rand.Intn）；Issues : 1；Nosec : 0；Files : 58；Lines : 7500（相對基準 57／7485，多出的 1 檔／15 行即樣本本身）
+7. 刪除 worktree 內樣本與空目錄；git worktree remove --force 該目錄。確認 /workspace/sec-go1274/cr007-canary-gosec 已不存在（16:55:50 CST 再確認 WT_ABSENT）。既有 worktree（short-url、cr007-apply、short-url-main）未改用途、未留樣本。
+
+origin 上 canary/*：git ls-remote --heads … 'canary/*' 於 16:52:51 CST 出口 0、無任何 ref。ops-cr007 內無 internal/cr007canary。

@@ -1,0 +1,4 @@
+/workspace/sec-go1274/toolchains/go1.27.4/go/bin/go
+go version go1.27.4 linux/amd64
+go env GOVERSION=go1.27.4
+assert_success_exit=0

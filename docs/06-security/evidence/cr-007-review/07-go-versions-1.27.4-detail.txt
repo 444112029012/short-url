@@ -1,0 +1,7 @@
+version 1.27.4 stable True
+release_url https://github.com/actions/go-versions/releases/tag/1.27.4-42945153609
+linux-x64 keys ['filename', 'arch', 'platform', 'download_url']
+  filename: go-1.27.4-linux-x64.tar.gz
+  arch: x64
+  platform: linux
+  download_url: https://github.com/actions/go-versions/releases/download/1.27.4-42945153609/go-1.27.4-linux-x64.tar.gz

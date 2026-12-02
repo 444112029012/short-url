@@ -1,0 +1,25 @@
+{
+  "total_count": 1,
+  "artifacts": [
+    {
+      "id": 13294276906,
+      "node_id": "MDg6QXJ0aWZhY3QxMzI5NDI3NjkwNg==",
+      "name": "go-test-json",
+      "size_in_bytes": 16044,
+      "url": "https://api.github.com/repos/444112029012/short-url/actions/artifacts/13294276906",
+      "archive_download_url": "https://api.github.com/repos/444112029012/short-url/actions/artifacts/13294276906/zip",
+      "expired": false,
+      "digest": "sha256:e6c2b11c0da99af15f23e4bffc072d71e84d25a313e5a9266fa89e5acf82cef0",
+      "created_at": "2026-11-04T03:47:17Z",
+      "updated_at": "2026-11-04T03:47:17Z",
+      "expires_at": "2026-11-18T03:47:16Z",
+      "workflow_run": {
+        "id": 41769083734,
+        "repository_id": 1408212661,
+        "head_repository_id": 1408212661,
+        "head_branch": "fix/ENG-020-chi-v5.4.0",
+        "head_sha": "c2fe8e728dec1f8a5106207abfa9275a71e44a6b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+# sha256 與 git blob 分開記載（維運部，2026-12-01，Asia/Taipei，UTC+8）
+# git blob = git hash-object <file>（Git blob SHA-1，不是 sha256，兩者不要混用）
+# 本檔列出本次金絲雀 CI 取證檔、canary-evidence-2026-12-01.md 與 SHA256SUMS.post-merge 快照。
+# 本 HASHES.txt 自身不列入（避免循環）；其 sha256／git blob 見更新後 SHA256SUMS 與回報。
+
+sha256  f21c786fa457b2e709352988ff9c649e99af26243fbec713ceb73f77fa6ec24e  ./SHA256SUMS.post-merge
+gitblob c7ee40dd5b0b690b3b6cd0a5fdb94404c7c0658f  ./SHA256SUMS.post-merge
+
+sha256  3eaaef8891f2b05d0429d110e46c99007fbe4be6b4761fc7907a17d0c26241d7  ./canary-evidence-2026-12-01.md
+gitblob 2057f81c41cb1d8276b3f2c821b61951b2ff1351  ./canary-evidence-2026-12-01.md
+
+sha256  cfea818bc8dd5b1dbd19419ab0346d03d157954fe670427d7c0c957d039ffd2d  ./canary-evidence/00-extract.txt
+gitblob f4ecfe0cf2f8b7ba65a1f8f395b4ca484a538f5e  ./canary-evidence/00-extract.txt
+
+sha256  da4755327ca43aa48c5fd80aca756ffc6eff8e27b1ea58c7e7f8b7622c216719  ./canary-evidence/delete-times.txt
+gitblob 53b9c7942dd4c27609ee8af4d055b738b79c2359  ./canary-evidence/delete-times.txt
+
+sha256  1d762ae33d221afe4aec07358422fff5392b04e0edca2e7d464aeda15ea73ea3  ./canary-evidence/extract/sast-gosec-assert.log
+gitblob 85543148c4ef8c8624b694737ebbada92de2c9c9  ./canary-evidence/extract/sast-gosec-assert.log
+
+sha256  be08df5d7aec4e20fdd655fc6685be07799e98793f70679511f89d26895bc977  ./canary-evidence/extract/sast-gosec-run.log
+gitblob 8182fbdf4f6277671dee5df7d6db93899e01ab07  ./canary-evidence/extract/sast-gosec-run.log
+
+sha256  283e9835ebcb4b22044ca3067e341c72fbf4d5a6187a599205a01cbf29aeb1c0  ./canary-evidence/extract/sast-gosec-setup-job.log
+gitblob f50d07996cfba18b5f82cc518e99907102176a65  ./canary-evidence/extract/sast-gosec-setup-job.log
+
+sha256  025aef53436ddfc9b58772c352169d23a6b2f32b873babbce62fb4e93860526d  ./canary-evidence/extract/sast-gosec-verify-h1.log
+gitblob 92eb4175fc1fd4052f43cbbf9848b9e906e124c7  ./canary-evidence/extract/sast-gosec-verify-h1.log
+
+sha256  b43574d30e6f8cbacd44a2b1fdbe01bd9f648a8371f52caa1a0042576f2fc6b7  ./canary-evidence/job-sast-gosec.log
+gitblob 26e7f68cb8d704f2bedfea31c478aae9fe78ad2f  ./canary-evidence/job-sast-gosec.log
+
+sha256  9ca71961f9d05c6d8e06860f2c21b204df041ce95414ec4a1bbe5000c75a59b4  ./canary-evidence/job-sca-govulncheck.log
+gitblob 089da870edaf923215cb72facea991a96f4d3ffa  ./canary-evidence/job-sca-govulncheck.log
+
+sha256  906afa7cd5411dd71c514ffae84c1fdc661b46a60bbd19b7402dd95720739a5d  ./canary-evidence/job-secrets-gitleaks.log
+gitblob edc162fc66d1a0e82378869d1195a25a34745ad5  ./canary-evidence/job-secrets-gitleaks.log
+
+sha256  4466a1ea071d02b2d9d7f32bab4578a653c71a9254a135300999a9b794f72ba3  ./canary-evidence/job-unit-test.log
+gitblob f2b0485a92b7324e70ac91152a841981e0ddf9c8  ./canary-evidence/job-unit-test.log
+
+sha256  0ec81891aedb46f37f65eb3d4b8d9520a9d45bde9578e21ea16ae98de8e3bedb  ./canary-evidence/run-46590628266-all.log
+gitblob d5f9ba29c514bb526a1e8bd0db280988e095d7a5  ./canary-evidence/run-46590628266-all.log
+
+sha256  be08df5d7aec4e20fdd655fc6685be07799e98793f70679511f89d26895bc977  ./canary-evidence/run-46590628266-failed.log
+gitblob 8182fbdf4f6277671dee5df7d6db93899e01ab07  ./canary-evidence/run-46590628266-failed.log
+
+sha256  31c82364c4723088a7d2195a1d97b351d37138b140174c63201009b82079189c  ./canary-evidence/run-46590628266-jobs.json
+gitblob ae2033fc2dadd4184dbb7e95526ebcdb6929e754  ./canary-evidence/run-46590628266-jobs.json
+
+sha256  5c6b0245575b0044280197e77688429c67b202db9fcb693b6fa5ed86e4adc03f  ./canary-evidence/run-46590628266-meta.json
+gitblob 5c1c454c834a12b0329ac8e641829d6d84aa240d  ./canary-evidence/run-46590628266-meta.json

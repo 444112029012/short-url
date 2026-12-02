@@ -1,0 +1,16 @@
+CI job logs in logs/ were retrieved 2026-12-01 via cursor-github MCP get_job_logs
+(jobs 142404944957, 142404945206, 142404945224, 142404945374 of run 46577913581).
+The MCP tool result was wrapped in a cursor_untrusted_data fence; the files stored
+here are the inner GitHub Actions log text after that wrapper was stripped.
+SHA256 in SHA256SUMS is of the stripped files, not the MCP wrapper.
+Unauthenticated GitHub API requests for job/run logs returned HTTP 403
+("Must have admin rights to configure actions for this repository" or equivalent);
+those responses are stored under api/17-unauth-*.
+Unauthenticated download of artifact 15453352784 returned HTTP 401
+("Requires authentication"); see api/15-artifact-15453352784-unauth-download.txt.
+cursor-github MCP had no artifact-download tool (GetDynamicTools pattern "artifact"
+returned no matches). Therefore L7 pass/fail/skip counts from CI could not be
+verified from artifact go-test-json.
+local-aux/ is a local re-run on commit 9703390518f25e162a9d2a7d17bd62d5b0bea120
+with official go1.27.4 and GOTOOLCHAIN=local. It is supplementary evidence only
+and is not a substitute for CI log or CI artifact verification.

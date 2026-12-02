@@ -1,0 +1,18 @@
+# code facts (read-only rg/read), collected 2026-11-19 15:56:53 CST
+
+## MaxBytesReader/Handler in repo Go files
+NO_HITS (application uses io.LimitReader in decodeCreate)
+
+## chi v5.4.0
+module cache middleware/request_size.go uses http.MaxBytesReader
+repo Go files do not import github.com/go-chi/chi/v5/middleware
+
+## stdlib go1.27.3 net/http MaxBytesReader automatic use
+globalOptionsHandler (OPTIONS *) in server.go:4187-4197 wraps body with MaxBytesReader(w, r.Body, 4<<10)
+not used by application routes
+
+## HTTP server
+cmd/shorturl/main.go newHTTPServer: ReadHeaderTimeout=5s ReadTimeout=15s WriteTimeout=15s IdleTimeout=60s MaxHeaderBytes=16KiB ListenAndServe (no TLS in-process)
+default HTTP_ADDR=127.0.0.1:8080
+no Dockerfile
+G5 hosting not yet selected (07-g5-deploy-checklist v0.1 draft)

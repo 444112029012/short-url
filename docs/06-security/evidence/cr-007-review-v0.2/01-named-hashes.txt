@@ -1,0 +1,55 @@
+驗證時間：2026-11-19 16:55:43 CST（Asia/Taipei，UTC+8，取自 date）
+
+CR-007 v0.2
+  路徑 /workspace/rebuild/cr-007/CR-007-ci-go-1.27.4-v0.2.md
+  sha256 487eaebd655020a3daa2e6a0062642f2aa7b69239f264dfdd43c42c766a37121
+  結果 與交付要求相符（PASS）
+  行數 461
+
+CR-007 v0.1
+  路徑 /workspace/rebuild/cr-007/CR-007-ci-go-1.27.4-v0.1.md
+  sha256 2e367133b3ec0544cca3efad192eb25af785899db3808c9d2d7f8b6acb20f2de
+  結果 與上一輪要求相符
+
+維運目錄 SHA256SUMS（已更新）
+  路徑 /workspace/rebuild/cr-007/SHA256SUMS
+  sha256 a7657401e1a58cc765bd8bae27724d66ad17cb46cd4f48bad05799b4d5668b25
+  列數 74（其中 64 筆校驗列）
+  sha256sum -c：64 檔全部 OK，失敗 0（2026-11-19 16:55:43 CST）
+  SHA256SUMS.v0.1 仍為 a31ada443591d914f10032f6092b686905c38d5ce34ddf9fa9b460665b6f20e6（未在本輪覆蓋）
+
+39 號現行檔（D-25：檔名仍為 …-v0.1.md，內容為 v0.2）
+  路徑 /workspace/projects/short-url/docs/06-security/39-cr-007-go-1274-toolchain-security-opinion-v0.1.md
+  sha256 03ec986f4cab377a90b83fa7114624d03702485177568e8299cb29d456474f9e
+  結果 與維運引用相符（PASS）
+
+本體檔（與 v0.1 複核時相同，未改）
+  CR-007-ci-go-1.27.4.patch     c30369b2c6391b6f6075ff4f7a788012b2aab9896ee169ff54749fec258bbe9e
+  ci-devsecops.proposed.yml     7d37e6d8bb7f9959604c2c2a46fd47584677d84a7a21e3a918393bd97c6d1775
+  go.mod.proposed               c2041f9125f0af30796df39a61ea37bee7aa0983f42ee4e18b7c588e4f2f8c77
+  commit                        9703390518f25e162a9d2a7d17bd62d5b0bea120
+  parent                        00fedc2d131b58e23961df6f410776fc39dd280f
+  範圍                          4 檔：ci-devsecops.yml、go.mod、README.md、README.en.md（兩份根 README 僅第 16 行）
+  因本體未變，未重做完整 patch 範圍核對；上一輪結論仍適用
+
+G404 樣本
+  /workspace/rebuild/cr-007/evidence-canary-g404-sample/internal/cr007canary/canary.go
+  sha256 85a5477ceda79813088f1470727f4d1ff2fce241bc145a689892f8d4779126a4
+  與 CR §9.4 ⑬ 全文相符
+
+run 41777183872 維運 log 副本（只讀核對，未改）
+  evidence-v0.2/02-run-41777183872.log            4f67d36a838a30cf11bf58ae40843f67ae8f60a9ded22f9107d1dd4c5cb97016  117854 bytes
+  evidence-v0.2/02-run-41777183872-extract.txt    fec5b79d1cd5f8255cf361b863314ea45778a535d9499c912cd9a7575512b67b
+  evidence-v0.2/02-run-41777183872-artifacts.json 244563f989470892c537c9a4622920af0d228ee4528f7d00c64a06d6cd95856c
+  artifacts JSON：{"total_count":0,"artifacts":[]}
+
+go1.27.4 linux-amd64 tarball
+  官方 go.dev/dl/?mode=json（2026-11-19 16:52:54 CST；HTTP Date Thu, 19 Nov 2026 08:52:54 GMT）
+  json sha256 00c8b9cdf0143ac3cc91c55166d28c6c3c08e70cd114129f76d9aa3a0e076ab9  bytes 22898
+  官方 sha256 7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840  size 70680823
+  本機既有檔 /workspace/sec-go1274/downloads/go1.27.4.linux-amd64.tar.gz
+    重新計算（16:52:59 CST）7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840  相符；未重新下載
+
+L2 快取雜湊（獨立重算，16:54:14 CST）
+  sha256(sha256(go.sum of 00fedc2d)) = fa608eb49bd9b4f4c6451c3725991fa88bdb4a640ea1f454867d74d08a00685b
+  與 CR v0.2 L2／run log 相符

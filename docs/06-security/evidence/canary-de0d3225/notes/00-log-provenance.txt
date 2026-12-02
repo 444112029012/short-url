@@ -1,0 +1,30 @@
+CI job logs in logs/ were retrieved 2026-12-01 via cursor-github MCP get_job_logs
+(jobs 142447314672 sast-gosec, 142447314990 unit-test,
+142447315074 secrets-gitleaks, 142447315134 sca-govulncheck of run 46590628266).
+MCP results were wrapped in a cursor_untrusted_data fence; files stored here
+are the inner GitHub Actions log text after that wrapper was stripped, starting
+at the first "2026-12-01T" timestamp line, with trailing extra blank lines
+removed so the file ends with a single newline after the last log line.
+SHA256 in SHA256SUMS is of the stripped files.
+
+git ls-remote and unauthenticated GitHub API responses in api/ were captured
+2026-12-01 14:36:45 CST +0800 (Asia/Taipei).
+
+Workflow file comparison (raw contents API):
+  main-90e55d61 ref=90e55d61aea20d0a6eb021872ae8557a6c6b84ae bytes=8041 sha256=7d37e6d8bb7f9959604c2c2a46fd47584677d84a7a21e3a918393bd97c6d1775
+  canary-de0d3225 ref=de0d3225d1288eea5332aff3466166128ee3b744 bytes=8041 sha256=7d37e6d8bb7f9959604c2c2a46fd47584677d84a7a21e3a918393bd97c6d1775
+  result: identical.
+
+go.mod comparison (raw contents API):
+  main-90e55d61 ref=90e55d61aea20d0a6eb021872ae8557a6c6b84ae bytes=635 sha256=c2041f9125f0af30796df39a61ea37bee7aa0983f42ee4e18b7c588e4f2f8c77
+  canary-de0d3225 ref=de0d3225d1288eea5332aff3466166128ee3b744 bytes=635 sha256=c2041f9125f0af30796df39a61ea37bee7aa0983f42ee4e18b7c588e4f2f8c77
+  result: identical.
+
+Canary sample local-aux/canary.go is the raw file at commit
+de0d3225d1288eea5332aff3466166128ee3b744 (contents API, raw media type).
+sha256 85a5477ceda79813088f1470727f4d1ff2fce241bc145a689892f8d4779126a4
+git blob sha (contents JSON / compare API): ccc48c14ee5853b9f18b47e60d30f042ce980cf9
+
+Ops evidence file (read-only, not copied into this directory):
+  /workspace/rebuild/cr-007/canary-evidence-2026-12-01.md
+  sha256 3eaaef8891f2b05d0429d110e46c99007fbe4be6b4761fc7907a17d0c26241d7

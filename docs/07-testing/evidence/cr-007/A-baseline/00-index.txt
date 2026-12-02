@@ -1,0 +1,11 @@
+# CR-007 品保取證索引（2026-11-19，Asia/Taipei，UTC+8；全部為唯讀取得，未 commit／push／留言）
+01-main-00fedc2d-sast-gosec.log  : gh run view 41777183872 --job 126400144942 --log（main 00fedc2d push run；Summary 第 368～371 行：Files 57／Lines 7485／Nosec 0／Issues 0；GOTOOLCHAIN='auto' 第 177 行）
+02-main-00fedc2d-sca.log         : 同 run --job 126400144882（GOVERSION='go1.27.3'；No vulnerabilities found. 1 次；This scan also found 0 次）
+03-main-00fedc2d-unit.log        : 同 run --job 126400144518（ENG-011 PASS 第 218 行）
+（同 run 的 go-test-json artifact：gh api …/runs/41777183872/artifacts total_count=0，已過期，無法下載）
+05-pr37-run44481880764-sca-govulncheck.log : PR #37 head 80bac18a 的 run 44481880764 sca-govulncheck job 135415843027（GO-2026-6859；exit 3；「Your code is affected by 1 vulnerability from the Go standard library」；未發現其他漏洞）
+06-pr37-go-test-json/go-test.json : 同 run artifact go-test-json（未過期，2026-12-03 前）；pass 189／fail 0／skip 0；較 main 基準多 8 筆（TestUTHR405Allow 及 7 個子測試），基準 181 筆無一消失
+base-go1.27.3-*  : 全新 clone 於 00fedc2d、Go 1.27.3、GOTOOLCHAIN=local：go test -race -count=1 -json ./...（exit 0；pass 181／0／0）、-coverpkg=./... 合計 80.9%
+head-go1.27.4-*  : 同 clone 於擬議 commit 97033905、Go 1.27.4（/workspace/sec-go1274/toolchains/go1.27.4/go/bin/go，唯讀使用）：exit 0；pass 181／0／0；80.9%
+*-names.txt      : 測試名稱集合（Package＋Test，排序），兩份相同，sha256 fbf1bb17009407486524e1af85ea13dbe32194a810f76c133d04ddb377718b59（與 PR #36 品保取證相同）
+10-ruleset-{24629805,24629854}.now.json / .A-filtered.json : 2026-11-19 16:26（UTC+8）現值與 CR-006 推送前快照 A（2026-10-28 16:35:19）以同一 jq 濾法（del(._links, .current_user_can_bypass)）比對，cmp 位元組相同（含 updated_at）

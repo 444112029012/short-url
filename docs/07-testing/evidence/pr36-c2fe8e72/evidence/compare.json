@@ -1,0 +1,295 @@
+{
+  "url": "https://api.github.com/repos/444112029012/short-url/compare/36b97c2bd4326858aec74c6a59b78ae583d167a2...c2fe8e728dec1f8a5106207abfa9275a71e44a6b",
+  "html_url": "https://github.com/444112029012/short-url/compare/36b97c2bd4326858aec74c6a59b78ae583d167a2...c2fe8e728dec1f8a5106207abfa9275a71e44a6b",
+  "permalink_url": "https://github.com/444112029012/short-url/compare/444112029012:36b97c2...444112029012:c2fe8e7",
+  "diff_url": "https://github.com/444112029012/short-url/compare/36b97c2bd4326858aec74c6a59b78ae583d167a2...c2fe8e728dec1f8a5106207abfa9275a71e44a6b.diff",
+  "patch_url": "https://github.com/444112029012/short-url/compare/36b97c2bd4326858aec74c6a59b78ae583d167a2...c2fe8e728dec1f8a5106207abfa9275a71e44a6b.patch",
+  "base_commit": {
+    "sha": "36b97c2bd4326858aec74c6a59b78ae583d167a2",
+    "node_id": "C_kwDOU--etdoAKDM2Yjk3YzJiZDQzMjY4NThhZWM3NGM2YTU5Yjc4YWU1ODNkMTY3YTI",
+    "commit": {
+      "author": {
+        "name": "YSW",
+        "email": "144210461+444112029012@users.noreply.github.com",
+        "date": "2026-11-04T03:11:25Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-04T03:11:25Z"
+      },
+      "message": "Merge pull request #35 from 444112029012/docs/readme-bilingual-d25\n\ndocs: README 改為雙語（繁中預設＋英文），決策紀錄補 D-24 更正、D-25、D-26",
+      "tree": {
+        "sha": "d81cea4ed90d76716f16e263e7ee94edacc4c9ca",
+        "url": "https://api.github.com/repos/444112029012/short-url/git/trees/d81cea4ed90d76716f16e263e7ee94edacc4c9ca"
+      },
+      "url": "https://api.github.com/repos/444112029012/short-url/git/commits/36b97c2bd4326858aec74c6a59b78ae583d167a2",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6qJdCRC1aQ7uu5UhlAAA7kQQADs4czFVQi2Ia2IsHQd3qkOV\nc7asVitqAMFLhBfk5PZGGo4S8X5CWtBHpjNhYq5Bs0Rw1aT0/VbwVR0996u+tDAy\nIatlpLY9PeSw3xeZDHUgjWqiP9huYzfoi0VgTvIWn0nzvZUwxvFSu51NYMS+vcyj\nxmEI9te89SClk4WpK80lYUu+Xxso3mZhVOqRmhQ29HmmhY7ZiRa85EcRP7pbD9gw\nFjQv8XepBv20FF4tGM5tnUCgxmSwavXpcClfF0ZonB++plPwvBtu0cTzAOHZkTyE\nkYsv0WVb5DGZxlroRv8LgDDBBkuvmeaTIVTq82dIi6FQltt3W+4zEY902ADLEubL\nzcLKIoYzGx9oaWSQrPF1LNmhWBKdnalfeGJKsFe+qu8aKBG2Ez38wHgIqdUWYIF6\n+Uwns8NwzjQZT1+7pkrIDXFLotA8yrP0Yo6f62nham/jUX8lK6U40hfmyXJFiFjT\ngI4i4hMCimfgxTHe6YMK8P68/EnaWRtzfz9nUXIoyiNykksQD5a4OqUt4aC6UOwV\nouhaIWVzDAPwEeCYSZRN0n09P/n6h7dnV+xcIsnTMNmmCyLASJGVojbCHAtyjKrz\nq53qUas45ZBzkdD49NKAfr/+uNoh2D6KgLYmxujMlMkUP/oNwghfttQS3JtSr3f8\niQvFDwFJy6oAubWS8ODW\n=PGrn\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree d81cea4ed90d76716f16e263e7ee94edacc4c9ca\nparent 7cf2ef94ca14e3246e8568a95e482cc0093eff73\nparent cd343e9826324c96d30da58da0324a46b3f8e29c\nauthor YSW <144210461+444112029012@users.noreply.github.com> 1793761885 +0800\ncommitter GitHub <noreply@github.com> 1793761885 +0800\n\nMerge pull request #35 from 444112029012/docs/readme-bilingual-d25\n\ndocs: README 改為雙語（繁中預設＋英文），決策紀錄補 D-24 更正、D-25、D-26",
+        "verified_at": "2026-11-04T03:11:26Z"
+      }
+    },
+    "url": "https://api.github.com/repos/444112029012/short-url/commits/36b97c2bd4326858aec74c6a59b78ae583d167a2",
+    "html_url": "https://github.com/444112029012/short-url/commit/36b97c2bd4326858aec74c6a59b78ae583d167a2",
+    "comments_url": "https://api.github.com/repos/444112029012/short-url/commits/36b97c2bd4326858aec74c6a59b78ae583d167a2/comments",
+    "author": {
+      "login": "444112029012",
+      "id": 144210461,
+      "node_id": "U_kgDOCJh6HQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/444112029012",
+      "html_url": "https://github.com/444112029012",
+      "followers_url": "https://api.github.com/users/444112029012/followers",
+      "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+      "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+      "organizations_url": "https://api.github.com/users/444112029012/orgs",
+      "repos_url": "https://api.github.com/users/444112029012/repos",
+      "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/444112029012/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7cf2ef94ca14e3246e8568a95e482cc0093eff73",
+        "url": "https://api.github.com/repos/444112029012/short-url/commits/7cf2ef94ca14e3246e8568a95e482cc0093eff73",
+        "html_url": "https://github.com/444112029012/short-url/commit/7cf2ef94ca14e3246e8568a95e482cc0093eff73"
+      },
+      {
+        "sha": "cd343e9826324c96d30da58da0324a46b3f8e29c",
+        "url": "https://api.github.com/repos/444112029012/short-url/commits/cd343e9826324c96d30da58da0324a46b3f8e29c",
+        "html_url": "https://github.com/444112029012/short-url/commit/cd343e9826324c96d30da58da0324a46b3f8e29c"
+      }
+    ]
+  },
+  "merge_base_commit": {
+    "sha": "36b97c2bd4326858aec74c6a59b78ae583d167a2",
+    "node_id": "C_kwDOU--etdoAKDM2Yjk3YzJiZDQzMjY4NThhZWM3NGM2YTU5Yjc4YWU1ODNkMTY3YTI",
+    "commit": {
+      "author": {
+        "name": "YSW",
+        "email": "144210461+444112029012@users.noreply.github.com",
+        "date": "2026-11-04T03:11:25Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-04T03:11:25Z"
+      },
+      "message": "Merge pull request #35 from 444112029012/docs/readme-bilingual-d25\n\ndocs: README 改為雙語（繁中預設＋英文），決策紀錄補 D-24 更正、D-25、D-26",
+      "tree": {
+        "sha": "d81cea4ed90d76716f16e263e7ee94edacc4c9ca",
+        "url": "https://api.github.com/repos/444112029012/short-url/git/trees/d81cea4ed90d76716f16e263e7ee94edacc4c9ca"
+      },
+      "url": "https://api.github.com/repos/444112029012/short-url/git/commits/36b97c2bd4326858aec74c6a59b78ae583d167a2",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6qJdCRC1aQ7uu5UhlAAA7kQQADs4czFVQi2Ia2IsHQd3qkOV\nc7asVitqAMFLhBfk5PZGGo4S8X5CWtBHpjNhYq5Bs0Rw1aT0/VbwVR0996u+tDAy\nIatlpLY9PeSw3xeZDHUgjWqiP9huYzfoi0VgTvIWn0nzvZUwxvFSu51NYMS+vcyj\nxmEI9te89SClk4WpK80lYUu+Xxso3mZhVOqRmhQ29HmmhY7ZiRa85EcRP7pbD9gw\nFjQv8XepBv20FF4tGM5tnUCgxmSwavXpcClfF0ZonB++plPwvBtu0cTzAOHZkTyE\nkYsv0WVb5DGZxlroRv8LgDDBBkuvmeaTIVTq82dIi6FQltt3W+4zEY902ADLEubL\nzcLKIoYzGx9oaWSQrPF1LNmhWBKdnalfeGJKsFe+qu8aKBG2Ez38wHgIqdUWYIF6\n+Uwns8NwzjQZT1+7pkrIDXFLotA8yrP0Yo6f62nham/jUX8lK6U40hfmyXJFiFjT\ngI4i4hMCimfgxTHe6YMK8P68/EnaWRtzfz9nUXIoyiNykksQD5a4OqUt4aC6UOwV\nouhaIWVzDAPwEeCYSZRN0n09P/n6h7dnV+xcIsnTMNmmCyLASJGVojbCHAtyjKrz\nq53qUas45ZBzkdD49NKAfr/+uNoh2D6KgLYmxujMlMkUP/oNwghfttQS3JtSr3f8\niQvFDwFJy6oAubWS8ODW\n=PGrn\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree d81cea4ed90d76716f16e263e7ee94edacc4c9ca\nparent 7cf2ef94ca14e3246e8568a95e482cc0093eff73\nparent cd343e9826324c96d30da58da0324a46b3f8e29c\nauthor YSW <144210461+444112029012@users.noreply.github.com> 1793761885 +0800\ncommitter GitHub <noreply@github.com> 1793761885 +0800\n\nMerge pull request #35 from 444112029012/docs/readme-bilingual-d25\n\ndocs: README 改為雙語（繁中預設＋英文），決策紀錄補 D-24 更正、D-25、D-26",
+        "verified_at": "2026-11-04T03:11:26Z"
+      }
+    },
+    "url": "https://api.github.com/repos/444112029012/short-url/commits/36b97c2bd4326858aec74c6a59b78ae583d167a2",
+    "html_url": "https://github.com/444112029012/short-url/commit/36b97c2bd4326858aec74c6a59b78ae583d167a2",
+    "comments_url": "https://api.github.com/repos/444112029012/short-url/commits/36b97c2bd4326858aec74c6a59b78ae583d167a2/comments",
+    "author": {
+      "login": "444112029012",
+      "id": 144210461,
+      "node_id": "U_kgDOCJh6HQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/444112029012",
+      "html_url": "https://github.com/444112029012",
+      "followers_url": "https://api.github.com/users/444112029012/followers",
+      "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+      "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+      "organizations_url": "https://api.github.com/users/444112029012/orgs",
+      "repos_url": "https://api.github.com/users/444112029012/repos",
+      "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/444112029012/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7cf2ef94ca14e3246e8568a95e482cc0093eff73",
+        "url": "https://api.github.com/repos/444112029012/short-url/commits/7cf2ef94ca14e3246e8568a95e482cc0093eff73",
+        "html_url": "https://github.com/444112029012/short-url/commit/7cf2ef94ca14e3246e8568a95e482cc0093eff73"
+      },
+      {
+        "sha": "cd343e9826324c96d30da58da0324a46b3f8e29c",
+        "url": "https://api.github.com/repos/444112029012/short-url/commits/cd343e9826324c96d30da58da0324a46b3f8e29c",
+        "html_url": "https://github.com/444112029012/short-url/commit/cd343e9826324c96d30da58da0324a46b3f8e29c"
+      }
+    ]
+  },
+  "status": "ahead",
+  "ahead_by": 1,
+  "behind_by": 0,
+  "total_commits": 1,
+  "commits": [
+    {
+      "sha": "c2fe8e728dec1f8a5106207abfa9275a71e44a6b",
+      "node_id": "C_kwDOU--etdoAKGMyZmU4ZTcyOGRlYzFmOGE1MTA2MjA3YWJmYTkyNzVhNzFlNDRhNmI",
+      "commit": {
+        "author": {
+          "name": "YSW",
+          "email": "144210461+444112029012@users.noreply.github.com",
+          "date": "2026-11-04T03:14:46Z"
+        },
+        "committer": {
+          "name": "YSW",
+          "email": "144210461+444112029012@users.noreply.github.com",
+          "date": "2026-11-04T03:14:46Z"
+        },
+        "message": "fix(deps): 升級 chi v5.3.0→v5.4.0（GHSA-j6qf-3m9c-vwj3）\n\n修正 Dependabot alert #1：GHSA-j6qf-3m9c-vwj3（CVE-2026-114437，\nchi middleware ClientIPFromXFF 信任 X-Forwarded-For 而未檢查 RemoteAddr，\n影響 <= v5.3.2，修補版 v5.4.0）。\n\n只更動 go.mod／go.sum；go mod tidy 未引入其他依賴，go 1.27.3 不變，\n未新增 toolchain 行。本專案未匯入 chi/middleware，屬預防性升版。\n\nSEC-010 ENG-020",
+        "tree": {
+          "sha": "f0cbdbc5203e91ffe25d939ff2caa79d7921e081",
+          "url": "https://api.github.com/repos/444112029012/short-url/git/trees/f0cbdbc5203e91ffe25d939ff2caa79d7921e081"
+        },
+        "url": "https://api.github.com/repos/444112029012/short-url/git/commits/c2fe8e728dec1f8a5106207abfa9275a71e44a6b",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/444112029012/short-url/commits/c2fe8e728dec1f8a5106207abfa9275a71e44a6b",
+      "html_url": "https://github.com/444112029012/short-url/commit/c2fe8e728dec1f8a5106207abfa9275a71e44a6b",
+      "comments_url": "https://api.github.com/repos/444112029012/short-url/commits/c2fe8e728dec1f8a5106207abfa9275a71e44a6b/comments",
+      "author": {
+        "login": "444112029012",
+        "id": 144210461,
+        "node_id": "U_kgDOCJh6HQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/444112029012",
+        "html_url": "https://github.com/444112029012",
+        "followers_url": "https://api.github.com/users/444112029012/followers",
+        "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+        "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+        "organizations_url": "https://api.github.com/users/444112029012/orgs",
+        "repos_url": "https://api.github.com/users/444112029012/repos",
+        "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/444112029012/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "444112029012",
+        "id": 144210461,
+        "node_id": "U_kgDOCJh6HQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/144210461?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/444112029012",
+        "html_url": "https://github.com/444112029012",
+        "followers_url": "https://api.github.com/users/444112029012/followers",
+        "following_url": "https://api.github.com/users/444112029012/following{/other_user}",
+        "gists_url": "https://api.github.com/users/444112029012/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/444112029012/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/444112029012/subscriptions",
+        "organizations_url": "https://api.github.com/users/444112029012/orgs",
+        "repos_url": "https://api.github.com/users/444112029012/repos",
+        "events_url": "https://api.github.com/users/444112029012/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/444112029012/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "36b97c2bd4326858aec74c6a59b78ae583d167a2",
+          "url": "https://api.github.com/repos/444112029012/short-url/commits/36b97c2bd4326858aec74c6a59b78ae583d167a2",
+          "html_url": "https://github.com/444112029012/short-url/commit/36b97c2bd4326858aec74c6a59b78ae583d167a2"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "9fea0268558eec774e66936392a09d61828a904a",
+      "filename": "go.mod",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/444112029012/short-url/blob/c2fe8e728dec1f8a5106207abfa9275a71e44a6b/go.mod",
+      "raw_url": "https://github.com/444112029012/short-url/raw/c2fe8e728dec1f8a5106207abfa9275a71e44a6b/go.mod",
+      "contents_url": "https://api.github.com/repos/444112029012/short-url/contents/go.mod?ref=c2fe8e728dec1f8a5106207abfa9275a71e44a6b",
+      "patch": "@@ -3,7 +3,7 @@ module github.com/444112029012/short-url\n go 1.27.3\n \n require (\n-\tgithub.com/go-chi/chi/v5 v5.3.0\n+\tgithub.com/go-chi/chi/v5 v5.4.0\n \tmodernc.org/sqlite v1.39.1\n )\n "
+    },
+    {
+      "sha": "d5e2ca495f41ee48b86575d21d3efba204f03584",
+      "filename": "go.sum",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "blob_url": "https://github.com/444112029012/short-url/blob/c2fe8e728dec1f8a5106207abfa9275a71e44a6b/go.sum",
+      "raw_url": "https://github.com/444112029012/short-url/raw/c2fe8e728dec1f8a5106207abfa9275a71e44a6b/go.sum",
+      "contents_url": "https://api.github.com/repos/444112029012/short-url/contents/go.sum?ref=c2fe8e728dec1f8a5106207abfa9275a71e44a6b",
+      "patch": "@@ -1,7 +1,7 @@\n github.com/dustin/go-humanize v1.0.1 h1:GzkhY7T5VNhEkwH0PVJgjz+fX1rhBrR7pRT3mDkpeCY=\n github.com/dustin/go-humanize v1.0.1/go.mod h1:Mu1zIs6XwVuF/gI1OepvI0qD18qycQx+mFykh5fBlto=\n-github.com/go-chi/chi/v5 v5.3.0 h1:halUjDxhshgXHMrao5bB8eNBXo/rnzwr8m5m36glehM=\n-github.com/go-chi/chi/v5 v5.3.0/go.mod h1:R+tYY2hNuVUUjxoPtqUdgBqevM9s9njzkTLutVsOCto=\n+github.com/go-chi/chi/v5 v5.4.0 h1:+ufzvFTGKyin26Or5DLrlIDq4ygIDBVcj7oVNeeaYFE=\n+github.com/go-chi/chi/v5 v5.4.0/go.mod h1:d1IG7GtKPSjPyBP365PH8sAGVHk3qfB/IhjFNRH1wWM=\n github.com/google/pprof v0.0.0-20250317173921-a4b03ec1a45e h1:ijClszYn+mADRFY17kjQEVQ1XRhq2/JR1M3sGqeJoxs=\n github.com/google/pprof v0.0.0-20250317173921-a4b03ec1a45e/go.mod h1:boTsfXsheKC2y+lKOCMpSfarhxDeIzfZG1jqGcPl3cA=\n github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0="
+    }
+  ]
+}

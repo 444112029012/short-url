@@ -1,0 +1,9 @@
+四份 CI job log 來源：cursor-github MCP get_job_logs（owner=444112029012，repo=short-url）。
+- job 142447118165 sast-gosec
+- job 142447118614 unit-test
+- job 142447118626 sca-govulncheck
+- job 142447118784 secrets-gitleaks
+存檔時去除 MCP／圍欄標籤，留下 GitHub Actions 原始 log 列。
+未驗證 API 下載 artifact 15458303885 為 HTTP 401（Requires authentication）。
+未驗證 API 其餘 pulls／commits／actions／runs／jobs／artifacts／rulesets／compare 皆 HTTP 200。
+本輪未在 GitHub 留言、review、approve、merge 或 push。

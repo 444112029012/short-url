@@ -1,0 +1,43 @@
+== secrets-gitleaks
+1 Set up job success
+2 Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262 success
+3 Install gitleaks success
+4 Run gitleaks success
+8 Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262 success
+9 Complete job success
+== sast-gosec
+1 Set up job success
+2 Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262 success
+3 Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff success
+4 Assert Go toolchain is go1.27.4 (SCR-053) success
+5 Install gosec success
+6 Verify gosec module hash (CR-002) success
+7 Run gosec (block HIGH/CRITICAL) success
+13 Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff success
+14 Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262 success
+15 Complete job success
+== sca-govulncheck
+1 Set up job success
+2 Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262 success
+3 Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff success
+4 Assert Go toolchain is go1.27.4 (SCR-053) success
+5 Ensure go.sum present success
+6 Install govulncheck success
+7 Run govulncheck success
+8 Probe dependency graph skipped
+9 Dependency review (PR only) skipped
+17 Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff success
+18 Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262 success
+19 Complete job success
+== unit-test
+1 Set up job success
+2 Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262 success
+3 Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff success
+4 Assert Go toolchain is go1.27.4 (SCR-053) success
+5 go vet success
+6 go test (-race, JSON) success
+7 ENG-011 per-source isolation test must PASS (no SKIP) success
+8 Upload test results success
+15 Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff success
+16 Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262 success
+17 Complete job success

@@ -1,0 +1,8 @@
+github.com/444112029012/short-url/internal/httpapi TestUTHR405Allow
+github.com/444112029012/short-url/internal/httpapi TestUTHR405Allow/create_route_DELETE
+github.com/444112029012/short-url/internal/httpapi TestUTHR405Allow/create_route_GET
+github.com/444112029012/short-url/internal/httpapi TestUTHR405Allow/health_PUT
+github.com/444112029012/short-url/internal/httpapi TestUTHR405Allow/health_QUERY_(chi_v5.4.0_known_method)
+github.com/444112029012/short-url/internal/httpapi TestUTHR405Allow/health_static+param_overlap
+github.com/444112029012/short-url/internal/httpapi TestUTHR405Allow/redirect_route_DELETE
+github.com/444112029012/short-url/internal/httpapi TestUTHR405Allow/stats_route_POST

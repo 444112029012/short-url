@@ -1,0 +1,269 @@
+sca-govulncheck	Set up job	﻿2026-11-19T07:44:07.3378641Z Current runner version: '2.338.2'
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3400258Z ##[group]Runner Image Provisioner
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3400889Z Hosted Compute Agent
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3401244Z Version: 20261103.629
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3401723Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3402173Z Build Date: 2026-11-03T17:26:59Z
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3402633Z Worker ID: {c075cad2-b161-40b7-a4df-1a4490824606}
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3403085Z Region: centralus
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3403438Z Cloud: Azure
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3403876Z ##[endgroup]
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3404962Z ##[group]Operating System
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3405385Z Ubuntu
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3405918Z 26.04.1
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3406275Z LTS
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3406643Z ##[endgroup]
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3406984Z ##[group]Runner Image
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3407344Z Image: ubuntu-26.04
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3407744Z Version: 20261111.196.1
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3408406Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261111.196/images/ubuntu/Ubuntu2604-Readme.md
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3409515Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261111.196
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3410083Z ##[endgroup]
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3410893Z ##[group]GITHUB_TOKEN Permissions
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3412252Z Contents: read
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3412706Z Metadata: read
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3413057Z PullRequests: read
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3413446Z ##[endgroup]
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3415021Z Secret source: Actions
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3415757Z Cache mode: write
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3416250Z Prepare workflow directory
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3690549Z Prepare all required actions
+sca-govulncheck	Set up job	2026-11-19T07:44:07.3724133Z Getting action download info
+sca-govulncheck	Set up job	2026-11-19T07:44:07.6118871Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+sca-govulncheck	Set up job	2026-11-19T07:44:07.7097762Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+sca-govulncheck	Set up job	2026-11-19T07:44:08.0687621Z Download action repository 'actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48' (SHA:2031cfc080254a8a887f58cffee85186f0e49e48)
+sca-govulncheck	Set up job	2026-11-19T07:44:08.6535055Z Complete job name: sca-govulncheck
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-19T07:44:08.7155967Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7156702Z with:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7156990Z   repository: 444112029012/short-url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7159517Z   token: ***
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7160002Z   ssh-strict: true
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7160441Z   ssh-user: git
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7160867Z   persist-credentials: true
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7161329Z   clean: true
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7161755Z   sparse-checkout-cone-mode: true
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7162265Z   fetch-depth: 1
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7162675Z   fetch-tags: false
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7163087Z   show-progress: true
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7163586Z   lfs: false
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7163985Z   submodules: false
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7164441Z   set-safe-directory: true
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7164935Z   allow-unsafe-pr-checkout: false
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.7165454Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9638021Z Syncing repository: 444112029012/short-url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9640300Z ##[group]Getting Git version info
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9641720Z Working directory is '/home/runner/work/short-url/short-url'
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9643354Z [command]/usr/bin/git version
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9644204Z git version 2.56.1
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9650280Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9663756Z Temporarily overriding HOME='/home/runner/work/_temp/e082fe1a-485f-4db7-8194-7b0db9313cc6' before making global git config changes
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9666492Z Adding repository directory to the temporary git global config as a safe directory
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9668504Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9738521Z Deleting the contents of '/home/runner/work/short-url/short-url'
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9741690Z ##[group]Initializing the repository
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9745664Z [command]/usr/bin/git init /home/runner/work/short-url/short-url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9860564Z hint: Using 'master' as the name for the initial branch. This default branch name
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9863588Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9866062Z hint: to use in all of your new repositories, which will suppress this warning,
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9868014Z hint: call:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9869136Z hint:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9870751Z hint: 	git config --global init.defaultBranch <name>
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9872594Z hint:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9874383Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9876983Z hint: 'development'. The just-created branch can be renamed via this command:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9878885Z hint:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9879970Z hint: 	git branch -m <name>
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9881211Z hint:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9882775Z hint: Disable this message with "git config set advice.defaultBranchName false"
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9885350Z Initialized empty Git repository in /home/runner/work/short-url/short-url/.git/
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9888689Z [command]/usr/bin/git remote add origin https://github.com/444112029012/short-url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9953710Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9955877Z ##[group]Disabling automatic garbage collection
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9957671Z [command]/usr/bin/git config --local gc.auto 0
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9997125Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:08.9998859Z ##[group]Setting up auth
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.0003734Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.0054268Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.0475343Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.0507059Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.0751148Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.0783809Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.1024277Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.1061254Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.1062627Z ##[group]Fetching the repository
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.1069531Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +fbcab74fec8b3ba4956ff6b810d64a6fc54170b7:refs/remotes/pull/37/merge
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.6815322Z From https://github.com/444112029012/short-url
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.6817330Z  * [new ref]         fbcab74fec8b3ba4956ff6b810d64a6fc54170b7 -> pull/37/merge
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.6820978Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.6822484Z ##[group]Determining the checkout info
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.6824261Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.6827028Z [command]/usr/bin/git sparse-checkout disable
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.6882977Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.6950063Z ##[group]Checking out the ref
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.6953501Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/37/merge
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7319603Z Note: switching to 'refs/remotes/pull/37/merge'.
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7320539Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7321086Z You are in 'detached HEAD' state. You can look around, make experimental
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7322423Z changes and commit them, and you can discard any commits you make in this
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7323791Z state without impacting any branches by switching back to a branch.
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7325003Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7325637Z If you want to create a new branch to retain commits you create, you may
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7326895Z do so (now or later) by using -c with the switch command. Example:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7327596Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7327899Z   git switch -c <new-branch-name>
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7328383Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7415394Z Or undo this operation with:
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7417091Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7417682Z   git switch -
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7418280Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7419290Z Turn off this advice by setting config variable advice.detachedHead to false
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7420506Z 
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7422741Z HEAD is now at fbcab74 Merge 80bac18a9ce721cc6303194bbbd0e7a3b90adebe into 00fedc2d131b58e23961df6f410776fc39dd280f
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7427139Z ##[endgroup]
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7429374Z [command]/usr/bin/git log -1 --format=%H
+sca-govulncheck	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:09.7442443Z fbcab74fec8b3ba4956ff6b810d64a6fc54170b7
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	﻿2026-11-19T07:44:09.7792859Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:09.7793881Z with:
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:09.7794373Z   go-version: 1.27.3
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:09.7794928Z   check-latest: false
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:09.7800132Z   token: ***
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:09.7800636Z   cache: true
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:09.7801136Z ##[endgroup]
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:09.9109454Z Setup go version spec 1.27.3
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:09.9114454Z Attempting to download 1.27.3...
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:09.9298766Z (node:2202) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:09.9301129Z (Use `node --trace-deprecation ...` to show where the warning was created)
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:10.7839237Z matching 1.27.3...
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:10.7858635Z Acquiring 1.27.3 from https://github.com/actions/go-versions/releases/download/1.27.3-39437817176/go-1.27.3-linux-x64.tar.gz
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:11.2718442Z Extracting Go...
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:11.2831001Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/cdcf72bb-b80c-453e-8e53-107facdd4829 -f /home/runner/work/_temp/6c9210b6-dc1f-4b2a-8c79-e7bf0d43c13a
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:12.2434416Z Successfully extracted go to /home/runner/work/_temp/cdcf72bb-b80c-453e-8e53-107facdd4829
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:12.2435095Z Adding to the cache ...
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.1111262Z Successfully cached go to /opt/hostedtoolcache/go/1.27.3/x64
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.1111867Z Added go to the path
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.1114238Z Successfully set up Go version 1.27.3
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.1361267Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOMODCACHE
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.1447434Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOCACHE
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.1479319Z /home/runner/go/pkg/mod
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.1499314Z /home/runner/.cache/go-build
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.2706286Z Cache is not found
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.2726200Z go version go1.27.3 linux/amd64
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.2726492Z 
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.2726793Z ##[group]go env
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4074995Z AR='ar'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4075359Z CC='gcc'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4075727Z CGO_CFLAGS='-O2 -g'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4075961Z CGO_CPPFLAGS=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4076162Z CGO_CXXFLAGS='-O2 -g'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4076389Z CGO_ENABLED='1'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4076582Z CGO_FFLAGS='-O2 -g'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4076799Z CGO_LDFLAGS='-O2 -g'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4077031Z CXX='g++'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4077242Z GCCGO='gccgo'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4077425Z GO111MODULE=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4077610Z GOAMD64='v1'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4077850Z GOARCH='amd64'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4078064Z GOAUTH='netrc'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4078317Z GOBIN='/home/runner/go/bin'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4078571Z GOCACHE='/home/runner/.cache/go-build'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4078826Z GOCACHEPROG=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4079016Z GODEBUG=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4079219Z GOENV='/home/runner/.config/go/env'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4079459Z GOEXE=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4079639Z GOEXPERIMENT=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4079832Z GOFIPS140='off'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4080346Z GOFLAGS=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4080946Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build854506831=/tmp/go-build -gno-record-gcc-switches'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4081563Z GOHOSTARCH='amd64'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4081763Z GOHOSTOS='linux'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4081956Z GOINSECURE=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4082199Z GOMOD='/home/runner/work/short-url/short-url/go.mod'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4082511Z GOMODCACHE='/home/runner/go/pkg/mod'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4082753Z GONOPROXY=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4082935Z GONOSUMDB=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4083114Z GOOS='linux'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4083303Z GOPACKAGESDRIVER=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4083513Z GOPATH='/home/runner/go'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4083721Z GOPRIVATE=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4083982Z GOPROXY='https://proxy.golang.org,direct'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4084277Z GOROOT='/opt/hostedtoolcache/go/1.27.3/x64'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4084551Z GOSUMDB='sum.golang.org'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4084766Z GOTELEMETRY='local'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4085237Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4085713Z GOTMPDIR=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4085912Z GOTOOLCHAIN='auto'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4086199Z GOTOOLDIR='/opt/hostedtoolcache/go/1.27.3/x64/pkg/tool/linux_amd64'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4086556Z GOVCS=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4086740Z GOVERSION='go1.27.3'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4086943Z GOWORK=''
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4087137Z PKG_CONFIG='pkg-config'
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4087264Z 
+sca-govulncheck	Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff	2026-11-19T07:44:16.4087728Z ##[endgroup]
+sca-govulncheck	Ensure go.sum present	﻿2026-11-19T07:44:16.4298597Z ##[group]Run test -f go.sum
+sca-govulncheck	Ensure go.sum present	2026-11-19T07:44:16.4298866Z ^[[36;1mtest -f go.sum^[[0m
+sca-govulncheck	Ensure go.sum present	2026-11-19T07:44:16.4350691Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	Ensure go.sum present	2026-11-19T07:44:16.4350933Z ##[endgroup]
+sca-govulncheck	Install govulncheck	﻿2026-11-19T07:44:16.4476807Z ##[group]Run go install golang.org/x/vuln/cmd/govulncheck@v1.8.0
+sca-govulncheck	Install govulncheck	2026-11-19T07:44:16.4477194Z ^[[36;1mgo install golang.org/x/vuln/cmd/govulncheck@v1.8.0^[[0m
+sca-govulncheck	Install govulncheck	2026-11-19T07:44:16.4523874Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	Install govulncheck	2026-11-19T07:44:16.4524071Z ##[endgroup]
+sca-govulncheck	Install govulncheck	2026-11-19T07:44:16.5344386Z go: downloading golang.org/x/vuln v1.8.0
+sca-govulncheck	Install govulncheck	2026-11-19T07:44:17.1048947Z go: downloading golang.org/x/telemetry v0.0.0-20260908163034-4bcc4b2ee518
+sca-govulncheck	Install govulncheck	2026-11-19T07:44:17.1227233Z go: downloading golang.org/x/mod v0.41.0
+sca-govulncheck	Install govulncheck	2026-11-19T07:44:17.1232334Z go: downloading golang.org/x/tools v0.50.0
+sca-govulncheck	Install govulncheck	2026-11-19T07:44:17.3263550Z go: downloading golang.org/x/sync v0.23.0
+sca-govulncheck	Run govulncheck	﻿2026-11-19T07:44:30.7822432Z ##[group]Run govulncheck ./...
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:30.7822653Z ^[[36;1mgovulncheck ./...^[[0m
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:30.7865746Z shell: /usr/bin/bash -e {0}
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:30.7866016Z ##[endgroup]
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6719930Z === Symbol Results ===
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6720193Z 
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6720303Z Vulnerability #1: GO-2026-6859
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6720722Z     HTTP/1 server crash due to MaxBytesReader header race in net/http
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6721147Z   More info: https://pkg.go.dev/vuln/GO-2026-6859
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6721439Z   Standard library
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6721668Z     Found in: net/http@go1.27.3
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6721965Z     Fixed in: net/http@go1.27.4
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6722153Z     Example traces found:
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6743681Z ##[error]      #1: internal/httpapi/security_headers.go:64:31: httpapi.cacheControlWriter.Write calls http2.responseWriter.Write, which eventually calls http.CanonicalHeaderKey
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6752281Z ##[error]      #2: internal/httpapi/adapter.go:129:18: httpapi.HTTPAPIAdapter.HandleRedirect calls http.Header.Del
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6753785Z ##[error]      #3: internal/ratelimit/source.go:69:31: ratelimit.ClientSource calls http.Header.Get
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6754949Z ##[error]      #4: internal/httpapi/adapter.go:134:12: httpapi.HTTPAPIAdapter.HandleRedirect calls http.Header.Set
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6756281Z ##[error]      #5: internal/ratelimit/source.go:82:37: ratelimit.joinedForwardedFor calls http.Header.Values
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6757332Z ##[error]      #6: cmd/shorturl/main.go:70:33: shorturl.run calls http.Server.ListenAndServe
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6758327Z ##[error]      #7: cmd/shorturl/main.go:86:21: shorturl.run calls http.Server.Shutdown
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6759997Z ##[error]      #8: internal/httpapi/adapter.go:171:24: httpapi.decodeCreate calls io.ReadAll, which eventually calls http.body.Read
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6761421Z ##[error]      #9: internal/httpapi/adapter.go:171:24: httpapi.decodeCreate calls io.ReadAll, which eventually calls http.bodyEOFSignal.Read
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6762867Z ##[error]      #10: internal/httpapi/adapter.go:171:24: httpapi.decodeCreate calls io.ReadAll, which eventually calls http.bodyLocked.Read
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6764573Z ##[error]      #11: internal/httpapi/security_headers.go:64:31: httpapi.cacheControlWriter.Write calls http2.responseWriter.Write, which eventually calls http.checkConnErrorWriter.Write
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6766564Z ##[error]      #12: internal/httpapi/security_headers.go:64:31: httpapi.cacheControlWriter.Write calls http2.responseWriter.Write, which eventually calls http.chunkWriter.Write
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6768032Z ##[error]      #13: internal/httpapi/adapter.go:171:24: httpapi.decodeCreate calls io.ReadAll, which eventually calls http.connReader.Read
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6769446Z ##[error]      #14: internal/httpapi/adapter.go:171:24: httpapi.decodeCreate calls io.ReadAll, which eventually calls http.expectContinueReader.Read
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6770775Z ##[error]      #15: cmd/shorturl/main.go:77:15: shorturl.run calls signal.Notify, which eventually calls http.loggingConn.Read
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6772148Z ##[error]      #16: internal/infra/sqlite/store.go:123:28: sqlite.URLStore.Save calls sql.DB.ExecContext, which eventually calls http.loggingConn.Write
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6773567Z ##[error]      #17: internal/httpapi/adapter.go:171:24: httpapi.decodeCreate calls io.ReadAll, which eventually calls http.maxBytesReader.Read
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6774896Z ##[error]      #18: cmd/shorturl/main.go:77:15: shorturl.run calls signal.Notify, which eventually calls http.onceCloseListener.Close
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6776215Z ##[error]      #19: internal/httpapi/security_headers.go:64:31: httpapi.cacheControlWriter.Write calls http.response.Write
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6777523Z ##[error]      #20: internal/httpapi/security_headers.go:57:30: httpapi.cacheControlWriter.WriteHeader calls http.response.WriteHeader
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6778285Z 
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6778474Z Your code is affected by 1 vulnerability from the Go standard library.
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6779367Z This scan found no other vulnerabilities in packages you import or modules you
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6779718Z require.
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.6779913Z Use '-show verbose' for more details.
+sca-govulncheck	Run govulncheck	2026-11-19T07:44:40.8092073Z ##[error]Process completed with exit code 3.
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-19T07:44:40.8239984Z Post job cleanup.
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.8862024Z [command]/usr/bin/git version
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.8898777Z git version 2.56.1
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.8927995Z Temporarily overriding HOME='/home/runner/work/_temp/0dbf682e-a7f9-47e1-a5b1-e6735ffff268' before making global git config changes
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.8928801Z Adding repository directory to the temporary git global config as a safe directory
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.8932683Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/short-url/short-url
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.8974425Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.9010735Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.9298458Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.9333649Z http.https://github.com/.extraheader
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.9344175Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.9386533Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.9655923Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sca-govulncheck	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-19T07:44:40.9687887Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sca-govulncheck	Complete job	﻿2026-11-19T07:44:41.0108051Z Cleaning up orphan processes
+sca-govulncheck	Complete job	2026-11-19T07:44:41.0373370Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

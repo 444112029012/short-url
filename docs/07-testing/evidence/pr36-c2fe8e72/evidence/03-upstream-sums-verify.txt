@@ -1,0 +1,63 @@
+# 安全部 SHA256SUMS 驗證 2026-11-04 12:02:02 (UTC+8)
+026ade9fac5578d70b3f61849fa1da4d4933d8be2e038725511522e71d6e7c64  /workspace/projects/short-url/docs/06-security/evidence/pr36-c2fe8e72/SHA256SUMS
+base-list-m.txt: OK
+chi-v530-v540.diff: OK
+collected-at.txt: OK
+diff.txt: OK
+go-test.exit: OK
+go-test.txt: OK
+govulncheck.exit: OK
+govulncheck.txt: OK
+head-list-m.txt: OK
+jobs.json: OK
+list-m.diff: OK
+mod-download.json: OK
+mod-verify.txt: OK
+osv-v530.json: OK
+osv-v540.json: OK
+pr-api.json: OK
+rd-evidence-sha256.txt: OK
+repo-rg-chi.txt: OK
+repo-rg.txt: OK
+run.json: OK
+sumdb.txt: OK
+tidy.txt: OK
+exit=0
+列數 22；目錄檔案數（不含 SUMS）22
+# 研發部 SHA256SUMS 驗證
+cac4bc1988d6850f2329892b65bd0beafc0e7f1f9ac5963d132d5e67628fecbc  /workspace/rebuild/chi-v5.4.0/evidence/SHA256SUMS
+git-show-stat.txt: OK
+go-build.exit: OK
+go-build.txt: OK
+go-get.exit: OK
+go-get.txt: OK
+go-mod-tidy.exit: OK
+go-mod-tidy.txt: OK
+go-mod-verify.exit: OK
+go-mod-verify.txt: OK
+go-test-race.exit: OK
+go-test-race.txt: OK
+go-test.exit: OK
+go-test.txt: OK
+go-vet.exit: OK
+go-vet.txt: OK
+go.mod.diff: OK
+go.sum.diff: OK
+gosec.exit: OK
+gosec.txt: OK
+post-govulncheck-verbose.exit: OK
+post-govulncheck-verbose.txt: OK
+post-govulncheck.exit: OK
+post-govulncheck.txt: OK
+post-test-json.exit: OK
+post-test-json.txt: OK
+pre-govulncheck-verbose.exit: OK
+pre-govulncheck-verbose.txt: OK
+pre-govulncheck.exit: OK
+pre-govulncheck.txt: OK
+pre-test-json.exit: OK
+pre-test-json.txt: OK
+exit=0
+列數 31；目錄檔案數（不含 SUMS）31
+# 審查紀錄
+0cebe8343ce003b003c54a14feade3727a854213b8ff05fc1ed39fa005b4b304  /workspace/review-PR36-2026-11-04.md

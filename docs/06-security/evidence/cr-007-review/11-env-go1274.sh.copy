@@ -1,0 +1,16 @@
+# 本機 Go 1.27.4 環境草稿（CR-007）。只放在 /workspace/rebuild/cr-007/，
+# 未寫入 /workspace/tools。
+#
+# 使用前：自 https://go.dev/dl/go1.27.4.linux-amd64.tar.gz 下載官方發行檔，
+# 對照 go.dev/dl/?mode=json 的 sha256
+#   7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840
+# 以 sha256sum -c 核對後，解壓為 /workspace/tools/go1.27.4（GOROOT）。
+# 安全部本機工具鏈目前在 /workspace/sec-go1274/toolchains/go1.27.4/go，
+# 本草稿不直接沿用該路徑為預設值（比照 CR-006：不把其他部門的工具目錄寫進共用 env）。
+# 回滾請改用既有的 /workspace/tools/env-go1273.sh。
+export GOROOT=/workspace/tools/go1.27.4
+export PATH=/workspace/tools/go1.27.4/bin:$PATH
+export GOTOOLCHAIN=local
+export GOFLAGS=
+export GOPROXY=https://proxy.golang.org,direct
+export GOSUMDB=sum.golang.org

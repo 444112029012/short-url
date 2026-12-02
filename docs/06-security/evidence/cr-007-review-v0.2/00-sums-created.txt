@@ -1,0 +1,7 @@
+created: 2026-11-19 16:57:53 CST (Asia/Taipei, UTC+8, from date)
+command: find . -type f ! -name SHA256SUMS ! -name 00-sums-created.txt | sed 's|^\./||' | LC_ALL=C sort | xargs -d '\n' sha256sum
+entries: 21
+sha256sum -c: 21 OK, 0 fail
+SHA256SUMS sha256:
+ca4519488389c252546a18220931cecced55a511f840f04a918c9955efc5722b
+note: 00-sums-created.txt 在 SHA256SUMS 之後寫入，故未列入 SHA256SUMS，以免循環。

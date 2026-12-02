@@ -1,0 +1,8 @@
+pass TestUTHR405Allow
+pass TestUTHR405Allow/create_route_DELETE
+pass TestUTHR405Allow/create_route_GET
+pass TestUTHR405Allow/health_PUT
+pass TestUTHR405Allow/health_QUERY_(chi_v5.4.0_known_method)
+pass TestUTHR405Allow/health_static+param_overlap
+pass TestUTHR405Allow/redirect_route_DELETE
+pass TestUTHR405Allow/stats_route_POST

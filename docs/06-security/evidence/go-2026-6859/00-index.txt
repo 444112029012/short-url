@@ -1,0 +1,72 @@
+# GO-2026-6859 安全部只讀評估證據
+# 蒐集時間（Asia/Taipei，取自 date）：2026-11-19 15:56:53 CST
+# 方法：公開 clone／未登入 GitHub API、vuln.go.dev、api.osv.dev、NVD API、GitHub Advisory API、go.dev/dl、本機 govulncheck v1.8.0
+# 未推送、未在 GitHub 留言、未改既有檔案、未寫 exploit
+# job log 未登入回 403，見 19-job-*-logs.*
+# 檔案數（不含本 index 與 SHA256SUMS）：65
+
+01-date.txt
+02-vuln-go-dev-GO-2026-6859.json
+03-osv-GO-2026-6859.json
+05-nvd-CVE-2026-97054.json
+06-ghsa-rg98-f588-44xg.json
+07-go-dl-mode-json-selected.json
+08-go-devel-release-go1.27-excerpt.txt
+09-golang-announce-go1.27.4.txt
+10-go1.27.4-tarball-sha256.txt
+11-pr-37.json
+12-run-44481880764.json
+13-run-44481880764-jobs.json
+14-run-41777183872-main-last-green.json
+15-run-41777183872-jobs.json
+16-commit-00fedc2d.json
+17-commit-80bac18a.json
+18-check-runs-80bac18a.json
+19-job-135415843027-logs.body.json
+19-job-135415843027-logs.headers
+19-job-135415843027-logs.status.txt
+20-pr37-diffstat.txt
+21-pr37-commits.txt
+30-code-facts.txt
+40-rg-1.27.3-all-hits.txt
+41-rg-1.27.3-categorized.txt
+scans/gomod-main-00fedc2d.txt
+scans/gomod-pr37-80bac18a.txt
+scans/main-00fedc2d-go1.27.3/00-meta.txt
+scans/main-00fedc2d-go1.27.3/govulncheck-default.exit
+scans/main-00fedc2d-go1.27.3/govulncheck-default.txt
+scans/main-00fedc2d-go1.27.3/govulncheck-json.exit
+scans/main-00fedc2d-go1.27.3/govulncheck-json.stderr
+scans/main-00fedc2d-go1.27.3/govulncheck-verbose.exit
+scans/main-00fedc2d-go1.27.3/govulncheck-verbose.txt
+scans/main-00fedc2d-go1.27.3/govulncheck.json
+scans/main-00fedc2d-go1.27.4/00-meta.txt
+scans/main-00fedc2d-go1.27.4/govulncheck-default.exit
+scans/main-00fedc2d-go1.27.4/govulncheck-default.txt
+scans/main-00fedc2d-go1.27.4/govulncheck-json.exit
+scans/main-00fedc2d-go1.27.4/govulncheck-json.stderr
+scans/main-00fedc2d-go1.27.4/govulncheck-verbose.exit
+scans/main-00fedc2d-go1.27.4/govulncheck-verbose.txt
+scans/main-00fedc2d-go1.27.4/govulncheck.json
+scans/main-00fedc2d-go1.27.4-build/00-meta.txt
+scans/main-00fedc2d-go1.27.4-build/go-build-all.exit
+scans/main-00fedc2d-go1.27.4-build/go-build-all.txt
+scans/main-00fedc2d-go1.27.4-build/go-build-cmd.exit
+scans/main-00fedc2d-go1.27.4-build/go-build-cmd.txt
+scans/main-00fedc2d-go1.27.4-build/go-build.exit
+scans/main-00fedc2d-go1.27.4-build/go-build.txt
+scans/main-00fedc2d-go1.27.4-build/go-test-race.exit
+scans/main-00fedc2d-go1.27.4-build/go-test-race.txt
+scans/main-00fedc2d-go1.27.4-build/go-test.exit
+scans/main-00fedc2d-go1.27.4-build/go-test.txt
+scans/main-00fedc2d-go1.27.4-build/go-version-m-binary.txt
+scans/main-00fedc2d-go1.27.4-build/go-vet.exit
+scans/main-00fedc2d-go1.27.4-build/go-vet.txt
+scans/pr37-80bac18a-go1.27.3/00-meta.txt
+scans/pr37-80bac18a-go1.27.3/govulncheck-default.exit
+scans/pr37-80bac18a-go1.27.3/govulncheck-default.txt
+scans/pr37-80bac18a-go1.27.3/govulncheck-json.exit
+scans/pr37-80bac18a-go1.27.3/govulncheck-json.stderr
+scans/pr37-80bac18a-go1.27.3/govulncheck-verbose.exit
+scans/pr37-80bac18a-go1.27.3/govulncheck-verbose.txt
+scans/pr37-80bac18a-go1.27.3/govulncheck.json

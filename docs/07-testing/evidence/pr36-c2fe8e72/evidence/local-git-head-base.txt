@@ -1,0 +1,6 @@
+ls-remote/clone:
+c2fe8e728dec1f8a5106207abfa9275a71e44a6b
+36b97c2bd4326858aec74c6a59b78ae583d167a2
+commit c2fe8e728dec1f8a5106207abfa9275a71e44a6b parents 36b97c2bd4326858aec74c6a59b78ae583d167a2
+M	go.mod
+M	go.sum

@@ -1,0 +1,11 @@
+ok  	github.com/444112029012/short-url/cmd/shorturl	0.507s
+ok  	github.com/444112029012/short-url/internal/application	0.003s
+ok  	github.com/444112029012/short-url/internal/config	0.002s
+ok  	github.com/444112029012/short-url/internal/domain	0.002s
+ok  	github.com/444112029012/short-url/internal/health	0.002s
+ok  	github.com/444112029012/short-url/internal/httpapi	0.104s
+ok  	github.com/444112029012/short-url/internal/infra/sqlite	0.058s
+ok  	github.com/444112029012/short-url/internal/integration	0.320s
+ok  	github.com/444112029012/short-url/internal/observability	0.003s
+?   	github.com/444112029012/short-url/internal/ports	[no test files]
+ok  	github.com/444112029012/short-url/internal/ratelimit	0.003s

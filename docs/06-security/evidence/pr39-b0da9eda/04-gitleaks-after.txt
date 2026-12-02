@@ -1,0 +1,67 @@
+24 號附件 04：處理後的驗證（gitleaks 掃描、sha256sum -c、與改檔前備份的位元組比對）
+產生時間：2026-12-02 10:06:23 Asia/Taipei（取自 date）
+gitleaks：8.21.2；binary sha256 50b742abd7daad8bbddb6301f3017efb680632d9a5b3b4d8f137b3aac250e359；官方 tar.gz sha256 5bc41815076e6ed6ef8fbecc9d9b75bcae31f39029ceb55da08086315316e3ba（與官方 gitleaks_8.21.2_checksums.txt 的 linux_x64 列相同）
+
+## A. gitleaks（預設規則，--redact，無 .gitleaksignore；CI 使用同版本 8.21.2）
+- 本機 docs/06-security/ 全目錄（含 5 個本機保存檔；--no-git）：5 筆
+    generic-api-key evidence/cr-006-m5/474756381bd170beb3a5d723b63f1b8ba48b2add/01-m5-1-head.txt:17
+    generic-api-key evidence/cr-006-m5/474756381bd170beb3a5d723b63f1b8ba48b2add/04-m5-4-gosec-buildinfo.txt:49
+    generic-api-key evidence/cr-006-m5/826d5d34d676e11f52e204e155ea271c7d811581/01-m5-1-head.txt:19
+    generic-api-key evidence/cr-006-m5/826d5d34d676e11f52e204e155ea271c7d811581/04-m5-4-gosec-buildinfo.txt:49
+    generic-api-key evidence/cr-007-review/install/gosec-h1-verify.txt:50
+- 『將入庫的樹』＝全目錄扣掉 02 清單的 5 檔後的複本（--no-git）：0 筆
+- 同一棵樹做成單一 commit 的暫存 git repo，用 CI 同款 `gitleaks detect --source . --exit-code 1`（掃 git 歷史）：0 筆
+  → 全目錄 5 筆正好等於 02 清單的 5 檔（全部是已裁定的誤判，本機保存）；扣掉這 5 檔的將入庫樹為 0 筆，exit 0
+  → 此掃描時 README 與本目錄 SHA256SUMS 尚在收尾；README 最後一次改動只填入本目錄 SHA256SUMS 的 sha256，之後已再掃一次，結果見 24 號回報（0 筆）
+
+## B. sha256sum -c（本機全目錄；各目錄內執行）
+### canary-de0d3225
+SHA256SUMS：完整 -c 19／20 列 OK、1 列缺檔（local-aux/canary.go）；--ignore-missing：19 列 OK、0 列失敗
+SHA256SUMS.rename-24：完整 -c 通過（1／1 列 OK）
+### cr-007-review-v0.2
+SHA256SUMS：完整 -c 20／21 列 OK、1 列缺檔（canary-sample/canary.go）；--ignore-missing：20 列 OK、0 列失敗
+SHA256SUMS.addendum：完整 -c 通過（1／1 列 OK）
+SHA256SUMS.rename-24：完整 -c 通過（1／1 列 OK）
+### pr37-158d22f1
+SHA256SUMS：完整 -c 29／30 列 OK、1 列缺檔（src/method_not_allowed_test.go）；--ignore-missing：29 列 OK、0 列失敗
+SHA256SUMS.addendum：完整 -c 通過（4／4 列 OK）
+SHA256SUMS.rename-24：完整 -c 通過（1／1 列 OK）
+### cr-007-review
+SHA256SUMS：完整 -c 通過（66／66 列 OK）
+
+## C. 將入庫的樹（扣掉 5 檔）內執行同樣檢查（cr-007-review 預期缺 1 檔，其餘全部 OK）
+### canary-de0d3225
+SHA256SUMS：完整 -c 19／20 列 OK、1 列缺檔（local-aux/canary.go）；--ignore-missing：19 列 OK、0 列失敗
+SHA256SUMS.rename-24：完整 -c 通過（1／1 列 OK）
+### cr-007-review-v0.2
+SHA256SUMS：完整 -c 20／21 列 OK、1 列缺檔（canary-sample/canary.go）；--ignore-missing：20 列 OK、0 列失敗
+SHA256SUMS.addendum：完整 -c 通過（1／1 列 OK）
+SHA256SUMS.rename-24：完整 -c 通過（1／1 列 OK）
+### pr37-158d22f1
+SHA256SUMS：完整 -c 29／30 列 OK、1 列缺檔（src/method_not_allowed_test.go）；--ignore-missing：29 列 OK、0 列失敗
+SHA256SUMS.addendum：完整 -c 通過（4／4 列 OK）
+SHA256SUMS.rename-24：完整 -c 通過（1／1 列 OK）
+### cr-007-review
+SHA256SUMS：完整 -c 65／66 列 OK、1 列缺檔（install/gosec-h1-verify.txt）；--ignore-missing：65 列 OK、0 列失敗
+
+## D. 與改檔前備份（/workspace/tmp/sec-gitleaks-h1-2026-12-02-095956/06-security-full）的位元組比對
+  Files 備份/README.md and ./README.md differ
+  Only in ./evidence/canary-de0d3225: SHA256SUMS.rename-24
+  Only in 備份/evidence/canary-de0d3225/local-aux: canary.go
+  Only in ./evidence/canary-de0d3225/local-aux: canary.go.txt
+  Only in ./evidence/cr-007-review-v0.2: SHA256SUMS.rename-24
+  Only in 備份/evidence/cr-007-review-v0.2/canary-sample: canary.go
+  Only in ./evidence/cr-007-review-v0.2/canary-sample: canary.go.txt
+  Only in ./evidence/pr37-158d22f1: SHA256SUMS.rename-24
+  Only in 備份/evidence/pr37-158d22f1/src: method_not_allowed_test.go
+  Only in ./evidence/pr37-158d22f1/src: method_not_allowed_test.go.txt
+  Only in ./evidence: pr39-b0da9eda
+  （預期：README.md 為本號補正；3 個舊 .go 名只在備份；3 個 .go.txt、3 個 SHA256SUMS.rename-24、evidence/pr39-b0da9eda/ 只在現況；其餘全部位元組相同）
+  cmp OK：備份 canary-de0d3225/local-aux/canary.go ＝ 現況 canary-de0d3225/local-aux/canary.go.txt
+  cmp OK：備份 cr-007-review-v0.2/canary-sample/canary.go ＝ 現況 cr-007-review-v0.2/canary-sample/canary.go.txt
+  cmp OK：備份 pr37-158d22f1/src/method_not_allowed_test.go ＝ 現況 pr37-158d22f1/src/method_not_allowed_test.go.txt
+  cmp OK：備份與現況 gosec-h1-verify.txt 位元組相同（sha256 adc72e7afbb4d8d97a93293a971934fe563d1bf3efdd01ddb453cc1d82832649）
+  cmp OK：39-cr-007-go-1274-toolchain-security-opinion-v0.1.md 未改
+  cmp OK：03-ci-security-gates-v0.3.md 未改
+  cmp OK：05-residual-risk-register-v0.1.md 未改
+  備份內 README.md sha256：517c5e138abef681319f7d6e906032bae12b88b9560f632113286a1d241cef1d

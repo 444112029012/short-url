@@ -1,0 +1,33 @@
+## sast
+388: 2026-12-01T06:29:05.3477480Z [/home/runner/work/short-url/short-url/internal/cr007canary/canary.go:12] - G404 (CWE-338): Use of weak random number generator (math/rand or math/rand/v2 instead of crypto/rand) (Confidence: MEDIUM, Severity: HIGH)
+397: 2026-12-01T06:29:05.3478881Z   Files  : 58
+398: 2026-12-01T06:29:05.3478997Z   Lines  : 7500
+399: 2026-12-01T06:29:05.3479111Z   Nosec  : 0
+400: 2026-12-01T06:29:05.3479220Z   Issues : 1
+262: 2026-12-01T06:28:44.9567327Z [36;1mecho "gosec h1 OK"[0m
+268: 2026-12-01T06:28:44.9717450Z gosec h1 OK
+267: 2026-12-01T06:28:44.9699942Z 	mod	github.com/securego/gosec/v2	v2.30.0	h1:67aF6LHa7SAL6QEc4es857GrXTT50gUqmrl0XPhtDx0=
+198: 2026-12-01T06:28:02.6080094Z go env GOVERSION=go1.27.4
+137: 2026-12-01T06:28:02.5483526Z go version go1.27.4 linux/amd64
+181: 2026-12-01T06:28:02.5745415Z GOTOOLCHAIN='local'
+402: 2026-12-01T06:29:05.3573026Z ##[error]Process completed with exit code 1.
+119: 2026-12-01T06:28:00.1553088Z Setup go version spec 1.27.4
+
+## gitleaks
+182: 2026-12-01T06:28:01.4188108Z [90m6:28AM[0m [32mINF[0m no leaks found
+167: 2026-12-01T06:28:00.5381202Z gitleaks_8.21.2_linux_x64.tar.gz: OK
+
+## unit
+199: 2026-12-01T06:28:04.3236746Z go env GOVERSION=go1.27.4
+138: 2026-12-01T06:28:04.1972026Z go version go1.27.4 linux/amd64
+182: 2026-12-01T06:28:04.2831907Z GOTOOLCHAIN='local'
+217: 2026-12-01T06:28:56.8655957Z [36;1mif ! grep -q -- '--- PASS: TestENG011_PerSourceIsolationByPeerAddress' eng011.log; then[0m
+226: 2026-12-01T06:28:57.4216985Z --- PASS: TestENG011_PerSourceIsolationByPeerAddress (0.03s)
+252: 2026-12-01T06:28:59.4106222Z Artifact go-test-json.zip successfully finalized. Artifact ID 15458738235
+
+## sca
+199: 2026-12-01T06:28:04.6397093Z go env GOVERSION=go1.27.4
+138: 2026-12-01T06:28:04.5382953Z go version go1.27.4 linux/amd64
+182: 2026-12-01T06:28:04.5920008Z GOTOOLCHAIN='local'
+218: 2026-12-01T06:28:13.2261682Z No vulnerabilities found.
+

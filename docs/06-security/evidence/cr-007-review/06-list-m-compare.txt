@@ -1,0 +1,3 @@
+base_mods 27 patched_mods 27 identical True
+base_exit ['EXIT=0']
+patched_exit ['EXIT=0']

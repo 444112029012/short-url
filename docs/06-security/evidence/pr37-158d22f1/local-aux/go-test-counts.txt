@@ -1,0 +1,14 @@
+# 本機輔證解析（非 CI；go1.27.4、GOTOOLCHAIN=local、go test -race -count=1 -json ./...）
+# 時間：2026-12-01 14:34:26–14:34:30 Asia/Taipei；HEAD=158d22f17be9b9ff813c70ebd96800bbd617c343；exit 0
+# Test 層級（含子測試）pass 189 / fail 0 / skip 0
+# 頂層 pass 107；子測試 pass 82
+# 其中 TestUTHR405Allow（頂層 1 + 子測試 7）= 8，其餘 181
+# 去掉 TestUTHR405Allow 後之測試名稱指紋（Package + 空白 + Test，排序，結尾換行）
+#   sha256 fbf1bb17009407486524e1af85ea13dbe32194a810f76c133d04ddb377718b59  （與 main 90e55d61／CR v0.4 L7 口徑相同）
+# 含 TestUTHR405Allow 之指紋
+#   sha256 adbb2e22bbbcd5f3b27103e7e0ee68e99f43122c16477eb920272b9d66fd62ae
+# TestCT_*（含子測試）pass 14（頂層 6）
+# TestENG011_PerSourceIsolationByPeerAddress pass
+# DATA RACE 輸出列 0
+# 套件層級：pass 10、skip 1（github.com/444112029012/short-url/internal/ports，無測試，與既有樹相同量級）
+# go-test.json sha256 18b094efbe5473b852a83060e73375eee35f4da8852974f9ab3fa4dc59656448

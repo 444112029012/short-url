@@ -1,0 +1,9 @@
+time_start=2026-11-19 16:55:17 CST (Asia/Taipei, UTC+8)
+GET https://api.github.com/repos/444112029012/short-url/actions/jobs/126400144942/logs
+http_code=403 bytes=190
+body={"message":"Must have admin rights to Repository.","status":"403"}
+GET https://api.github.com/repos/444112029012/short-url/actions/runs/41777183872/logs
+http_code=403 bytes=180
+body={"message":"Must have admin rights to Repository.","status":"403"}
+time_end=2026-11-19 16:55:20 CST (Asia/Taipei, UTC+8)
+note=unauthenticated; Security cannot fetch Actions logs. L5 numbers verified against Ops-provided log copy only.

@@ -1,0 +1,14 @@
+CI job logs in logs/ were retrieved 2026-12-01 via cursor-github MCP get_job_logs
+(jobs 142420762965 secrets-gitleaks, 142420763246 sast-gosec,
+142420763299 sca-govulncheck, 142420763324 unit-test of run 46582647201).
+MCP results were wrapped in a cursor_untrusted_data fence; files stored here
+are the inner GitHub Actions log text after that wrapper was stripped, starting
+at the first "2026-12-01T" timestamp line. SHA256 in SHA256SUMS is of the
+stripped files.
+Unauthenticated download of artifact 15454414374 returned HTTP 401
+("Requires authentication"); see api/14-artifact-15454414374-unauth-download.txt.
+Official digest from the artifacts API and from the unit-test upload log is
+sha256:084942f65387f7dc2a581e2ee702c3411e593f5ca94b1aa9edccf1c3aea0ee14.
+local-aux/ is a local re-run on merge commit 90e55d61aea20d0a6eb021872ae8557a6c6b84ae
+with official go1.27.4 and GOTOOLCHAIN=local. It is supplementary only and is
+not a substitute for CI artifact verification of L7 counts.

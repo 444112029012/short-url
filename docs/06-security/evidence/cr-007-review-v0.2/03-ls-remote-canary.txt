@@ -1,0 +1,4 @@
+time=2026-11-19 16:52:51 CST (Asia/Taipei, UTC+8)
+command=git ls-remote --heads https://github.com/444112029012/short-url.git 'canary/*'
+exit=0
+refs=(empty — no canary/* heads on origin)

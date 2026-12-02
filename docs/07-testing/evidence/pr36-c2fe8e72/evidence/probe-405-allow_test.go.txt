@@ -1,0 +1,32 @@
+package httpapi
+
+import (
+	"net/http"
+	"net/http/httptest"
+	"strings"
+	"testing"
+
+	"github.com/go-chi/chi/v5"
+)
+
+func TestQAProbe405Allow(t *testing.T) {
+	srv := NewRouter(nil)
+	cases := []struct{ m, p string }{
+		{"POST", "/health"}, {"DELETE", "/api/v1/urls"}, {"PUT", "/api/v1/urls/abcd1234/stats"},
+		{"POST", "/abcd1234"}, {"QUERY", "/health"}, {"QUERY", "/abcd1234"}, {"HEAD", "/health"}, {"FOO", "/health"},
+	}
+	for _, c := range cases {
+		rr := httptest.NewRecorder()
+		srv.ServeHTTP(rr, httptest.NewRequest(c.m, c.p, nil))
+		t.Logf("OURS %s %s -> %d Allow=%q", c.m, c.p, rr.Code, strings.Join(rr.Header().Values("Allow"), ","))
+	}
+	// pure chi: same pattern registered for one method on overlapping nodes
+	r := chi.NewRouter()
+	h := func(w http.ResponseWriter, _ *http.Request) {}
+	r.Get("/a/{id}", h)
+	r.Get("/a/{id:[0-9]+}", h)
+	r.Get("/a/*", h)
+	rr := httptest.NewRecorder()
+	r.ServeHTTP(rr, httptest.NewRequest("POST", "/a/1", nil))
+	t.Logf("PURECHI POST /a/1 -> %d Allow=%q", rr.Code, strings.Join(rr.Header().Values("Allow"), ","))
+}

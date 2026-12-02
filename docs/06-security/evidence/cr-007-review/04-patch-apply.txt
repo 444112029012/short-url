@@ -1,0 +1,11 @@
+date: 2026-11-19 16:18:07 CST (Asia/Taipei, UTC+8)
+worktree: /workspace/sec-go1274/cr007-apply
+base: 00fedc2d131b58e23961df6f410776fc39dd280f (detached, created from /workspace/sec-go1274/short-url)
+ops-cr007 and /workspace/rebuild/cr-007 were not modified
+git apply --check /workspace/rebuild/cr-007/CR-007-ci-go-1.27.4.patch
+apply_check_exit=0
+git apply (same patch)
+apply_exit=0
+files after apply: .github/workflows/ci-devsecops.yml, README.md, README.en.md, go.mod
+go-version lines after apply: 64, 101, 152
+applied file sha256 match claimed proposed hashes (see 06-applied-hashes.txt)

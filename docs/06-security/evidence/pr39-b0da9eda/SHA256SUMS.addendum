@@ -1,0 +1,7 @@
+# Addendum to evidence/pr39-b0da9eda/ — new file after the original SHA256SUMS
+# Original SHA256SUMS sha256 (unchanged, not modified): 389b05d28d2815bb32d95a11deb7bde7246c193d15d15a0f53c57465062dd3c8
+# This addendum does not replace the original SHA256SUMS and is not listed in it.
+# Verify (inside this directory): sha256sum -c --ignore-missing SHA256SUMS && sha256sum -c SHA256SUMS.addendum
+# Created: 2026-12-02 10:17:44 Asia/Taipei (UTC+8, from date)
+
+1caa0bcb217b250c9ee14332b1e1b248b69ca5a6ae75db98b6bbab62cd55b665  05-closeout-24-chapter-sums.txt

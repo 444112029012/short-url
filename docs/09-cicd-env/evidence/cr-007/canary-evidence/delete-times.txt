@@ -1,0 +1,10 @@
+時區：Asia/Taipei（UTC+8）
+刪除指令：git push origin --delete canary/cr007-g404-red
+刪除操作開始：2026-12-01 14:30:26
+遠端回報已刪除：2026-12-01 14:30:30
+ls-remote 確認開始：2026-12-01 14:30:33
+ls-remote --heads origin 'canary/*'：無結果，exit 0
+ls-remote --heads origin canary/cr007-g404-red：無結果，exit 0
+ls-remote 確認結束：2026-12-01 14:30:37
+本機分支保留：canary/cr007-g404-red @ de0d3225d1288eea5332aff3466166128ee3b744
+origin/main 未變：90e55d61aea20d0a6eb021872ae8557a6c6b84ae

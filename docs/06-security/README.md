@@ -1,15 +1,15 @@
 ---
 文件：06-security 章節索引
-版本：v0.36
+版本：v0.42
 狀態：審查中
 負責角色：安全部
-最後更新：2026-11-03
+最後更新：2026-12-02
 專案代號：SHORTURL
 ---
 
 # 06 資安｜章節索引
 
-> 命名規則：檔名保留主版號；小版修訂（如 v0.3.1、v0.3.2）只更新檔頭「版本」與修訂紀錄，不改檔名，以免斷鏈。
+> 命名規則：檔名保留主版號；小版修訂（如 v0.3.1、v0.3.2）只更新檔頭「版本」與修訂紀錄，不改檔名，以免斷鏈。自 **D-25**（2026-11-03）起，21、36、37 號及之後文件另採：同一檔名放最新版，舊版另存快照（快照檔名含該版版本號；一經入庫即凍結）。此為已定通則，不再待拍板。
 
 | 文件 | 版本 | 狀態 | 說明 |
 |---|---|---|---|
@@ -17,12 +17,15 @@
 | [01-sec-requirements-v0.2.md](./01-sec-requirements-v0.2.md) | **v0.2** | 審查中 | SEC-001～**SEC-017**（G2 回寫 TM；新增 016／017） |
 | [01-sec-requirements-v0.1.md](./01-sec-requirements-v0.1.md) | v0.1 | 歷史 | G1 初版；請以 v0.2 為準 |
 | [02-g1-security-pregate-v0.1.md](./02-g1-security-pregate-v0.1.md) | v0.1 | 審查中 | G1 審查部用書面前置結論 |
-| [03-ci-security-gates-v0.3.md](./03-ci-security-gates-v0.3.md) | **v0.3.11** | **已核准**（D-07／D-08）；§2 依 CR-005（D-19）**已生效**（#29，2026-10-27 16:37:12 UTC+8，merge `db380a40`） | **現行 CI 門檻**：Go **1.27.2（精確釘版）**／gosec **發行版 v2.30.0**（h1 `67aF6LHa…` 比對）／govulncheck v1.8.0；CR-002 的 gosec 暫行例外已結束（C6 見 29、K4 見 32）；dependency-review fail-closed；方案 A（D-08）；規則一 strict=true（D-10）。完整歷程見檔內修訂紀錄 |
+| [03-ci-security-gates-v0.3.md](./03-ci-security-gates-v0.3.md) | **v0.3.13** | 門檻語意已核准（D-07／D-08）；**v0.3.12、v0.3.13 待簽核**（文件 PR）；§2 依 CR-007（PR #38，2026-12-01 13:23:50 UTC+8，merge `90e55d61`）改列 Go **1.27.4**；v0.3.13 新增 §4.2 L5 記錄基準 | **現行 CI 門檻（待簽核）**：Go **1.27.4（精確釘版；三個 Go job 須 `GOTOOLCHAIN: local`，setup-go 後斷言 `go env GOVERSION`）**／gosec **發行版 v2.30.0**（h1 `67aF6LHa…` 比對）／govulncheck v1.8.0；CR-002 的 gosec 暫行例外已結束（C6 見 29、K4 見 32）；dependency-review fail-closed；方案 A（D-08）；規則一 strict=true（D-10）。**§4.2 gosec Summary 記錄基準（L5，v0.3.13）**：硬條件 Issues 0、Nosec 0、gosec exit 0；Files／Lines 不設固定門檻、變動須由 diff 解釋；現行記錄基準 **58／7554／0／0**（main `f2b13c86`，run 46599040301，見 evidence 22 號），舊基準 57／7485／0／0（main `90e55d61`）留作歷史。現行檔 sha256 `8999506c2f2f9f5e66a49f047a3a5e57c3fc36157bd1d3d2969416952303a787`。完整歷程見檔內修訂紀錄。v0.3.12 快照：[03-ci-security-gates-v0.3.12-snapshot.md](./03-ci-security-gates-v0.3.12-snapshot.md)（sha256 `b43b03f2e25c417097f5cc40c274051cf698af71aeed07f5dcf78ce34fe8d666`）；v0.3.11 快照：[03-ci-security-gates-v0.3.11-snapshot.md](./03-ci-security-gates-v0.3.11-snapshot.md)（sha256 `8e953005347c5146d12fae6d2fb267b143642137128deaf595b3581e667d4640`） |
+| [03-ci-security-gates-v0.3.12-snapshot.md](./03-ci-security-gates-v0.3.12-snapshot.md) | v0.3.12 | 歷史快照（凍結） | 03 號 v0.3.12 原文（§2 Go 列 1.27.4；尚無 §4.2 L5 基準）。sha256 `b43b03f2e25c417097f5cc40c274051cf698af71aeed07f5dcf78ce34fe8d666`，與改版前現行檔位元組一致。依 D-25 一經存檔即凍結。現行以同系列 `-v0.3.md` 檔名上的 v0.3.13 為準 |
+| [03-ci-security-gates-v0.3.11-snapshot.md](./03-ci-security-gates-v0.3.11-snapshot.md) | v0.3.11 | 歷史快照（凍結） | 03 號 v0.3.11 原文（§2 Go 列為 1.27.3）。sha256 `8e953005347c5146d12fae6d2fb267b143642137128deaf595b3581e667d4640`，與改版前現行檔位元組一致。依 D-25 一經存檔即凍結。現行以同系列 `-v0.3.md` 檔名上的最新版（v0.3.13）為準 |
 | [03-ci-security-gates-v0.2.md](./03-ci-security-gates-v0.2.md) | v0.2.3 | 已取代 | G3 定案稿；**已由 v0.3 取代（D-07）** |
 | [03-ci-security-gates-v0.1.md](./03-ci-security-gates-v0.1.md) | v0.1 | 歷史 | 已由 v0.2 取代 |
 | [04a-dfd-working-v0.1.md](./04a-dfd-working-v0.1.md) | v0.1 | 審查中 | DFD 對齊說明（採設計部定稿；**EE1**） |
 | [04-threat-model-v0.1.md](./04-threat-model-v0.1.md) | v0.1.1 | 審查中 | STRIDE 威脅模型（23 條 TM）；TM-002 已接受（D-06） |
-| [05-residual-risk-register-v0.1.md](./05-residual-risk-register-v0.1.md) | **v0.1.15** | 審查中 | 殘餘風險：RR-001 已接受（D-06）；RR-006 已接受（D-08）；RR-007～009 已接受（D-11），RR-007 已降為低；**RR-010 已結案**（CR-005，2026-10-27）；**RR-011（中）已接受（D-17）**，D-09 人工核 head 持續；**RR-012（低）**：gosec 二進位含 GO-2026-6809，升 Go 1.27.3 的 CR 最遲 2026-11-20 提出（K6） |
+| [05-residual-risk-register-v0.1.md](./05-residual-risk-register-v0.1.md) | **v0.1.16** | 審查中 | 殘餘風險：RR-001 已接受（D-06）；RR-006 已接受（D-08）；RR-007～009 已接受（D-11），RR-007 已降為低；**RR-010 已結案**（CR-005，2026-10-27）；**RR-011（中）已接受（D-17）**，D-09 人工核 head 持續；**RR-012（低）**：gosec 二進位含 GO-2026-6809，升 Go 1.27.3 的 CR 最遲 2026-11-20 提出（K6）；**RR-011 發生紀錄（v0.1.16）**：bypass 合併 #24（10-22）、#31（11-03，rule suite 4869407317）、#38（12-01，5475434888）、#37（12-01，5477410739）；#24 rule suite 與 #31 專屬 bypass 接受原話待證。現行檔 sha256 `0e222b6c0b5687179384402c6a29c49666f38ad790b68d77c66a46a11d3d7b91`。v0.1.15 快照：[05-residual-risk-register-v0.1.15-snapshot.md](./05-residual-risk-register-v0.1.15-snapshot.md) |
+| [05-residual-risk-register-v0.1.15-snapshot.md](./05-residual-risk-register-v0.1.15-snapshot.md) | v0.1.15 | 歷史快照（凍結） | 05 號 v0.1.15 原文（RR-011 尚無發生紀錄）。sha256 `a207a86d67bf834eabb006660705a6684698cb85e8a15fed22feab3918dee30b`，與改版前現行檔位元組一致。依 D-25 一經存檔即凍結。現行以同系列 `-v0.1.md` 檔名上的 v0.1.16 為準 |
 | [06-g2-security-pregate-v0.1.md](./06-g2-security-pregate-v0.1.md) | v0.1.1 | 審查中 | G2 審查部用書面前置結論（後註：D-06 已接受） |
 | [07-g3-security-pregate-v0.1.md](./07-g3-security-pregate-v0.1.md) | v0.1 | 審查中 | G3 資安書面前置 |
 | [08-pr-002-security-review-v0.1.md](./08-pr-002-security-review-v0.1.md) | **v0.1.5** | **已核准**；SCR-002／003 已關閉（v0.1.5，以 11 號檔為準） | **PR #2 安全審查**：核准；CR-001（D-07）與合併路徑 A（D-08）已核准 |
@@ -56,6 +59,39 @@
 | [36-cr-006-pr31-m5-s2-confirmation-v0.1.md](./36-cr-006-pr31-m5-s2-confirmation-v0.1.md) | **v0.1.3** | **通過**，僅適用於 head `47475638`（v0.1 對舊 head `826d5d34` 的確認已作廢；合併由使用者決定） | **CR-006 PR #31 M5 獨立重跑與 S2 書面確認**：v0.1.1 對同步 main 後的新 head 重跑 M5-1～M5-8 全部 PASS；合併差異只含 docs 5 檔，go.mod／go.sum／workflow 與 CR 一致；L1、L3～L6 成立；證據 `evidence/cr-006-m5/47475638…/`；SCR-060～062 仍開放，新增 SCR-063（資訊）；v0.1.2：M5 目錄的 01、04 號檔因 gitleaks 誤判只留本機，repo 內驗證須加 `--ignore-missing`；v0.1.3：版本來源——v0.1＝main `1b53fcde` 上 blob b7444593…，v0.1.1＝[36-…-v0.1.1.md](./36-cr-006-pr31-m5-s2-confirmation-v0.1.1.md)（2936baec…），v0.1.2＝[36-…-v0.1.2.md](./36-cr-006-pr31-m5-s2-confirmation-v0.1.2.md)（2b7ade2f…） |
 | [37-cr-006-post-merge-confirmation-v0.1.md](./37-cr-006-post-merge-confirmation-v0.1.md) | **v0.1.3** | S1～S5 完成（S4 金絲雀 run 41561438299 紅燈；RR-012 結案）；S6 待到期（G5 前）；S7 未觸發；綁 merge `1b53fcde` | **CR-006 合併後確認**（35 號 S1～S7 彙整；證據 `evidence/cr-006-s4/`） |
 | [38-cr-006-m5-gitleaks-false-positive-ruling-v0.1.md](./38-cr-006-m5-gitleaks-false-positive-ruling-v0.1.md) | v0.1 | 已裁定 | **CR-006 M5 證據 gitleaks 誤判獨立裁定**（比照 33 號）：兩個 M5 目錄的 01、04 號檔只留本機，SUMS 不改，repo 內驗證須加 `--ignore-missing` |
+| [39-cr-007-go-1274-toolchain-security-opinion-v0.1.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.1.md) | **v0.4** | 對維運 CR-007 v0.4 同意進入審查部複審／使用者簽核（附條件；推送／開 PR／合併／金絲雀推送須使用者核准） | **CR-007 安全評估**（Go 1.27.3→1.27.4，修 GO-2026-6859／CVE-2026-97054，併 SCR-053）：情境風險低；標準變更；無必改項。v0.4 為對 CR-007 v0.4 的文件同步（正文 sha256 `d4f390e9…9ec6`，維運目錄 SUMS `d4c7813a…22ff`）：改綁該正文與 SUMS，加入正文／SUMS／patch／commit 任一改變即綁定失效的條款；引用 13 號書面（`f9732d8a…04db`）。本體未變，§10 對 v0.4 仍成立；12 號已失效。v0.3 原文快照：[39-cr-007-go-1274-toolchain-security-opinion-v0.3-snapshot.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.3-snapshot.md)（sha256 `35766d4afc3f9d16535b68176ceb4ad44b04eeeb04cc5b58b1d7e517a75b740a`）。v0.2 快照：[39-cr-007-go-1274-toolchain-security-opinion-v0.2-snapshot.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.2-snapshot.md)（sha256 `03ec986f…4f9e`）。v0.1 快照：[39-cr-007-go-1274-toolchain-security-opinion-v0.1-snapshot.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.1-snapshot.md)（sha256 `94fd2f88…d579`）。現行檔（v0.4）sha256 `72f1e10fe3b9376518fb9bd63c70dec4829135060c7e4b14e220b107c5902b0f`。使用者決定為 Grok Bot 轉述 t432s1679。證據 `evidence/go-2026-6859/`、`evidence/cr-007-review/`、`evidence/cr-007-review-v0.2/`、`evidence/cr-007-review-v0.4/` |
+| [39-cr-007-go-1274-toolchain-security-opinion-v0.3-snapshot.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.3-snapshot.md) | v0.3 | 歷史快照（凍結） | 39 號 v0.3 原文（對維運 CR-007 v0.2 同意進入 PR 階段）。sha256 `35766d4afc3f9d16535b68176ceb4ad44b04eeeb04cc5b58b1d7e517a75b740a`，與改版前現行檔位元組一致。依 D-25 一經存檔即凍結。現行以同系列 `-v0.1.md` 檔名上的 v0.4 為準 |
+| [39-cr-007-go-1274-toolchain-security-opinion-v0.2-snapshot.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.2-snapshot.md) | v0.2 | 歷史快照（凍結） | 39 號 v0.2 原文（對維運 CR-007 v0.1 草稿同意進入 PR 階段）。sha256 `03ec986f4cab377a90b83fa7114624d03702485177568e8299cb29d456474f9e`，與改版前現行檔位元組一致。依 D-25 一經存檔即凍結。現行以同系列 `-v0.1.md` 檔名上的 v0.3 為準 |
+| [39-cr-007-go-1274-toolchain-security-opinion-v0.1-snapshot.md](./39-cr-007-go-1274-toolchain-security-opinion-v0.1-snapshot.md) | v0.1 | 歷史快照（凍結） | 39 號 v0.1 原文（CR-007 初版安全評估）。sha256 `94fd2f88f98667d1cf725431172f8baf12cd36eea83da84e1613fb603f18d579`（v0.38 已記錄；v0.42 補索引列）。依 D-25 一經存檔即凍結。現行以同系列 `-v0.1.md` 檔名上的 v0.4 為準 |
+
+## evidence 書面索引（安全部書面序號 11～24）
+
+> 本表序號是 `evidence/` 下安全部**書面**的流水號，與上表「文件編號」（00～39）為不同序列，引用時請寫明「evidence ○○ 號」或完整路徑。各列 sha256 於 2026-12-01 17:00（Asia/Taipei，取自 `date`）自實際檔案重算，並確認該檔已列於所示 SHA256SUMS／addendum 檔（`sha256sum -c` 全部 OK）。12 號已失效。
+
+| 編號 | 相對路徑 | sha256 | 所列 SUMS 檔：其 sha256 | 狀態 | 說明 |
+|---|---|---|---|---|---|
+| 11 | [`evidence/cr-007-review-v0.2/11-security-review-CR-007-v0.2.md`](./evidence/cr-007-review-v0.2/11-security-review-CR-007-v0.2.md) | `2ed94afce1bb7dcc4bf137147a89596555a7f8e2bf97ab38ed2990e8c03e42d8` | `SHA256SUMS`：`ca4519488389c252546a18220931cecced55a511f840f04a918c9955efc5722b` | 有效（歷史） | 對維運 CR-007 v0.2 的複核意見 |
+| 12 | [`evidence/cr-007-review-v0.2/12-security-written-confirmation-CR-007-v0.2.md`](./evidence/cr-007-review-v0.2/12-security-written-confirmation-CR-007-v0.2.md) | `2c8fe9993ce1694898d51030b4bc74eb6c8ed2c5d05ee6dec502c9d2413d6bf3` | `SHA256SUMS.addendum`：`3c1d6f8c6134fce47585578882e0bd53db420ee9ea66c3b1fd8805e9db0a0ac5` | **已失效**（CR-007 v0.4 觸發其失效條款，由 13 號取代） | 對 CR-007 v0.2 正文與 SUMS 的書面確認；保留作歷史，不得再引用為有效綁定 |
+| 13 | [`evidence/cr-007-review-v0.4/13-security-written-confirmation-CR-007-v0.4.md`](./evidence/cr-007-review-v0.4/13-security-written-confirmation-CR-007-v0.4.md) | `f9732d8a39f0aa7f14273449c18fdb68c0a7ba69bfcf20c6df91babed40f04db` | `SHA256SUMS`：`beaab0db9777e14bb6dec2605b59614164c906377ce4bc3309acea394665a896` | 有效 | 對 CR-007 v0.4 正文與 SUMS 的書面確認（取代 12 號） |
+| 14 | [`evidence/pr38-97033905/14-security-written-conclusion-PR38-CR-007.md`](./evidence/pr38-97033905/14-security-written-conclusion-PR38-CR-007.md) | `54f6f603e3ba8b2d06b698b2a175861f877458c8a509b2ea5ccb88900b45c203` | `SHA256SUMS`：`f8bbd02dcb59a0a327622cd17e25cf10814b66b663c150267e15abb40694a589` | 有效（L7 待證已由 16 號結案） | PR #38（CR-007）head `97033905`、run 46577913581 合併前書面結論 |
+| 15 | [`evidence/pr38-97033905/15-security-addendum-PR38-O1-runner-image.md`](./evidence/pr38-97033905/15-security-addendum-PR38-O1-runner-image.md) | `b8b475e4037fcae83185276b03a6c03be5582a499444715cdec4b5fe0ec06722` | `SHA256SUMS.addendum`：`20ed4850a2b2885119ddf3e2b58703f5d8951c4f70199298382971b020ea6580` | 有效 | 對 14 號增補：O1 runner image 換版（ubuntu-26.04）與品保 QA-CR007-10(b)(c) |
+| 16 | [`evidence/pr38-97033905/16-security-addendum-PR38-L7-artifact.md`](./evidence/pr38-97033905/16-security-addendum-PR38-L7-artifact.md) | `6d76a8f0bd08dbe842304050903dd2c484224ebdc8a34ae7fd86acc181176f89` | `SHA256SUMS.addendum`：`20ed4850a2b2885119ddf3e2b58703f5d8951c4f70199298382971b020ea6580` | 有效 | 對 14 號增補：L7 artifact 15453352784 為 181／0／0，L7 PASS，改為無條件支持合併 |
+| 17 | [`evidence/main-90e55d61/17-security-written-conclusion-CR-007-post-merge.md`](./evidence/main-90e55d61/17-security-written-conclusion-CR-007-post-merge.md) | `7e52c0032a140cd3aa8cf8fdef09187fd4cab0b028f4e3a697bb2e5547cb0d2f` | `SHA256SUMS`：`1a8d67c3886e6426e6e7e436374e94a93d3385b6055b2fc67062bb2af9546851` | 有效 | CR-007 合併後（main `90e55d61`、run 46582647201）書面結論；S3 PASS，L5 舊基準 57／7485／0／0 |
+| 18 | [`evidence/main-90e55d61/18-security-addendum-CR-007-post-merge-L7-artifact.md`](./evidence/main-90e55d61/18-security-addendum-CR-007-post-merge-L7-artifact.md) | `ed34b3235611f745b30c7fffe71d9c0a33cbd519975172064a8a0a3c865ac0e6` | `SHA256SUMS.addendum`：`5be55f8d22cef7d797bac768a58aceb28fe61c886f9a4bfb45d6a4b15d7829a3` | 有效 | 對 17 號增補：main `90e55d61` L7 artifact 15454414374 為 181／0／0，L7 PASS |
+| 19 | [`evidence/pr37-158d22f1/19-security-written-conclusion-PR37-sync.md`](./evidence/pr37-158d22f1/19-security-written-conclusion-PR37-sync.md) | `a67125ede0d000d8d0cf2b5355d2bd7e92ab69076ea583f6a496880e80653fac` | `SHA256SUMS`：`22bda2f7fea20bb1583f95ae4724a6bdc9db45a1ccbacd9e11437074147d7d58` | 有效（L7 待證已由 21 號結案） | PR #37 同步後 head `158d22f1`、run 46590572090 書面結論（S8）；含 QA-5／L5 差異 58／7554／0／0 |
+| 20 | [`evidence/canary-de0d3225/20-security-signoff-CR-007-G404-canary.md`](./evidence/canary-de0d3225/20-security-signoff-CR-007-G404-canary.md) | `eb8ced3384b6f9a4b8d04411f166161f73b444fbe2c4fd45227eba2736df1f39` | `SHA256SUMS`：`3c124f530e9eba8a78e6e866e0ada93323e5804d938c4b708badb370bca0b372` | 有效 | CR-007 G404 金絲雀（S4）簽核：run 46590628266，G404 HIGH 被擋、exit 1，分支已刪，PASS |
+| 21 | [`evidence/pr37-158d22f1/21-security-addendum-PR37-L7-artifact.md`](./evidence/pr37-158d22f1/21-security-addendum-PR37-L7-artifact.md) | `4c07173d04c1e726ce1a7f679fb9db216b9e9f38e57e93b48ab6b815b7c6054d` | `SHA256SUMS.addendum`：`66683050157e8fea9fd7b41144052174413d42bdeb911d9bc16c6ab1086e36e7` | 有效（原 20 號，已重編） | 對 19 號增補：PR #37 L7 artifact 15458303885 為 189／0／0，L7 PASS，無條件支持合併 |
+| 22 | [`evidence/main-f2b13c86/22-security-written-conclusion-post-PR37-L5-baseline.md`](./evidence/main-f2b13c86/22-security-written-conclusion-post-PR37-L5-baseline.md) | `f32c396240228f61452eea7a349a8ab6507442f387a3b8141535f2aba2b8d3c4` | `SHA256SUMS`：`ebdec8c65153626f0620ffca9b088edac0c846984e108fe2a3d44b226460c911` | 有效 | PR #37 合併後（main `f2b13c86`、run 46599040301）書面結論；L5 新記錄基準 58／7554／0／0 |
+| 23 | [`evidence/main-f2b13c86/23-security-addendum-post-PR37-L7-artifact.md`](./evidence/main-f2b13c86/23-security-addendum-post-PR37-L7-artifact.md) | `d63da6875b793bb965bfe6cacade288851fe62a1f74d6d457f1687485b3878a2` | `SHA256SUMS.addendum`：`752b1cc33990f50c2029ecde2039cf52280d3b2a9e8dabf4f37bb3ffd58eaf45` | 有效 | 對 22 號增補：main `f2b13c86` L7 artifact 15462368975 為 189／0／0，L7 PASS；記錄 rule suite 5477410739 匿名 401（轉述待證） |
+| 24 | [`evidence/pr39-b0da9eda/24-security-gitleaks-h1-ruling-and-gotxt-rename.md`](./evidence/pr39-b0da9eda/24-security-gitleaks-h1-ruling-and-gotxt-rename.md) | `ecd80bd01a002c489acd1b177feb665d330db9defb3b4290dd2b5ab6730464f4` | `SHA256SUMS`：`389b05d28d2815bb32d95a11deb7bde7246c193d15d15a0f53c57465062dd3c8` | 有效 | 文件 PR #39 `secrets-gitleaks` 命中裁定（2026-12-02）：`evidence/cr-007-review/install/gosec-h1-verify.txt` 第 50 行 generic-api-key 為誤判（公開 go.sum h1）；該檔改為只留本機、不進 repo，不遮蔽、不放寬 CI；另將 3 個 `.go` 證據檔改名 `.go.txt`，各目錄另出 `SHA256SUMS.rename-24` |
+
+**24 號帶來的三項檔案變更（2026-12-02，本機，尚未入庫）**：
+
+1. **只留本機、不進 repo 的 5 個檔案**（gitleaks generic-api-key 誤判；清單與 sha256 見 [`evidence/pr39-b0da9eda/02-local-only-exclude-list.txt`](./evidence/pr39-b0da9eda/02-local-only-exclude-list.txt)）：24 號新增的 `evidence/cr-007-review/install/gosec-h1-verify.txt`，加 38 號已裁定的 `evidence/cr-006-m5/` 兩目錄各 2 檔。整合者複製進 repo 時須排除；`evidence/cr-007-review/` 在 repo 內以 `sha256sum -c --ignore-missing SHA256SUMS` 驗證（該目錄 SUMS sha256 仍為 `b15d78d4d12235d380e611a2718d1074a951375923e4a2638336cc598a399bf5`，未改）。
+2. **三個 `.go` 證據檔改名為 `.go.txt`**（位元組不變）：`evidence/canary-de0d3225/local-aux/canary.go`、`evidence/cr-007-review-v0.2/canary-sample/canary.go`、`evidence/pr37-158d22f1/src/method_not_allowed_test.go`。各目錄的原 `SHA256SUMS` 未改（19、20 號、39 號 v0.4 引用其 sha），另加 `SHA256SUMS.rename-24`：`evidence/canary-de0d3225/`：`75c5b0dee9ab4c4b8234b0a647b62a7f53e106c92a627434d391df1d299386ea`；`evidence/cr-007-review-v0.2/`：`70bd690d3ef015b41237fb0e7e85970859a49c4d315dbfedc97fb203965adc2a`；`evidence/pr37-158d22f1/`：`4bec69d76ba9ca0896d5c84bc7cc0b8c2c6284cb1790d6b267e4a58a1bfd75a1`。驗證：`sha256sum -c --ignore-missing SHA256SUMS && sha256sum -c SHA256SUMS.rename-24`。新舊檔名對照見 24 號 §7。
+3. **章節層級 SUMS**：repo main 的 `docs/06-security/SHA256SUMS`（7 列，PR #33 所出）未改動；其 `README.md` 列是 main 時點的值，與現行索引不符，故另出 `SHA256SUMS.closeout-24` 涵蓋原 7 列的現況（README 列為本索引現行檔）、本次新增的快照，以及本次改版的 03、05、39 號。驗證：`sha256sum -c SHA256SUMS.closeout-24`（在 `docs/06-security/` 內執行）。該檔的 sha256 不寫在本索引內（它列了本索引的 sha，寫進來會循環），記在 `evidence/pr39-b0da9eda/05-closeout-24-chapter-sums.txt`（該檔列於同目錄新增的 `SHA256SUMS.addendum`；24 號原 `SHA256SUMS` 未改）。
+
+本索引 v0.41 原文快照：[README-v0.41-snapshot.md](./README-v0.41-snapshot.md)（sha256 `8dc4334effe4ffe9cbe6241dcc7b8ef9d504f2e9b09bec4a52b0dddf5c4a3d00`，與改版前現行檔位元組一致；依 D-25 凍結）。
 
 ## 準據 DFD
 
@@ -66,17 +102,25 @@
 | 信任邊界 | TB-01～TB-04 |
 | 處理／儲存／流 | P1～P7；DS1／DS2；DF-L0-01～06、DF-01～21 |
 
-## 本章狀態（G3＋PR #2）
+## 本章狀態（現況：2026-12-01 17:02 Asia/Taipei；標「現況」的列為最新，其餘列為 G3／PR #2 起的歷史紀錄，保留原文）
 
 | 項目 | 狀態 |
 |---|---|
+| 現況：repo main | `f2b13c863a25ee9fa6fef813fefea51c789c8e86`（2026-12-01 17:02 以 `git ls-remote` 公開讀取；遠端無 `canary/*` 分支）。即 PR #37 的 merge（見 evidence 22 號） |
+| 現況：CR-007（Go 1.27.4＋SCR-053） | **已合併**：PR #38，2026-12-01 13:23:50（UTC+8），merge `90e55d61aea20d0a6eb021872ae8557a6c6b84ae`，main push run 46582647201 四綠；合併前書面 evidence 14～16 號（L7 PASS，無條件支持合併），合併後 evidence 17、18 號（S3 PASS，L1～L8 完成）；G404 金絲雀 S4 **PASS**（run 46590628266，evidence 20 號）。GO-2026-6859 已在 main 關閉（03 號 v0.3.12 變更摘要）。安全部意見 39 號 v0.4（sha256 `72f1e10fe3b9376518fb9bd63c70dec4829135060c7e4b14e220b107c5902b0f`） |
+| 現況：PR #37（UT-HR-405-ALLOW 測試） | **已合併**：2026-12-01 15:31:19（UTC+8），merge `f2b13c863a25ee9fa6fef813fefea51c789c8e86`（一般 merge，parents `90e55d61`＋`158d22f1`），main push run 46599040301 四綠；同步後 head 書面 evidence 19、21 號（S8），合併後書面 evidence 22、23 號（L1～L8 完成） |
+| 現況：L5／L7 記錄基準 | L5 **58／7554／0／0**（硬條件 Issues 0、Nosec 0、exit 0；Files／Lines 由 diff 解釋；03 號 v0.3.13 §4.2、evidence 22 號）；L7 **189／0／0**，指紋 `adbb2e22bbbcd5f3b27103e7e0ee68e99f43122c16477eb920272b9d66fd62ae`（artifact 15462368975，evidence 23 號） |
+| 現況：各文件現行版本（本機） | 03 號 **v0.3.13**（待簽核；sha256 `8999506c2f2f9f5e66a49f047a3a5e57c3fc36157bd1d3d2969416952303a787`）；05 號 **v0.1.16**（sha256 `0e222b6c0b5687179384402c6a29c49666f38ad790b68d77c66a46a11d3d7b91`）；39 號 **v0.4**；本索引 v0.42。以上與快照（03 v0.3.12／v0.3.11、05 v0.1.15、39 v0.3／v0.2／v0.1、README v0.41）**均為本機草稿，尚未入庫**，待 CR-007 文件 PR（見上方文件表） |
+| 現況：殘餘風險 | RR-001～RR-012（05 號 v0.1.16）：RR-001、006、007、008、009 已接受；RR-002～005 已記錄接受；RR-010、RR-012 已結案；**RR-011（中）已接受（D-17）**，已發生 bypass 合併 #24、#31、#38、#37（05 號 v0.1.16 RR-011 備註；#24 rule suite 與 #31 專屬接受原話待證） |
+| 現況：安全部待辦 | ① **S5**：03 號 v0.3.12／v0.3.13 本機已完成，待文件 PR 入庫與使用者簽核（evidence 22 號 S5、F4）；② **S9**：SCR-053 已隨 merge `90e55d61` 生效（03 號 v0.3.12），正式結案須寫入入庫文件（evidence 22 號 S9）；③ **S6**：G5 清單未寫正式建置 Go＝1.27.4，由維運於 G5 前處理（evidence 22 號 F3）；④ **O1**：runner 已為 ubuntu-26.04，是否 pin 由維運另開 SCR（evidence 15 號；03 號 v0.3.12 修訂紀錄）；⑤ 03 號 §4 SCA 政策與 workflow 落差為開放項（03 號 §4）；⑥ G5 前：SCR-010、SCR-030、SCR-050（28 號）；SCR-042 依 D-17 維持開放（05 號 RR-011） |
+| 現況：PR #39 gitleaks 與證據縮減（2026-12-02） | 文件 PR #39 的 `secrets-gitleaks` 被 `evidence/cr-007-review/install/gosec-h1-verify.txt` 第 50 行擋下（generic-api-key；內容是 go.sum 的公開 h1，誤判）。安全部裁定（evidence 24 號，2026-12-02，Grok Bot 轉述開工，relayed）：該檔只留本機不進 repo，不遮蔽、不放寬 CI（不用 `.gitleaksignore`、allowlist 或 `gitleaks:allow`）；3 個 `.go` 證據檔改 `.go.txt`。使用者已決定關閉 #39、從 main 重組新分支（轉述）。**CI 待驗**：新分支 `secrets-gitleaks` 轉綠、`sast-gosec` 仍為 58／7554／0／0；推送與合併須使用者本人核准 |
 | ASVS 等級 | 已選定 L1（審查中） |
 | SEC 清單 | **v0.2**（SEC-001～017） |
 | STRIDE／TM-xxx | 已完成 v0.1（23 條） |
-| 殘餘高以上 | RR-001／TM-002：**D-06 已接受**（G5 前再評） |
-| 殘餘中（合併治理） | **RR-006 已接受**（D-08；G5 前再評） |
-| 殘餘（#7／#8／#11） | **RR-007（低；v0.1.10 由中降為低：#7，2026-10-19 12:11:10 UTC+8，merge commit `24b8da0252ac8cbf1c5615592eb9ad18996f3f36`，合併時 head `fc9a7a7`）、RR-008（低）、RR-009（低）已接受**（D-11；G5 前再評） |
-| CI 門檻書面 | **v0.3 已核准**（D-07；v0.2 已取代）；**v0.3.7 依 D-13（CR-002）更新 §2，v0.3.8 已生效（#15，2026-10-19 10:22:50 UTC+8，merge commit `c341be1a390a0a0eeed057a4e862d6cd1a9bd38b`）**；阻擋語意未放寬 |
+| 殘餘高以上（歷史；現況見上「殘餘風險」） | RR-001／TM-002：**D-06 已接受**（G5 前再評） |
+| 殘餘中（合併治理）（歷史；現況見上「殘餘風險」） | **RR-006 已接受**（D-08；G5 前再評） |
+| 殘餘（#7／#8／#11）（歷史；現況見上「殘餘風險」） | **RR-007（低；v0.1.10 由中降為低：#7，2026-10-19 12:11:10 UTC+8，merge commit `24b8da0252ac8cbf1c5615592eb9ad18996f3f36`，合併時 head `fc9a7a7`）、RR-008（低）、RR-009（低）已接受**（D-11；G5 前再評） |
+| CI 門檻書面（歷史；現況見上「各文件現行版本」） | **v0.3 已核准**（D-07；v0.2 已取代）；**v0.3.7 依 D-13（CR-002）更新 §2，v0.3.8 已生效（#15，2026-10-19 10:22:50 UTC+8，merge commit `c341be1a390a0a0eeed057a4e862d6cd1a9bd38b`）**；阻擋語意未放寬 |
 | PR #2 安全審查 | **核准**（SCR-001 已關）；PR #2 已於 2026-10-07 13:56:49 UTC+8 合併（`a8246ce`） |
 | CI 實作／分支保護生效 | 四 checks 已綠於 PR #2；Rulesets 方案 A **已生效**（D-08；取證 [`docs/09-cicd-env/evidence/rulesets-snapshot-2026-10-07.md`](../09-cicd-env/evidence/rulesets-snapshot-2026-10-07.md)）；規則一 **strict=true 已生效（D-10）**（維運 14:34:10 UTC+8 取證 `docs/09-cicd-env/evidence/ruleset-strict-true-d10-2026-10-07.md`，隨 PR #13 提交（已於 2026-10-19 09:05:27 UTC+8 合併，merge commit `2e54f7e`，連結已生效）；安全部以公開 API 獨立讀取一致；bypass 清單：PASS（依使用者 2026-10-07 14:33 UTC+8 的 UI 畫面，Bypass list 為空；API 因權限不足未回傳 bypass_actors，未能佐證，API 層佐證待補）） |
 | PR #7／#8 安全審查 | **#7 已合併**（#7，2026-10-19 12:11:10 UTC+8，merge commit `24b8da0252ac8cbf1c5615592eb9ad18996f3f36`，合併時 head `fc9a7a7`；最終 head 經 16 號檔 v0.1.1 通過；main push run 39198199210 四項 success）；SCR-002／006／007／008／017 已關閉；SCR-011 已關閉（依序合併後 main 四綠）；**#8 已合併**（2026-10-19 11:21:48 UTC+8，`e9f43968236878eb605e8e3048bae59a35815e70`）；**SCR-003 已關閉**；**SCR-010（低）開放：HSTS 由邊緣（TLS 終止端）送出，應用層 `HSTS_ENABLED` 無行程內 TLS 時無效；文件修補＋G5 前以實際回應驗證（定義見 11 號檔；RR-008）** |
@@ -93,8 +137,8 @@
 
 - SEC-001～SEC-017  
 - TM-001～TM-023  
-- RR-001～**RR-010**  
-- SCR-001～SCR-005（見 PR #2 審查）；SCR-006～SCR-011（含 **SCR-010 低、開放、G5 前待辦**）、**SCR-017～SCR-018**（見 11）；SCR-012～SCR-016（見 12）；**SCR-019～SCR-021**（見 14）；**SCR-022～SCR-027、SCR-040～SCR-042**（見 17；022／023／040／041 已關閉）；**SCR-028～SCR-033**（見 18；028／029／031 已關閉）；**SCR-043～SCR-046**（見 19；043～045 已關閉；046 已轉研發部）；**SCR-034～SCR-039 為保留編號，未使用**；SCR-047～SCR-049 為 19 號檔區段的保留編號，未使用  
+- RR-001～**RR-012**（05 號 v0.1.16 實際最大編號；RR-010、RR-012 已結案，RR-011 中、已接受 D-17）  
+- SCR-001～SCR-005（見 PR #2 審查）；SCR-006～SCR-011（含 **SCR-010 低、開放、G5 前待辦**）、**SCR-017～SCR-018**（見 11）；SCR-012～SCR-016（見 12）；**SCR-019～SCR-021**（見 14）；**SCR-022～SCR-027、SCR-040～SCR-042**（見 17；022／023／040／041 已關閉）；**SCR-028～SCR-033**（見 18；028／029／031 已關閉）；**SCR-043～SCR-046**（見 19；043～045 已關閉；046 已轉研發部）；**SCR-034～SCR-039 為保留編號，未使用**；SCR-047～SCR-049 為 19 號檔區段的保留編號，未使用；**SCR-050～SCR-052**（見 21；050 低、開放、G5 前修補，051／052 資訊、開放，見 27、28）；SCR-053～SCR-059 中：**SCR-053～SCR-055**（見 35；053 已併入 CR-007 並於 merge `90e55d61` 生效、文件結案待入庫（S9），054／055 資訊）；SCR-056～SCR-059 未見使用（21 號宣告之區段）；**SCR-060～SCR-063**（見 36；資訊；060～062 仍開放，063 為 decision-log 本機副本落後之資訊項）。截至 2026-12-01 17:02，06-security 現行檔中最大 SCR 編號為 SCR-063  
 
 ## 交接單：PR #2 安全產出 → 總協調／審查／維運／研發
 
@@ -156,4 +200,10 @@
 | v0.33 | 2026-11-03 | 安全部 | 37 號改版為 v0.1.1（sha256 `c495a6c56a597cd6b204e3a4d9a45db0ed9354bf6a83f422a83dda63139e96d8`；S4 計畫改綁維運部 commit `790b1c3a…`、分支 `canary/cr006-g404-red`；新增單一 commit 偏離轉述紀錄）；小版修訂不改檔名 |
 | v0.34 | 2026-11-03 | 安全部 | 37 號改版為 v0.1.2（sha256 `9cacd4682464d8e5e3e87e72e9e047919da012826acbb13d6de5a2f093b2d4e4`；S4、S5 完成）；03 → v0.3.11（§2 Go 列 1.27.3）、05 → v0.1.15（RR-012 結案）、13 → v0.1.5（C8 補註）；小版修訂不改檔名 |
 | v0.35 | 2026-11-03 | 安全部 | 36 號改版為 v0.1.2（M5 證據 01、04 號檔不收進 repo，比照 33 號；驗證須加 `--ignore-missing`）；小版修訂不改檔名 |
-| v0.36 | 2026-11-03 | 安全部 | 回應審查部 PR #33：36 號 → v0.1.3（R2，v0.1.1／v0.1.2 另存快照檔）；37 號 → v0.1.3（S5，v0.1.2 另存快照）；新增 38 號（S3）。快照檔是審查部要求的例外，與本頁「小版不改檔名」規則的差異待使用者拍板 |
+| v0.36 | 2026-11-03 | 安全部 | 回應審查部 PR #33：36 號 → v0.1.3（R2，v0.1.1／v0.1.2 另存快照檔）；37 號 → v0.1.3（S5，v0.1.2 另存快照）；新增 38 號（S3）。快照檔當時記為審查部要求的例外，與本頁「小版不改檔名」規則的差異待使用者拍板；其後同日 D-25 已定為 21 號及之後文件通則（舊版另存快照，同一檔名放最新版），不再待拍板 |
+| v0.37 | 2026-11-19 | 安全部 | 索引新增 39（升 Go 1.27.4／GO-2026-6859 與 SCR-053 安全評估意見 v0.1，狀態草稿）；其後檔名改為 `39-cr-007-go-1274-toolchain-security-opinion-v0.1.md`（CR 編號已登記為 CR-007；版本維持 v0.37，因本版尚未交付入庫）。小版修訂不改檔名（現行檔名放最新版，舊版另存快照，依 D-25） |
+| v0.38 | 2026-11-19 | 安全部 | 39 號改為 v0.2（對維運 CR-007 v0.1 草稿同意進入 PR 階段，附條件；現行檔名不變，v0.1 原文另存 `39-cr-007-go-1274-toolchain-security-opinion-v0.1-snapshot.md`，sha256 `94fd2f88…`）。第 12 行補入 D-25 通則；v0.36 修訂列「待使用者拍板」加註已由 D-25 定案。版本來源與證據見 39 號 v0.2 |
+| v0.39 | 2026-11-19 | 安全部 | 39 號改為 v0.3（對維運 CR-007 v0.2 同意進入 PR 階段，附條件；只做文件同步。現行檔名不變，v0.2 原文另存 `39-cr-007-go-1274-toolchain-security-opinion-v0.2-snapshot.md`，sha256 `03ec986f…`；v0.1 快照不動）。索引新增 v0.2 快照列。版本來源與證據見 39 號 v0.3 |
+| v0.40 | 2026-12-01 | 安全部 | 39 號改為 v0.4（對維運 CR-007 v0.4 同意進入審查部複審／使用者簽核，附條件；只做文件同步。現行檔名不變，v0.3 原文另存 `39-cr-007-go-1274-toolchain-security-opinion-v0.3-snapshot.md`，sha256 `35766d4a…`；較早快照不動）。索引新增 v0.3 快照列。版本來源與證據見 39 號 v0.4 與 13 號書面 |
+| v0.41 | 2026-12-01 | 安全部 | 03 號改為 v0.3.12（CR-007／S5：§2 Go 列改 1.27.4，並納入 GOTOOLCHAIN／斷言、SCR-053 結案、GO-2026-6859 關閉、O1 註記與 §4 落差開放項；本版待簽核。現行檔名不變，v0.3.11 原文另存 `03-ci-security-gates-v0.3.11-snapshot.md`，sha256 `8e953005347c5146d12fae6d2fb267b143642137128deaf595b3581e667d4640`）。索引新增 v0.3.11 快照列。03 號原在 D-25「21 號及之後」範圍之前，本版起依指示改採快照。 |
+| v0.42 | 2026-12-01 | 安全部 | 新增「evidence 書面索引」11～23 號（路徑、sha256、所列 SUMS／addendum 檔及其 sha256、狀態、說明；12 號標已失效；21 號註明原 20 號重編）；03 號列改 v0.3.13（§4.2 L5 記錄基準 58／7554／0／0）並新增 v0.3.12 快照列；05 號列改 v0.1.16（RR-011 發生紀錄 #24／#31／#38／#37）並新增 v0.1.15 快照列；39 號列補現行檔 sha256，新增 v0.1 快照索引列。依 D-25 本索引 v0.41 原文另存 `README-v0.41-snapshot.md`。本機草稿 2026-12-01 17:00 Asia/Taipei，未入庫。2026-12-01 17:02 就地補正（不升版、不另存快照；補正前 v0.42 sha256 `f71ff5884e7fe54bca20935062f7fa6b4dc81307fd856f005f71b8dd41597891` 備份於 `/workspace/tmp/sec-docs-closeout-2026-12-01-165803/README-v0.42-pre-amend.md`）：「本章狀態」新增 7 列現況（main、CR-007、PR #37、L5／L7 基準、文件現行版本、殘餘風險、待辦），舊列標為歷史；「編號清單」RR 改為 RR-001～RR-012，SCR 補列 050～063。2026-12-02 就地補正（不升版、不另存快照；補正前 v0.42 sha256 `517c5e138abef681319f7d6e906032bae12b88b9560f632113286a1d241cef1d` 備份於 `/workspace/tmp/sec-gitleaks-h1-2026-12-02-095956/06-security-full/README.md`）：evidence 書面索引擴到 11～24 號並新增 24 號列（PR #39 gitleaks 裁定與 `.go`→`.go.txt` 改名）；索引後新增「24 號帶來的兩項檔案變更」說明；「本章狀態」新增一列現況（PR #39 gitleaks 與證據縮減）。其餘列不動。2026-12-02 第二次就地補正（不升版、不另存快照；補正前 sha256 `22445d8219826c5f59367eda664e81d2ccb42ff81b343c32756696425e62ce18` 備份於 `/workspace/tmp/sec-gitleaks-h1-2026-12-02-095956/closeout-24-sums-2026-12-02-101658/orig/README.md.pre-closeout-amend`）：「24 號帶來的變更」加第 3 項，說明章節層級 `SHA256SUMS.closeout-24`（原 `SHA256SUMS` 的 README 列為 main 時點值，原檔未改）|
